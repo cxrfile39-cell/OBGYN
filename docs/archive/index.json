@@ -1,6 +1,14 @@
 {
  "weeks": [
   {
+   "week": "2026-11-30",
+   "file": "archive/2026-11-30.json",
+   "count": 900,
+   "range_start": "2026-11-23",
+   "range_end": "2026-11-29",
+   "updated": "2026-11-30T03:04:29+00:00"
+  },
+  {
    "week": "2026-11-23",
    "file": "archive/2026-11-23.json",
    "count": 826,
