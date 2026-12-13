@@ -740,7 +740,9 @@ async function shareView(){
 let installEvt = null;
 const isStandalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone;
 const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvt = e; if(!isStandalone()) $('installBtn').hidden = false; });
+// 不攔截：讓 Android Chrome 自動跳出安裝提示；同時保留事件給「加到主畫面」按鈕使用
+window.addEventListener('beforeinstallprompt', e => { installEvt = e; if(!isStandalone()) $('installBtn').hidden = false; });
+window.addEventListener('appinstalled', () => { installEvt = null; $('installBtn').hidden = true; toast('✅ 已加到主畫面'); });
 if(isIOS && !isStandalone()) $('installBtn').hidden = false;
 function installApp(){
   if(installEvt){ installEvt.prompt(); installEvt.userChoice.finally(() => { installEvt = null; $('installBtn').hidden = true; }); return; }
