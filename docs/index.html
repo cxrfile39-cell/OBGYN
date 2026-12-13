@@ -4,7 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>婦產科次專科每週文獻 | OB/GYN Weekly Literature</title>
-<meta name="description" content="每週一自動更新的婦產科各次專科最新期刊論文、綜論與臨床指引（PubMed）。">
+<meta name="description" content="每週一自動更新的婦產科 14 個次專科最新文獻：原著、綜論、統合分析、共識／指引（PubMed），附期刊 IF，可回看各週與 30 天至 2 年區間。">
+<meta name="theme-color" content="#94636c">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="婦產科次專科每週文獻">
+<meta property="og:title" content="婦產科次專科每週文獻 | OB/GYN Weekly Literature">
+<meta property="og:description" content="每週一自動更新的婦產科 14 個次專科最新文獻：原著、綜論、統合分析、共識／指引，附期刊 IF。">
+<meta property="og:url" content="https://cxrfile39-cell.github.io/OBGYN/">
+<meta property="og:image" content="https://cxrfile39-cell.github.io/OBGYN/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <style>
   :root{
     --bg:#faf7f4; --card:#fffdfb; --ink:#3a3633; --muted:#7a726c; --line:#ebe4dd;
@@ -342,10 +354,10 @@
       <h3>資料來源與時間</h3>
       <ul>
         <li>資料庫：<b>PubMed</b>（美國國家醫學圖書館，透過 NCBI E-utilities 自動擷取）。</li>
-        <li>更新時間：<b>每週一 06:00（台北時間）</b>自動執行。</li>
+        <li>更新時間：<b>每週一清晨（台北時間）</b>自動執行。</li>
         <li>收錄範圍：每一週固定為<b>上週一 ～ 上週日</b>（共 <b id="mDays">7</b> 天）<b>新進 PubMed</b> 的文獻（依 PubMed 收錄日期 Entrez Date，而非期刊出刊日）。各週範圍不重疊，同一週不論何時執行結果都相同。</li>
         <li>可切換搜尋區間：<b>7 天</b>（即每週資料，可回看各週）、<b>30 天、1 年、2 年</b>（截至上週日）。長區間對每個「次專科 × 文章類型」分別查詢，區塊上的數字為 PubMed 實際總數，網頁顯示最新 40 篇，其餘可點「在 PubMed 查看全部」。</li>
-        <li>每個次專科每週最多取 <b id="mRetmax">150</b> 篇，依出版日期由新到舊；若超過上限，次專科標題會註明實際總數。</li>
+        <li>每個次專科每週最多取 <b id="mRetmax">300</b> 篇，依出版日期由新到舊；若超過上限，次專科標題會註明實際總數。</li>
         <li>同一篇文章若符合多個次專科，會同時出現在各次專科之下。</li>
         <li>瀏覽人次：由 GoatCounter 計算（不使用 cookie、不記錄個人資料），頁尾顯示網站累計瀏覽次數。</li>
       </ul>
@@ -435,12 +447,25 @@ const fmtD = s => s ? s.replaceAll('-', '/') : '';
 const md = s => s ? s.slice(5).replace('-', '/') : '';
 const weekLabel = w => w.range_start ? `${fmtD(w.range_start)} – ${md(w.range_end)}（${w.count} 篇）` : `${fmtD(w.week)} 那週（${w.count} 篇）`;
 let weeks = [], bound = false;
-const absCache = {};
+const absCache = {}, absFiles = {};
+// 載入目前週次的摘要檔（docs/abs/<週>.json）；沒有摘要檔的週次回傳空物件
+function loadAbs(){
+  const f = state.data?.abs_file;
+  if(!f) return Promise.resolve({});
+  if(!absFiles[f]) absFiles[f] = getJSON(f).then(m => { Object.assign(absCache, m); return m; }).catch(() => ({}));
+  return absFiles[f];
+}
 document.addEventListener('toggle', e => {
   const el = e.target;
   if(!el.matches?.('details.lazy') || !el.open) return;
   const pmid = el.dataset.pmid, p = el.querySelector('p');
   if(absCache[pmid]){ p.textContent = absCache[pmid]; return; }
+  loadAbs().then(() => {
+    if(absCache[pmid]){ p.textContent = absCache[pmid]; return; }
+    fetchPubmedAbs(pmid, p);
+  });
+}, true);
+function fetchPubmedAbs(pmid, p){
   fetch(`https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=${pmid}&rettype=abstract&retmode=xml&tool=obgyn-weekly`)
     .then(r => r.text()).then(xml => {
       const doc = new DOMParser().parseFromString(xml, 'text/xml');
@@ -449,7 +474,7 @@ document.addEventListener('toggle', e => {
       p.textContent = absCache[pmid];
     })
     .catch(() => { p.innerHTML = `讀取失敗，<a href="https://pubmed.ncbi.nlm.nih.gov/${pmid}/" target="_blank" rel="noopener">到 PubMed 閱讀摘要 ↗</a>`; });
-}, true);
+}
 
 function load(){
   $('rseg').addEventListener('click', e => { const b = e.target.closest('[data-r]'); if(b) selectRange(b.dataset.r); });
@@ -528,10 +553,10 @@ function fmtTW(dt){
   const wd = WD[['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday)];
   return `${p.year}/${p.month}/${p.day}（${wd}）${p.hour === '24' ? '00' : p.hour}:${p.minute}`;
 }
-// 下一個週一 06:00 台北時間（= 週日 22:00 UTC）
+// 下一個週一 05:37 台北時間（= 週日 21:37 UTC）
 function nextMonday(){
   const now = new Date(), t = new Date(now);
-  t.setUTCHours(22,0,0,0);
+  t.setUTCHours(21,37,0,0);
   t.setUTCDate(t.getUTCDate() + ((7 - t.getUTCDay()) % 7));
   if(t <= now) t.setUTCDate(t.getUTCDate() + 7);
   return t;
@@ -581,6 +606,7 @@ function useData(d){
     : d.range_start ? `收錄 ${fmtD(d.range_start)}（一）– ${fmtD(d.range_end)}（日）新進 PubMed 的文獻` : '';
   $('range').textContent = r;
   if(!methodDone) renderMethod(d);   // 以最新一週的設定為準，只產生一次
+  if(state.q) loadAbs().then(() => state.q && render());
   buildControls();
   render();
 }
@@ -619,7 +645,7 @@ function buildControls(){
   $('typeAllOn').onclick  = () => setAll('[data-type]', state.types, TYPES.map(t=>t.id), true);
   $('typeAllOff').onclick = () => setAll('[data-type]', state.types, [], false);
   $('coreOnly').onchange = e => { state.core = e.target.checked; render(); };
-  let timer; $('q').oninput = e => { clearTimeout(timer); timer = setTimeout(() => { state.q = e.target.value.trim().toLowerCase(); render(); }, 150); };
+  let timer; $('q').oninput = e => { clearTimeout(timer); timer = setTimeout(() => { state.q = e.target.value.trim().toLowerCase(); render(); if(state.q) loadAbs().then(() => state.q && render()); }, 150); };
   $('vGroup').onclick = () => { state.view='group'; $('vGroup').classList.add('on'); $('vDate').classList.remove('on'); render(); };
   $('sDate').onclick = () => { state.sort='date'; $('sDate').classList.add('on'); $('sIF').classList.remove('on'); render(); };
   $('sIF').onclick   = () => { state.sort='if';   $('sIF').classList.add('on');   $('sDate').classList.remove('on'); render(); };
@@ -630,7 +656,7 @@ function passes(a){
   if(!state.types.has(a.type)) return false;
   if(state.core && !a.core) return false;
   if(state.q){
-    const hay = (a.title+' '+a.abstract+' '+a.journal+' '+a.ta+' '+a.authors).toLowerCase();
+    const hay = (a.title+' '+(a.abstract || absCache[a.pmid] || '')+' '+a.journal+' '+a.ta+' '+a.authors).toLowerCase();
     if(!state.q.split(/\s+/).every(w => hay.includes(w))) return false;
   }
   return true;
@@ -658,7 +684,7 @@ function card(a, showCats){
     <div class="tags"><span class="tag t-${a.type}">${tz ? tz.zh : a.type}</span>${a.core ? '<span class="tag t-core">重點期刊</span>' : ''}
       ${showCats ? a.cats.filter(c => state.cats.has(c)).map(c => `<span class="tag">${esc(catName[c])}</span>`).join('') : ''}</div>
     ${a.abstract ? `<details><summary>摘要 Abstract</summary><p>${esc(a.abstract)}</p></details>`
-      : state.data?.mode === 'range' ? `<details class="lazy" data-pmid="${a.pmid}"><summary>摘要 Abstract</summary><p>讀取中…</p></details>` : ''}
+      : `<details class="lazy" data-pmid="${a.pmid}"><summary>摘要 Abstract</summary><p>讀取中…</p></details>`}
     <div class="links" style="margin-top:6px">${links.join('')}</div>
   </article>`;
 }

@@ -2,7 +2,7 @@ name: Weekly literature update
 
 on:
   schedule:
-    - cron: "0 22 * * 0"   # 每週一 06:00（台北時間）= 週日 22:00 UTC
+    - cron: "37 21 * * 0"  # 每週一 05:37（台北時間）= 週日 21:37 UTC；避開整點，GitHub 整點排程常延遲數小時
   push:                    # 第一次上傳檔案時自動執行，不需手動啟動
     branches: [main]
     paths-ignore:

@@ -6,7 +6,8 @@
 環境變數（可選）：
   NCBI_API_KEY  NCBI API key（有的話速率上限較高）
   NCBI_EMAIL    聯絡 email（NCBI 建議提供）
-  RETMAX        每個次專科每週最多幾篇，預設 150
+  RETMAX        每個次專科每週最多幾篇，預設 300
+  ABS_KEEP_WEEKS  摘要檔保留幾週，預設 26（更早的週次改由網頁向 PubMed 即時讀取）
   BACKFILL_WEEKS  每次執行時，檢查並補建最近幾週的存檔，預設 4
 
 每一週的資料範圍固定為「上週一 ～ 上週日」（台北時間，依 PubMed 收錄日期）。
@@ -27,6 +28,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "docs" / "data.json"
 ARCHIVE = ROOT / "docs" / "archive"
+ABS_DIR = ROOT / "docs" / "abs"          # 每週摘要另存，網頁點開摘要或搜尋時才載入
+ABS_KEEP_WEEKS = int(os.environ.get("ABS_KEEP_WEEKS", "26"))
 KEEP_WEEKS = int(os.environ.get("KEEP_WEEKS", "104"))   # 保留最近幾週（預設 2 年）
 TPE = timezone(timedelta(hours=8))
 
@@ -38,7 +41,7 @@ JIF_OVERRIDE = ROOT / "scripts" / "jif_override.json"   # 手動填入的官方 
 API_KEY = os.environ.get("NCBI_API_KEY", "").strip()
 EMAIL = os.environ.get("NCBI_EMAIL", "").strip()
 DAYS = 7
-RETMAX = int(os.environ.get("RETMAX", "150"))
+RETMAX = int(os.environ.get("RETMAX", "300"))
 BACKFILL_WEEKS = int(os.environ.get("BACKFILL_WEEKS", "4"))
 SCHEME = 2   # 存檔格式版本：2 = 固定「週一～週日」範圍
 RANGES = [("30d", "30 天", 30), ("1y", "1 年", 365), ("2y", "2 年", 730)]
@@ -585,6 +588,7 @@ def main():
             data = None
         if data is None:
             continue
+        data = split_abstracts(data)
         save_archive(data)
         if w == this_monday:
             latest = data
@@ -597,6 +601,32 @@ def main():
     except Exception as e:      # 長區間失敗不影響每週資料
         print(f"  ! 長區間更新失敗：{e}", file=sys.stderr)
     return 0
+
+
+def split_abstracts(data):
+    """把摘要移到 docs/abs/<週>.json，週資料本身不含摘要（手機載入較快、repo 較小）。"""
+    ABS_DIR.mkdir(parents=True, exist_ok=True)
+    abs_map = {a["pmid"]: a["abstract"] for a in data["articles"] if a.get("abstract")}
+    (ABS_DIR / f"{data['week']}.json").write_text(
+        json.dumps(abs_map, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    for a in data["articles"]:
+        a["abstract"] = ""
+    data["abs_file"] = f"abs/{data['week']}.json"
+    return data
+
+
+def prune_abstracts():
+    files = sorted(ABS_DIR.glob("????-??-??.json"), reverse=True)
+    for old in files[ABS_KEEP_WEEKS:]:
+        old.unlink()
+        week = ARCHIVE / old.name           # 舊週次改為向 PubMed 即時讀取摘要
+        if week.exists():
+            try:
+                d = json.loads(week.read_text(encoding="utf-8"))
+                d.pop("abs_file", None)
+                week.write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+            except Exception:
+                pass
 
 
 def save_archive(data):
@@ -625,6 +655,7 @@ def save_archive(data):
         weeks.append({"week": f.stem, "file": f"archive/{f.name}", "count": len(d.get("articles", [])),
                       "range_start": d.get("range_start", ""), "range_end": d.get("range_end", ""),
                       "updated": d.get("updated", "")})
+    prune_abstracts()
     (ARCHIVE / "index.json").write_text(
         json.dumps({"weeks": weeks}, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"歷史週次：{len(weeks)} 週（{data['week']} 已存檔）")
