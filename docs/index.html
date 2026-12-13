@@ -8,6 +8,11 @@
 <meta name="theme-color" content="#94636c">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="婦產科文獻">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="婦產科次專科每週文獻">
 <meta property="og:title" content="婦產科次專科每週文獻 | OB/GYN Weekly Literature">
@@ -256,6 +261,36 @@
   .pmall:hover{background:var(--cs)}
   .tblock:not(.empty)>.thead+.pmall{margin-top:0}
   @media (max-width:560px){.rseg{width:100%}.rseg button{flex:1;padding:7px 4px}}
+
+  /* ── 工具列、收藏、焦點 ── */
+  .toolbar{display:flex;flex-wrap:wrap;gap:8px;margin:-2px 0 10px}
+  .toolbar .tb{border:1.5px solid var(--line);color:var(--ink);background:var(--card);border-radius:999px;padding:6px 13px;font-weight:600}
+  .toolbar .tb:hover{border-color:var(--accent);background:var(--accent-soft)}
+  .toolbar .tb.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+  .toolbar .tb:disabled{opacity:.5;cursor:wait}
+  .toolbar .tb b{font-variant-numeric:tabular-nums}
+  @media (max-width:560px){.toolbar .tb{flex:1 1 calc(50% - 8px);padding:8px 6px}}
+  article{position:relative}
+  article h4{padding-right:34px}
+  .star{position:absolute;top:8px;right:8px;width:32px;height:32px;padding:0;border:0;background:none;color:var(--muted);
+    font-size:1.35rem;line-height:1;cursor:pointer;border-radius:50%}
+  .star:hover{background:var(--accent-soft);color:var(--accent)}
+  .star.on{color:#d9a21b}
+  .tag.t-hot{background:#fbe9e2;color:#b5452a;font-weight:700}
+  .tag.t-new{background:#e3f1e5;color:#2f7a3a;font-weight:700}
+  @media (prefers-color-scheme: dark){.tag.t-hot{background:#3d2620;color:#f0a58e}.tag.t-new{background:#1f3322;color:#9fd6a6}}
+  .tblock .t-new,.tblock .t-hot{display:inline-block}
+  .status .hl{display:flex;flex-wrap:wrap;gap:6px}
+  .chip{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:3px 11px;font-size:.84rem;font-weight:600}
+  .chip:hover{border-color:var(--accent2)}
+  .chip.on{background:var(--accent2);border-color:var(--accent2);color:var(--on-accent2)}
+  .hisel{align-items:center;justify-content:space-between}
+  .hisel select{font:inherit;padding:3px 6px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+  body.favmode .weekbar{opacity:.45;pointer-events:none}
+  #toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,30px);opacity:0;max-width:min(92vw,520px);
+    background:var(--ink);color:var(--bg);padding:11px 16px;border-radius:12px;font-size:.9rem;line-height:1.5;
+    box-shadow:0 6px 24px rgba(0,0,0,.2);transition:.25s;z-index:50;pointer-events:none}
+  #toast.show{opacity:1;transform:translate(-50%,0)}
 </style>
 </head>
 <body>
@@ -316,6 +351,8 @@
     <div id="typeList"></div>
     <hr>
     <label class="opt"><input type="checkbox" id="coreOnly"><span>只看重點期刊<small>NEJM、Lancet、AJOG、Obstet Gynecol、BJOG、Hum Reprod 等</small></span></label>
+    <label class="opt hisel">🔥 高 IF 標示門檻
+      <select id="hiT"><option value="5">IF ≥ 5</option><option value="8" selected>IF ≥ 8</option><option value="10">IF ≥ 10</option></select></label>
     <hr>
     <h2>關鍵字</h2>
     <input type="search" id="q" placeholder="標題、摘要、期刊、作者…">
@@ -341,6 +378,12 @@
         <span class="wnav"><button id="prevW" title="上一週">‹ 上一週</button><button id="nextW" title="下一週">下一週 ›</button></span>
       </div>
       <span class="range" id="range"></span>
+    </div>
+    <div class="toolbar" id="toolbar">
+      <button id="favBtn" class="tb" aria-pressed="false">⭐ 收藏 <b id="favCount">0</b></button>
+      <button id="risBtn" class="tb" title="匯出目前列表為 RIS（EndNote／Zotero）">📥 匯出引用</button>
+      <button id="shareBtn" class="tb" title="複製含目前篩選條件的網址">🔗 分享此畫面</button>
+      <button id="installBtn" class="tb" hidden>📱 加到主畫面</button>
     </div>
     <div class="status" id="status">載入中…</div>
     <div id="list"></div>
@@ -438,7 +481,7 @@ function classify(a){
   if(has('review','scoping review','narrative review')) return 'review';
   return 'original';
 }
-const state = { mode:'7d', sort:'date', expanded:new Set(), data:null, cats:new Set(), types:new Set(TYPES.map(t=>t.id)), core:false, q:'', view:'group' };
+const state = { fav:false, hiT:8, only:'', mode:'7d', sort:'date', expanded:new Set(), data:null, cats:new Set(), types:new Set(TYPES.map(t=>t.id)), core:false, q:'', view:'group' };
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
@@ -477,6 +520,7 @@ function fetchPubmedAbs(pmid, p){
 }
 
 function load(){
+  bindExtras();
   $('rseg').addEventListener('click', e => { const b = e.target.closest('[data-r]'); if(b) selectRange(b.dataset.r); });
   getJSON('archive/index.json')
     .then(idx => {
@@ -485,7 +529,9 @@ function load(){
       $('week').innerHTML = weeks.map((w, i) => `<option value="${i}">${i === 0 ? '最新 · ' : ''}${weekLabel(w)}</option>`).join('');
       $('weekbar').hidden = false;
       showUpdate(weeks[0].updated);
-      return selectWeek(0);
+      if(state.mode !== '7d') return selectRange(state.mode);
+      const wi = H.w ? weeks.findIndex(w => w.week === H.w) : 0;
+      return selectWeek(wi >= 0 ? wi : 0);
     })
     .catch(() => getJSON('data.json').then(d => { showUpdate(d.updated); $('weekbar').hidden = false; $('wrow').hidden = true; useData(d); }))
     .catch(() => { $('updTime').textContent = '尚未更新'; $('nextTime').textContent = fmtTW(nextMonday()); $('status').textContent = ''; $('list').innerHTML = '<div class="empty">尚無資料：第一次執行的自動更新通常幾分鐘內就會完成，請稍後重新整理。</div>'; });
@@ -546,6 +592,176 @@ function renderMethod(d){
   }).join('');
   methodDone = true;
 }
+
+// ===== ⭐ 收藏（存在瀏覽器 localStorage，跨週保留）=====
+const FAV_KEY = 'obgyn_favs_v1';
+let favs = {};
+try { favs = JSON.parse(localStorage.getItem(FAV_KEY) || '{}') || {}; } catch(e) { favs = {}; }
+function saveFavs(){ try { localStorage.setItem(FAV_KEY, JSON.stringify(favs)); } catch(e) {} $('favCount').textContent = Object.keys(favs).length; }
+function toggleFav(pmid){
+  if(favs[pmid]) delete favs[pmid];
+  else {
+    const a = state.data?.articles.find(x => x.pmid === pmid);
+    if(!a) return;
+    const { abstract, ...snap } = a;
+    favs[pmid] = { ...snap, savedAt: Date.now() };
+  }
+  saveFavs();
+  document.querySelectorAll(`.star[data-fav="${pmid}"]`).forEach(b => { const on = !!favs[pmid]; b.classList.toggle('on', on); b.textContent = on ? '★' : '☆'; b.setAttribute('aria-pressed', on); });
+  if(state.fav) render();
+}
+const favList = () => Object.values(favs).sort((x, y) => (y.savedAt || 0) - (x.savedAt || 0));
+
+// ===== 🆕 高 IF／新指引 =====
+const isLatestWeek = () => state.mode === '7d' && (!weeks.length || +$('week').value === 0);
+const isHot = a => a.if != null && a.if >= state.hiT;
+const isNewGl = a => a.type === 'guideline' && isLatestWeek() && !state.fav;
+
+// ===== 💬 提示訊息 =====
+function toast(msg, ms = 2600){
+  let t = $('toast'); if(!t){ t = document.createElement('div'); t.id = 'toast'; document.body.appendChild(t); }
+  t.innerHTML = msg; t.classList.add('show'); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('show'), ms);
+}
+
+// ===== 📥 匯出 RIS（EndNote／Zotero）=====
+function risEscape(s){ return String(s || '').replace(/\s+/g, ' ').trim(); }
+function risFromLocal(a){
+  const L = ['TY  - JOUR', `TI  - ${risEscape(a.title)}`];
+  (a.authors || '').replace(/ et al\.$/, '').split(', ').filter(Boolean).forEach(x => L.push(`AU  - ${x}`));
+  L.push(`JO  - ${risEscape(a.journal || a.ta)}`, `J2  - ${risEscape(a.ta)}`);
+  if(a.date) L.push(`PY  - ${a.date.slice(0, 4)}`, `DA  - ${a.date.replaceAll('-', '/')}`);
+  if(a.doi) L.push(`DO  - ${a.doi}`);
+  L.push(`AN  - ${a.pmid}`, `DB  - PubMed`, `UR  - https://pubmed.ncbi.nlm.nih.gov/${a.pmid}/`);
+  if(a.abstract || absCache[a.pmid]) L.push(`AB  - ${risEscape(a.abstract || absCache[a.pmid])}`);
+  (a.pubtypes || []).forEach(t => L.push(`N1  - ${t}`));
+  L.push('ER  - ');
+  return L.join('\r\n');
+}
+function risFromXml(art){
+  const q = (sel, el = art) => el.querySelector(sel)?.textContent.trim() || '';
+  const pmid = q('MedlineCitation > PMID');
+  const L = ['TY  - JOUR', `TI  - ${risEscape(q('ArticleTitle'))}`];
+  art.querySelectorAll('AuthorList > Author').forEach(au => {
+    const coll = q('CollectiveName', au);
+    if(coll) L.push(`AU  - ${coll}`);
+    else { const ln = q('LastName', au), fn = q('ForeName', au) || q('Initials', au); if(ln) L.push(`AU  - ${ln}${fn ? ', ' + fn : ''}`); }
+  });
+  L.push(`JO  - ${risEscape(q('Journal > Title'))}`, `J2  - ${risEscape(q('Journal > ISOAbbreviation') || q('MedlineTA'))}`);
+  const y = q('JournalIssue PubDate Year') || q('JournalIssue PubDate MedlineDate').slice(0, 4) || q('ArticleDate Year');
+  if(y) L.push(`PY  - ${y}`);
+  const vol = q('JournalIssue Volume'), iss = q('JournalIssue Issue'), pg = q('Pagination MedlinePgn');
+  if(vol) L.push(`VL  - ${vol}`); if(iss) L.push(`IS  - ${iss}`);
+  if(pg){ const [sp, ep] = pg.split('-'); L.push(`SP  - ${sp}`); if(ep) L.push(`EP  - ${ep}`); }
+  const doi = [...art.querySelectorAll('ELocationID, ArticleId')].find(e => e.getAttribute('EIdType') === 'doi' || e.getAttribute('IdType') === 'doi');
+  if(doi) L.push(`DO  - ${doi.textContent.trim()}`);
+  [...art.querySelectorAll('ISSN')].forEach(e => L.push(`SN  - ${e.textContent.trim()}`));
+  L.push(`AN  - ${pmid}`, `DB  - PubMed`, `UR  - https://pubmed.ncbi.nlm.nih.gov/${pmid}/`);
+  const ab = [...art.querySelectorAll('Abstract > AbstractText')].map(n => (n.getAttribute('Label') ? n.getAttribute('Label') + ': ' : '') + n.textContent.trim()).join(' ');
+  if(ab) L.push(`AB  - ${risEscape(ab)}`);
+  art.querySelectorAll('KeywordList > Keyword').forEach(k => L.push(`KW  - ${risEscape(k.textContent)}`));
+  art.querySelectorAll('PublicationTypeList > PublicationType').forEach(t => L.push(`N1  - ${t.textContent.trim()}`));
+  L.push('ER  - ');
+  return [pmid, L.join('\r\n')];
+}
+async function exportRIS(list, name){
+  if(!list.length){ toast('目前沒有可匯出的文章'); return; }
+  if(list.length > 1500 && !confirm(`共 ${list.length} 篇，匯出需要一點時間，要繼續嗎？`)) return;
+  const btn = $('risBtn'); btn.disabled = true;
+  const full = {};
+  for(let i = 0; i < list.length; i += 150){
+    toast(`📥 匯出中…（${Math.min(i + 150, list.length)} / ${list.length}）`, 60000);
+    try {
+      const ids = list.slice(i, i + 150).map(a => a.pmid).join(',');
+      const xml = await fetch(`https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&tool=obgyn-weekly&id=${ids}`).then(r => { if(!r.ok) throw 0; return r.text(); });
+      new DOMParser().parseFromString(xml, 'text/xml').querySelectorAll('PubmedArticle').forEach(art => { const [p, r] = risFromXml(art); full[p] = r; });
+    } catch(e) {}
+    await new Promise(r => setTimeout(r, 380));
+  }
+  const text = list.map(a => full[a.pmid] || risFromLocal(a)).join('\r\n\r\n') + '\r\n';
+  const blob = new Blob(['﻿' + text], { type: 'application/x-research-info-systems' });
+  const url = URL.createObjectURL(blob), link = document.createElement('a');
+  link.href = url; link.download = name; document.body.appendChild(link); link.click(); link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 5000);
+  const n = Object.keys(full).length;
+  toast(`✅ 已匯出 ${list.length} 篇${n < list.length ? `（其中 ${list.length - n} 篇因無法連線 PubMed，作者等資料較簡略）` : ''}`, 4000);
+  btn.disabled = false;
+}
+function currentList(){
+  if(state.fav) return favList().filter(a => passes(a));
+  const d = state.data; if(!d) return [];
+  return d.articles.filter(a => a.cats.some(c => state.cats.has(c)) && passes(a));
+}
+
+// ===== 🔗 網址記住篩選 =====
+const H = Object.fromEntries(new URLSearchParams(location.hash.slice(1)));
+if(H.r && ['7d','30d','1y','2y'].includes(H.r)) state.mode = H.r;
+if(H.t) state.types = new Set(H.t.split(',').filter(t => TYPES.some(x => x.id === t)));
+if(H.core === '1') state.core = true;
+if(H.q) state.q = H.q.toLowerCase();
+if(H.v === 'date') state.view = 'date';
+if(H.s === 'if') state.sort = 'if';
+if(['5','8','10'].includes(H.hi)) state.hiT = +H.hi;
+if(['new','hi'].includes(H.only)) state.only = H.only;
+function syncHash(){
+  if(!state.data) return;
+  const P = new URLSearchParams();
+  if(state.mode !== '7d') P.set('r', state.mode);
+  else if(weeks.length && +$('week').value > 0) P.set('w', weeks[+$('week').value].week);
+  const allC = state.data.categories.map(c => c.id);
+  if(state.cats.size !== allC.length) P.set('c', allC.filter(c => state.cats.has(c)).join(','));
+  if(state.types.size !== TYPES.length) P.set('t', TYPES.map(t => t.id).filter(t => state.types.has(t)).join(','));
+  if(state.core) P.set('core', '1');
+  if(state.q) P.set('q', state.q);
+  if(state.view === 'date') P.set('v', 'date');
+  if(state.sort === 'if') P.set('s', 'if');
+  if(state.hiT !== 8) P.set('hi', state.hiT);
+  if(state.only) P.set('only', state.only);
+  const h = P.toString();
+  history.replaceState(null, '', h ? '#' + h : location.pathname + location.search);
+}
+function syncControlsUI(){
+  $('coreOnly').checked = state.core;
+  $('q').value = state.q;
+  $('hiT').value = String(state.hiT);
+  $('vGroup').classList.toggle('on', state.view === 'group'); $('vDate').classList.toggle('on', state.view === 'date');
+  $('sDate').classList.toggle('on', state.sort === 'date'); $('sIF').classList.toggle('on', state.sort === 'if');
+}
+async function shareView(){
+  syncHash();
+  const url = location.href, title = document.title;
+  if(navigator.share && matchMedia('(pointer:coarse)').matches){
+    try { await navigator.share({ title, url }); return; } catch(e) { if(e.name === 'AbortError') return; }
+  }
+  try { await navigator.clipboard.writeText(url); toast('🔗 已複製連結，貼給別人打開就是同樣的篩選畫面'); }
+  catch(e) { prompt('複製這個連結：', url); }
+}
+
+// ===== 📱 加到主畫面 =====
+let installEvt = null;
+const isStandalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvt = e; if(!isStandalone()) $('installBtn').hidden = false; });
+if(isIOS && !isStandalone()) $('installBtn').hidden = false;
+function installApp(){
+  if(installEvt){ installEvt.prompt(); installEvt.userChoice.finally(() => { installEvt = null; $('installBtn').hidden = true; }); return; }
+  if(isIOS) toast('在 Safari 點下方的 <b>分享</b> 按鈕 <span style="font-size:1.1em">⬆︎</span>，再選 <b>加入主畫面</b>，就會像 App 一樣出現在手機桌面。', 7000);
+}
+
+function bindExtras(){
+  saveFavs();
+  $('favBtn').onclick = () => { state.fav = !state.fav; $('favBtn').classList.toggle('on', state.fav); $('favBtn').setAttribute('aria-pressed', state.fav); render(); window.scrollTo({top:0, behavior:'smooth'}); };
+  $('risBtn').onclick = () => {
+    const tag = state.fav ? 'favorites' : state.mode === '7d' ? (weeks[+$('week').value]?.week || 'week') : state.mode;
+    exportRIS(currentList(), `obgyn-${tag}.ris`);
+  };
+  $('shareBtn').onclick = shareView;
+  $('installBtn').onclick = installApp;
+  $('hiT').onchange = e => { state.hiT = +e.target.value; render(); };
+  $('list').addEventListener('click', e => { const b = e.target.closest('.star'); if(b){ e.preventDefault(); toggleFav(b.dataset.fav); } });
+  $('status').addEventListener('click', e => { const b = e.target.closest('[data-only]'); if(!b) return; state.only = state.only === b.dataset.only ? '' : b.dataset.only; render(); });
+  syncControlsUI();
+}
+
 const WD = ['日','一','二','三','四','五','六'];
 function fmtTW(dt){
   const p = Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit',
@@ -600,7 +816,10 @@ function useData(d){
   const first = !state.data;
   if(d.mode !== 'range') d.articles.forEach(a => a.type = classify(a));
   state.data = d;
-  if(first) d.categories.forEach(c => state.cats.add(c.id));
+  if(first){
+    const want = H.c ? H.c.split(',') : null;
+    d.categories.forEach(c => { if(!want || want.includes(c.id)) state.cats.add(c.id); });
+  }
   const r = d.mode === 'range'
     ? `收錄 ${fmtD(d.range_start)} – ${fmtD(d.range_end)}（${d.range_label}）新進 PubMed 的文獻 · 每個區塊顯示最新 ${d.per_block} 篇，數字為 PubMed 實際總數，可點連結到 PubMed 看全部`
     : d.range_start ? `收錄 ${fmtD(d.range_start)}（一）– ${fmtD(d.range_end)}（日）新進 PubMed 的文獻` : '';
@@ -652,8 +871,10 @@ function buildControls(){
   $('vDate').onclick  = () => { state.view='date';  $('vDate').classList.add('on');  $('vGroup').classList.remove('on'); render(); };
 }
 
-function passes(a){
+function passes(a, ignoreOnly){
   if(!state.types.has(a.type)) return false;
+  if(!ignoreOnly && state.only === 'hi' && !isHot(a)) return false;
+  if(!ignoreOnly && state.only === 'new' && a.type !== 'guideline') return false;
   if(state.core && !a.core) return false;
   if(state.q){
     const hay = (a.title+' '+(a.abstract || absCache[a.pmid] || '')+' '+a.journal+' '+a.ta+' '+a.authors).toLowerCase();
@@ -678,10 +899,12 @@ function card(a, showCats){
   const links = [`<a href="https://pubmed.ncbi.nlm.nih.gov/${a.pmid}/" target="_blank" rel="noopener">PubMed</a>`];
   if(a.doi) links.push(`<a href="https://doi.org/${encodeURI(a.doi)}" target="_blank" rel="noopener">全文（DOI）</a>`);
   if(a.pmc) links.push(`<a href="https://pmc.ncbi.nlm.nih.gov/articles/${a.pmc}/" target="_blank" rel="noopener">PMC 免費全文</a>`);
+  const fav = !!favs[a.pmid];
   return `<article>
+    <button class="star${fav ? ' on' : ''}" data-fav="${a.pmid}" aria-pressed="${fav}" title="收藏／取消收藏">${fav ? '★' : '☆'}</button>
     <h4><a href="https://pubmed.ncbi.nlm.nih.gov/${a.pmid}/" target="_blank" rel="noopener">${esc(a.title)}</a></h4>
     <div class="meta"><i>${esc(a.ta || a.journal)}</i>${ifBadge(a)} · ${esc(a.date)}${a.authors ? ' · ' + esc(a.authors) : ''}</div>
-    <div class="tags"><span class="tag t-${a.type}">${tz ? tz.zh : a.type}</span>${a.core ? '<span class="tag t-core">重點期刊</span>' : ''}
+    <div class="tags">${isNewGl(a) ? '<span class="tag t-new">🆕 新指引</span>' : ''}${isHot(a) ? `<span class="tag t-hot">🔥 高 IF</span>` : ''}<span class="tag t-${a.type}">${tz ? tz.zh : a.type}</span>${a.core ? '<span class="tag t-core">重點期刊</span>' : ''}
       ${showCats ? a.cats.filter(c => state.cats.has(c)).map(c => `<span class="tag">${esc(catName[c])}</span>`).join('') : ''}</div>
     ${a.abstract ? `<details><summary>摘要 Abstract</summary><p>${esc(a.abstract)}</p></details>`
       : `<details class="lazy" data-pmid="${a.pmid}"><summary>摘要 Abstract</summary><p>讀取中…</p></details>`}
@@ -701,7 +924,7 @@ function blocks(items, scope, showCats, n){
     let list = items.filter(a => a.type === t.id);
     if(state.sort === 'if') list = [...list].sort((x, y) => (y.if ?? -1) - (x.if ?? -1));
     const key = scope + '|' + t.id, open = state.expanded.has(key), rest = list.length - n;
-    const d = state.data, isRange = d.mode === 'range' && scope !== 'all';
+    const d = state.data, isRange = d.mode === 'range' && scope !== 'all' && scope !== 'fav';
     const total = isRange ? (d.block_totals?.[scope]?.[t.id] ?? list.length) : list.length;
     const link = isRange && total > 0 ? pubmedLink(scope, t.id, total) : '';
     const head = `<div class="thead"${rest > 0 ? ` data-toggle="${key}" role="button" tabindex="0"` : ''}>
@@ -715,8 +938,21 @@ function blocks(items, scope, showCats, n){
 
 function render(){
   const d = state.data; if(!d) return;
-  const shown = d.articles.filter(a => a.cats.some(c => state.cats.has(c)) && passes(a));
-  $('status').innerHTML = `${weeks.length ? '' : `<span>收錄範圍：最近 <b>${d.window_days}</b> 天新收錄文獻</span>`}<span>目前顯示 <b>${shown.length}</b> / ${d.articles.length} 篇</span>`;
+  syncHash();
+  document.body.classList.toggle('favmode', state.fav);
+  if(state.fav){
+    const all = favList(), list = all.filter(a => passes(a));
+    $('status').innerHTML = `<span>⭐ 我的收藏：顯示 <b>${list.length}</b> / ${all.length} 篇（存在這台裝置的瀏覽器）</span>`;
+    $('list').innerHTML = all.length ? blocks(list, 'fav', true, 999)
+      : '<div class="empty">還沒有收藏。點文章右上角的 ☆ 就能收藏，下次打開網頁還會在。</div>';
+    return;
+  }
+  const base = d.articles.filter(a => a.cats.some(c => state.cats.has(c)) && passes(a, true));
+  const shown = base.filter(a => passes(a));
+  const nGl = base.filter(a => a.type === 'guideline').length, nHot = base.filter(isHot).length;
+  const chip = (k, label, n) => n ? `<button class="chip${state.only === k ? ' on' : ''}" data-only="${k}" title="${state.only === k ? '取消篩選' : '只看這些'}">${label} <b>${n}</b></button>` : '';
+  $('status').innerHTML = `${weeks.length ? '' : `<span>收錄範圍：最近 <b>${d.window_days}</b> 天新收錄文獻</span>`}<span>目前顯示 <b>${shown.length}</b> / ${d.articles.length} 篇</span>`
+    + `<span class="hl">${chip('new', isLatestWeek() ? '🆕 新指引' : '📘 指引', nGl)}${chip('hi', `🔥 高 IF ≥ ${state.hiT}`, nHot)}</span>`;
   if(!shown.length){ $('list').innerHTML = '<div class="empty">沒有符合條件的文獻。請勾選次專科或調整篩選條件。</div>'; return; }
   if(state.view === 'date'){ $('list').innerHTML = blocks(shown, 'all', true, PREVIEW.date); return; }
   $('list').innerHTML = d.categories.filter(c => state.cats.has(c.id)).map(c => {

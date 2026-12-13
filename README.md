@@ -14,6 +14,11 @@ https://cxrfile39-cell.github.io/OBGYN/
 - 長區間每區塊顯示 PubMed 實際總數，並可一鍵在 PubMed 查看全部
 - 頁尾搜尋邏輯說明（各次專科 PubMed 語法，可直接在 PubMed 執行）
 - 瀏覽人次（GoatCounter）
+- ⭐ 收藏文章（存在瀏覽器，跨週保留）
+- 📥 匯出引用：目前列表或收藏匯出為 RIS（EndNote／Zotero），自動向 PubMed 補齊作者、卷期頁碼
+- 🔗 分享此畫面：網址記住目前區間、週次、次專科、文章類型、關鍵字與排序
+- 📱 加到主畫面（PWA：manifest 與 App 圖示）
+- 🆕 標示新指引、🔥 標示高 IF（門檻 5／8／10 可選），並可一鍵只看這些文章
 - 手機、電腦都可看，支援深色模式；網站小圖示與 LINE／Facebook 分享預覽
 
 ## 自動更新流程
@@ -57,7 +62,7 @@ https://cxrfile39-cell.github.io/OBGYN/
 scripts/fetch_pubmed.py        PubMed 擷取（僅用 Python 標準函式庫）
 scripts/jif_override.json      手動填寫的官方 JIF（選填）
 docs/index.html                網頁
-docs/favicon.svg 等            網站小圖示、分享預覽圖
+docs/favicon.svg 等            網站小圖示、App 圖示、分享預覽圖、manifest.webmanifest
 docs/data.json                 最新一週資料（不含摘要）
 docs/archive/                  每週存檔與 index.json
 docs/abs/                      每週摘要（網頁點開摘要或搜尋時才載入）
