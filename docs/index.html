@@ -291,6 +291,29 @@
     background:var(--ink);color:var(--bg);padding:11px 16px;border-radius:12px;font-size:.9rem;line-height:1.5;
     box-shadow:0 6px 24px rgba(0,0,0,.2);transition:.25s;z-index:50;pointer-events:none}
   #toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* ── 加到主畫面說明 ── */
+  .modal{position:fixed;inset:0;z-index:60;background:rgba(30,20,22,.45);display:flex;align-items:flex-end;justify-content:center;
+    opacity:0;pointer-events:none;transition:opacity .2s}
+  .modal.show{opacity:1;pointer-events:auto}
+  @media (min-width:640px){.modal{align-items:center}}
+  .mbox{position:relative;width:min(560px,100%);max-height:88vh;overflow:auto;background:var(--card);color:var(--ink);
+    border-radius:18px 18px 0 0;padding:20px 18px 22px;box-shadow:0 -6px 30px rgba(0,0,0,.18);transform:translateY(20px);transition:transform .2s}
+  @media (min-width:640px){.mbox{border-radius:18px}}
+  .modal.show .mbox{transform:none}
+  .mclose{position:absolute;top:10px;right:10px;width:34px;height:34px;border:0;border-radius:50%;background:var(--bg);color:var(--muted);font-size:1rem}
+  .mhead{display:flex;gap:12px;align-items:center;margin:0 34px 14px 0}
+  .mhead img{border-radius:12px;flex:none}
+  .mhead h3{margin:0 0 4px;font-size:1.05rem;color:var(--accent)}
+  .mhead p{margin:0;font-size:.86rem;color:var(--muted)}
+  .mprimary{display:block;width:100%;margin:0 0 12px;padding:11px;border:0;border-radius:12px;background:var(--accent);color:var(--on-accent);font-size:1rem;font-weight:700}
+  .mstep{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;background:var(--bg)}
+  .mstep[open]{border-color:color-mix(in srgb,var(--accent2) 50%,var(--line));background:var(--card)}
+  .mstep summary{cursor:pointer;font-weight:700;display:flex;align-items:center;gap:8px}
+  .mstep .you{font-size:.72rem;padding:1px 8px;border-radius:999px;background:var(--accent2);color:var(--on-accent2)}
+  .mstep ol{margin:8px 0 2px;padding-left:1.3em;font-size:.9rem;line-height:1.65}
+  .mstep li{margin:3px 0}
+  .ico-share{display:inline-block;padding:0 5px;border:1px solid var(--line);border-radius:5px;font-size:.85em}
 </style>
 </head>
 <body>
@@ -743,10 +766,53 @@ const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platfo
 // 不攔截：讓 Android Chrome 自動跳出安裝提示；同時保留事件給「加到主畫面」按鈕使用
 window.addEventListener('beforeinstallprompt', e => { installEvt = e; if(!isStandalone()) $('installBtn').hidden = false; });
 window.addEventListener('appinstalled', () => { installEvt = null; $('installBtn').hidden = true; toast('✅ 已加到主畫面'); });
-if(isIOS && !isStandalone()) $('installBtn').hidden = false;
+if(!isStandalone()) $('installBtn').hidden = false;     // 按鈕一律顯示（已用 App 開啟時除外）
+const UA = navigator.userAgent;
+const isInApp = /Line\/|FBAN|FBAV|Instagram|MicroMessenger|KAKAOTALK/i.test(UA);
+const isAndroid = /android/i.test(UA);
+function platform(){ return isInApp ? 'inapp' : isIOS ? 'ios' : isAndroid ? 'android' : 'desktop'; }
+const GUIDE = [
+  { id:'inapp', title:'在 LINE／Facebook 裡打開的', steps:[
+    '這類 App 內建的瀏覽器<b>無法</b>加到主畫面。',
+    '點右上角（或右下角）的 <b>⋯</b> 選單，選「<b>用預設瀏覽器開啟</b>」或「<b>在 Safari／Chrome 中開啟</b>」。',
+    '開啟後再按一次「📱 加到主畫面」，照下方 iPhone 或 Android 的步驟操作。'] },
+  { id:'ios', title:'iPhone／iPad（Safari）', steps:[
+    '用 <b>Safari</b> 開啟本網站（iOS 16.4 以後的 Chrome 也可以）。',
+    '點畫面下方（iPad 在右上方）的 <b>分享</b> 按鈕 <span class="ico-share">⬆︎</span>。',
+    '往下滑，選「<b>加入主畫面</b>」。',
+    '名稱可保留「婦產科文獻」，按右上角「<b>新增</b>」。桌面就會出現心電圖圖示，點開是全螢幕。'] },
+  { id:'android', title:'Android（Chrome）', steps:[
+    '用 <b>Chrome</b> 開啟本網站。',
+    '若畫面下方跳出「<b>安裝應用程式</b>」或「<b>加到主畫面</b>」提示，直接點它即可。',
+    '沒有跳出時，點右上角 <b>⋮</b> 選單 →「<b>安裝應用程式</b>」或「<b>加到主畫面</b>」→「<b>安裝</b>」。',
+    'Samsung 瀏覽器：點下方 <b>≡</b> 選單 →「<b>新增頁面至</b>」→「<b>主畫面</b>」。'] },
+  { id:'desktop', title:'電腦（Chrome／Edge）', steps:[
+    '點網址列右側的 <b>安裝</b> 圖示（螢幕加箭頭 ⊕）。',
+    '或點右上角 <b>⋮</b>（Edge 為 <b>⋯</b>）選單 →「<b>投放、儲存與分享</b>」→「<b>將頁面安裝為應用程式</b>」（Edge：「應用程式」→「將此網站安裝為應用程式」）。',
+    'Safari（Mac）：選單列「<b>檔案</b>」→「<b>加入 Dock</b>」。'] },
+];
 function installApp(){
-  if(installEvt){ installEvt.prompt(); installEvt.userChoice.finally(() => { installEvt = null; $('installBtn').hidden = true; }); return; }
-  if(isIOS) toast('在 Safari 點下方的 <b>分享</b> 按鈕 <span style="font-size:1.1em">⬆︎</span>，再選 <b>加入主畫面</b>，就會像 App 一樣出現在手機桌面。', 7000);
+  const cur = platform();
+  let m = $('installModal');
+  if(!m){
+    m = document.createElement('div'); m.id = 'installModal'; m.className = 'modal'; m.setAttribute('role', 'dialog'); m.setAttribute('aria-modal', 'true');
+    document.body.appendChild(m);
+    m.addEventListener('click', e => { if(e.target === m || e.target.closest('[data-close]')) m.classList.remove('show'); });
+    document.addEventListener('keydown', e => { if(e.key === 'Escape') m.classList.remove('show'); });
+  }
+  const order = [cur, ...GUIDE.map(g => g.id).filter(id => id !== cur)];
+  m.innerHTML = `<div class="mbox">
+    <button class="mclose" data-close aria-label="關閉">✕</button>
+    <div class="mhead"><img src="apple-touch-icon.png" alt="" width="52" height="52"><div><h3>加到主畫面，像 App 一樣使用</h3>
+      <p>加入後桌面會出現心電圖圖示，點開就是全螢幕，不用每次找網址。</p></div></div>
+    ${installEvt ? '<button class="mprimary" id="doInstall">📲 立即安裝</button>' : ''}
+    ${order.map((id, i) => { const g = GUIDE.find(x => x.id === id); return `<details class="mstep"${i === 0 ? ' open' : ''}>
+      <summary>${i === 0 ? '<span class="you">你的裝置</span>' : ''}${g.title}</summary>
+      <ol>${g.steps.map(t => `<li>${t}</li>`).join('')}</ol></details>`; }).join('')}
+  </div>`;
+  const b = $('doInstall');
+  if(b) b.onclick = () => { installEvt.prompt(); installEvt.userChoice.then(r => { if(r.outcome === 'accepted') m.classList.remove('show'); }).finally(() => { installEvt = null; b.remove(); }); };
+  requestAnimationFrame(() => m.classList.add('show'));
 }
 
 function bindExtras(){
