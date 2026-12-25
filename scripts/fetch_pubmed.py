@@ -112,10 +112,11 @@ CATEGORIES = [
           ' OR "Facts Views Vis Obgyn"[ta] OR "Gynecol Minim Invasive Ther"[ta]'
           ' OR ("Laparoscopy"[MeSH] AND ("Genital Diseases, Female"[MeSH] OR gynecolog*[tiab])))'},
     {"id": "fp", "en": "Family Planning", "zh": "家庭計畫（避孕與人工流產）",
-     "q": '("Contraception"[MeSH] OR "Contraceptive Agents"[MeSH] OR "Abortion, Induced"[MeSH]'
-          ' OR "Family Planning Services"[MeSH] OR "Contraception"[ta] OR contracepti*[tiab]'
-          ' OR "intrauterine device"[tiab] OR "medication abortion"[tiab] OR "induced abortion"[tiab]'
-          ' OR "family planning"[tiab])'},
+     # 泛用詞（contracepti*、family planning）限標題，避免摘要順帶提及就被收錄
+     "q": '("Contraception"[MeSH] OR "Contraceptive Agents"[MeSH] OR "Contraceptive Devices"[MeSH]'
+          ' OR "Abortion, Induced"[MeSH] OR "Family Planning Services"[MeSH] OR "Contraception"[ta]'
+          ' OR contracepti*[ti] OR "family planning"[ti] OR "intrauterine device*"[tiab]'
+          ' OR "levonorgestrel intrauterine"[tiab] OR "medication abortion"[tiab] OR "induced abortion"[tiab])'},
     {"id": "menopause", "en": "Menopause Medicine", "zh": "更年期醫學",
      "q": '("Menopause"[MeSH] OR "Postmenopause"[MeSH] OR "Hormone Replacement Therapy"[MeSH]'
           ' OR "Menopause"[ta] OR "Climacteric"[ta] OR "Maturitas"[ta] OR menopaus*[tiab]'

@@ -322,6 +322,8 @@
     background:linear-gradient(90deg,#fbf1d9,#f7ecee);border-bottom:1px solid color-mix(in srgb,#d9a21b 30%,transparent)}
   .ftitle{font-weight:800;font-size:1.05rem;color:#a87a12}
   .fsub{font-size:.8rem;color:var(--muted)}
+  .focus-empty{padding-bottom:0}
+  .focus-empty .fhead{margin-bottom:0;border-bottom:0}
   .fcount{margin-left:auto;min-width:34px;text-align:center;padding:2px 10px;border-radius:999px;background:#d9a21b;color:#fff;font-size:.9rem}
   .fitem{position:relative;margin-top:14px}
   .fitem:first-of-type{margin-top:4px}
@@ -443,7 +445,7 @@
         <li>可切換搜尋區間：<b>7 天</b>（即每週資料，可回看各週）、<b>30 天、1 年、2 年</b>（截至上週日）。長區間對每個「次專科 × 文章類型」分別查詢，區塊上的數字為 PubMed 實際總數，網頁顯示最新 40 篇，其餘可點「在 PubMed 查看全部」。</li>
         <li>每個次專科每週最多取 <b id="mRetmax">300</b> 篇，依出版日期由新到舊；若超過上限，次專科標題會註明實際總數。</li>
         <li>同一篇文章若符合多個次專科，會同時出現在各次專科之下。</li>
-        <li><b>本週焦點</b>（只在「7 天」週次模式）：符合任一條件即列入：① PubMed 文章類型含 Guideline、Practice Guideline 或 Consensus Development Conference；② 期刊 IF ≥ 10（有填官方 JCR 者用 JCR，其餘用 OpenAlex 2 年平均被引次數）。指引排最前，其餘依 IF 由高到低，預設顯示 5 篇；只從左側目前勾選的次專科、文章類型與關鍵字搜尋結果中挑選。</li>
+        <li><b>本週焦點</b>（只在「7 天」週次模式）：符合任一條件即列入：① PubMed 文章類型含 Guideline、Practice Guideline 或 Consensus Development Conference；② 頂級期刊：「重點期刊」清單內、且 IF ≥ 15 的期刊（如 NEJM、Lancet、Hum Reprod Update；有填官方 JCR 者用 JCR，其餘用 OpenAlex 2 年平均被引次數）。指引排最前，其餘依 IF 由高到低，預設顯示 5 篇；只從左側目前勾選的次專科、文章類型與關鍵字搜尋結果中挑選。</li>
         <li>瀏覽人次：由 GoatCounter 計算（不使用 cookie、不記錄個人資料），頁尾顯示網站累計瀏覽次數。</li>
       </ul>
     </div>
@@ -1030,20 +1032,23 @@ function blocks(items, scope, showCats, n){
 
 // ===== ⭐ 本週焦點（只在「7 天」週次模式）=====
 // 列入條件（任一）：1. PubMed 文章類型含 Guideline／Practice Guideline／Consensus Development Conference
-//                   2. 期刊 IF ≥ FOCUS_IF（有填官方 JCR 用 JCR，其餘用 OpenAlex 2 年平均被引次數）
+//                   2. 「重點期刊」清單內、且 IF ≥ FOCUS_IF（有填官方 JCR 用 JCR，其餘用 OpenAlex 2 年平均被引次數）
 // 排序：指引在前，其餘依 IF 由高到低；預設顯示 FOCUS_N 篇
-const FOCUS_IF = 10, FOCUS_N = 5, GL_PT = ['guideline', 'practice guideline', 'consensus development conference', 'consensus development conference, nih'];
+const FOCUS_IF = 15, FOCUS_N = 5, GL_PT = ['guideline', 'practice guideline', 'consensus development conference', 'consensus development conference, nih'];
 const isFocusGl = a => (a.pubtypes || []).some(t => GL_PT.includes(t.toLowerCase()));
+const isFocusTop = a => a.core && a.if != null && a.if >= FOCUS_IF;
 function focusHTML(base){
   if(state.mode !== '7d') return '';
-  const list = base.filter(a => isFocusGl(a) || (a.if != null && a.if >= FOCUS_IF))
+  const list = base.filter(a => isFocusGl(a) || isFocusTop(a))
     .sort((x, y) => (isFocusGl(y) - isFocusGl(x)) || ((y.if ?? -1) - (x.if ?? -1)));
-  if(!list.length) return '';
+  const title = `⭐ ${isLatestWeek() ? '本週焦點' : '當週焦點'}`;
+  if(!list.length) return `<section class="focus focus-empty" id="focus"><div class="fhead"><span class="ftitle">${title}</span>
+    <span class="fsub">${isLatestWeek() ? '本週' : '這週'}沒有新的指引或頂級期刊（重點期刊且 IF ≥ ${FOCUS_IF}）文章${state.cats.size < state.data.categories.length || state.q || state.types.size < TYPES.length ? '（依目前篩選）' : ''}</span></div></section>`;
   const nGl = list.filter(isFocusGl).length, rest = list.length - FOCUS_N;
   const vis = state.focusAll ? list : list.slice(0, FOCUS_N);
   return `<section class="focus" id="focus">
-    <div class="fhead"><span class="ftitle">⭐ ${isLatestWeek() ? '本週焦點' : '當週焦點'}</span>
-      <span class="fsub">指引 ${nGl} 篇 · IF ≥ ${FOCUS_IF} 共 ${list.length - nGl} 篇 · 依目前篩選挑選</span><b class="fcount">${list.length}</b></div>
+    <div class="fhead"><span class="ftitle">${title}</span>
+      <span class="fsub">指引 ${nGl} 篇 · 頂級期刊 ${list.length - nGl} 篇（重點期刊且 IF ≥ ${FOCUS_IF}）· 依目前篩選挑選</span><b class="fcount">${list.length}</b></div>
     ${vis.map(a => `<div class="fitem"><span class="freason">${isFocusGl(a) ? '📘 指引' : `🔥 IF ${Number(a.if).toFixed(1)}`}</span>${card(a, true)}</div>`).join('')}
     ${rest > 0 ? `<button class="more fmore" data-focus>${state.focusAll ? '收合 ▴' : `顯示全部 ${list.length} 篇 ▾`}</button>` : ''}
   </section>`;
