@@ -314,6 +314,24 @@
   .mstep ol{margin:8px 0 2px;padding-left:1.3em;font-size:.9rem;line-height:1.65}
   .mstep li{margin:3px 0}
   .ico-share{display:inline-block;padding:0 5px;border:1px solid var(--line);border-radius:5px;font-size:.85em}
+
+  /* ── 本週焦點 ── */
+  .focus{background:var(--card);border:1.5px solid color-mix(in srgb,#d9a21b 45%,var(--line));border-radius:14px;
+    padding:0 10px 10px;margin-bottom:22px;box-shadow:0 2px 8px rgba(120,90,20,.08);overflow:hidden}
+  .fhead{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin:0 -10px 14px;padding:11px 14px;
+    background:linear-gradient(90deg,#fbf1d9,#f7ecee);border-bottom:1px solid color-mix(in srgb,#d9a21b 30%,transparent)}
+  .ftitle{font-weight:800;font-size:1.05rem;color:#a87a12}
+  .fsub{font-size:.8rem;color:var(--muted)}
+  .fcount{margin-left:auto;min-width:34px;text-align:center;padding:2px 10px;border-radius:999px;background:#d9a21b;color:#fff;font-size:.9rem}
+  .fitem{position:relative;margin-top:14px}
+  .fitem:first-of-type{margin-top:4px}
+  .fitem article{margin-bottom:0;border-left:3px solid #d9a21b}
+  .freason{position:absolute;top:-9px;left:12px;z-index:1;font-size:.72rem;font-weight:700;padding:1px 8px;border-radius:999px;
+    background:var(--card);border:1px solid color-mix(in srgb,#d9a21b 50%,var(--line));color:#a87a12}
+  .fmore{--c:#a87a12;--cs:#fbf1d9;width:100%;margin:12px 0 0}
+  @media (prefers-color-scheme: dark){
+    .fhead{background:linear-gradient(90deg,#3a3120,#3a2e30)} .ftitle,.freason{color:#e7c26b} .fmore{--c:#e7c26b;--cs:#3a3120}
+  }
 </style>
 </head>
 <body>
@@ -425,6 +443,7 @@
         <li>可切換搜尋區間：<b>7 天</b>（即每週資料，可回看各週）、<b>30 天、1 年、2 年</b>（截至上週日）。長區間對每個「次專科 × 文章類型」分別查詢，區塊上的數字為 PubMed 實際總數，網頁顯示最新 40 篇，其餘可點「在 PubMed 查看全部」。</li>
         <li>每個次專科每週最多取 <b id="mRetmax">300</b> 篇，依出版日期由新到舊；若超過上限，次專科標題會註明實際總數。</li>
         <li>同一篇文章若符合多個次專科，會同時出現在各次專科之下。</li>
+        <li><b>本週焦點</b>（只在「7 天」週次模式）：符合任一條件即列入：① PubMed 文章類型含 Guideline、Practice Guideline 或 Consensus Development Conference；② 期刊 IF ≥ 10（有填官方 JCR 者用 JCR，其餘用 OpenAlex 2 年平均被引次數）。指引排最前，其餘依 IF 由高到低，預設顯示 5 篇；只從左側目前勾選的次專科、文章類型與關鍵字搜尋結果中挑選。</li>
         <li>瀏覽人次：由 GoatCounter 計算（不使用 cookie、不記錄個人資料），頁尾顯示網站累計瀏覽次數。</li>
       </ul>
     </div>
@@ -504,7 +523,7 @@ function classify(a){
   if(has('review','scoping review','narrative review')) return 'review';
   return 'original';
 }
-const state = { fav:false, hiT:8, only:'', mode:'7d', sort:'date', expanded:new Set(), data:null, cats:new Set(), types:new Set(TYPES.map(t=>t.id)), core:false, q:'', view:'group' };
+const state = { focusAll:false, fav:false, hiT:8, only:'', mode:'7d', sort:'date', expanded:new Set(), data:null, cats:new Set(), types:new Set(TYPES.map(t=>t.id)), core:false, q:'', view:'group' };
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
@@ -826,6 +845,11 @@ function bindExtras(){
   $('installBtn').onclick = installApp;
   $('hiT').onchange = e => { state.hiT = +e.target.value; render(); };
   $('list').addEventListener('click', e => { const b = e.target.closest('.star'); if(b){ e.preventDefault(); toggleFav(b.dataset.fav); } });
+  $('list').addEventListener('click', e => {
+    if(!e.target.closest('[data-focus]')) return;
+    const wasOpen = state.focusAll; state.focusAll = !state.focusAll; render();
+    if(wasOpen) $('focus')?.scrollIntoView({ block: 'start', behavior: 'smooth' });
+  });
   $('status').addEventListener('click', e => { const b = e.target.closest('[data-only]'); if(!b) return; state.only = state.only === b.dataset.only ? '' : b.dataset.only; render(); });
   syncControlsUI();
 }
@@ -1004,6 +1028,27 @@ function blocks(items, scope, showCats, n){
   }).join('') + `</div>`;
 }
 
+// ===== ⭐ 本週焦點（只在「7 天」週次模式）=====
+// 列入條件（任一）：1. PubMed 文章類型含 Guideline／Practice Guideline／Consensus Development Conference
+//                   2. 期刊 IF ≥ FOCUS_IF（有填官方 JCR 用 JCR，其餘用 OpenAlex 2 年平均被引次數）
+// 排序：指引在前，其餘依 IF 由高到低；預設顯示 FOCUS_N 篇
+const FOCUS_IF = 10, FOCUS_N = 5, GL_PT = ['guideline', 'practice guideline', 'consensus development conference', 'consensus development conference, nih'];
+const isFocusGl = a => (a.pubtypes || []).some(t => GL_PT.includes(t.toLowerCase()));
+function focusHTML(base){
+  if(state.mode !== '7d') return '';
+  const list = base.filter(a => isFocusGl(a) || (a.if != null && a.if >= FOCUS_IF))
+    .sort((x, y) => (isFocusGl(y) - isFocusGl(x)) || ((y.if ?? -1) - (x.if ?? -1)));
+  if(!list.length) return '';
+  const nGl = list.filter(isFocusGl).length, rest = list.length - FOCUS_N;
+  const vis = state.focusAll ? list : list.slice(0, FOCUS_N);
+  return `<section class="focus" id="focus">
+    <div class="fhead"><span class="ftitle">⭐ ${isLatestWeek() ? '本週焦點' : '當週焦點'}</span>
+      <span class="fsub">指引 ${nGl} 篇 · IF ≥ ${FOCUS_IF} 共 ${list.length - nGl} 篇 · 依目前篩選挑選</span><b class="fcount">${list.length}</b></div>
+    ${vis.map(a => `<div class="fitem"><span class="freason">${isFocusGl(a) ? '📘 指引' : `🔥 IF ${Number(a.if).toFixed(1)}`}</span>${card(a, true)}</div>`).join('')}
+    ${rest > 0 ? `<button class="more fmore" data-focus>${state.focusAll ? '收合 ▴' : `顯示全部 ${list.length} 篇 ▾`}</button>` : ''}
+  </section>`;
+}
+
 function render(){
   const d = state.data; if(!d) return;
   syncHash();
@@ -1021,9 +1066,10 @@ function render(){
   const chip = (k, label, n) => n ? `<button class="chip${state.only === k ? ' on' : ''}" data-only="${k}" title="${state.only === k ? '取消篩選' : '只看這些'}">${label} <b>${n}</b></button>` : '';
   $('status').innerHTML = `${weeks.length ? '' : `<span>收錄範圍：最近 <b>${d.window_days}</b> 天新收錄文獻</span>`}<span>目前顯示 <b>${shown.length}</b> / ${d.articles.length} 篇</span>`
     + `<span class="hl">${chip('new', isLatestWeek() ? '🆕 新指引' : '📘 指引', nGl)}${chip('hi', `🔥 高 IF ≥ ${state.hiT}`, nHot)}</span>`;
-  if(!shown.length){ $('list').innerHTML = '<div class="empty">沒有符合條件的文獻。請勾選次專科或調整篩選條件。</div>'; return; }
-  if(state.view === 'date'){ $('list').innerHTML = blocks(shown, 'all', true, PREVIEW.date); return; }
-  $('list').innerHTML = d.categories.filter(c => state.cats.has(c.id)).map(c => {
+  const focus = focusHTML(base);
+  if(!shown.length){ $('list').innerHTML = focus + '<div class="empty">沒有符合條件的文獻。請勾選次專科或調整篩選條件。</div>'; return; }
+  if(state.view === 'date'){ $('list').innerHTML = focus + blocks(shown, 'all', true, PREVIEW.date); return; }
+  $('list').innerHTML = focus + d.categories.filter(c => state.cats.has(c.id)).map(c => {
     const items = shown.filter(a => a.cats.includes(c.id));
     if(!items.length) return '';
     return `<section class="cat"><h3><i class="badge">${icon(c.id,'ic-lg')}</i>${esc(c.en)} <span>${esc(c.zh)} · ${d.mode === 'range' ? `共 ${(c.total||0).toLocaleString()} 篇（顯示 ${items.length} 篇）` : `${items.length} 篇${c.total > (c.fetched ?? c.total) ? `（本週共 ${c.total} 篇，取最新 ${c.fetched} 篇）` : ''}`}</span></h3>${blocks(items, c.id, false, PREVIEW.group)}</section>`;
