@@ -770,14 +770,46 @@ function syncControlsUI(){
   $('vGroup').classList.toggle('on', state.view === 'group'); $('vDate').classList.toggle('on', state.view === 'date');
   $('sDate').classList.toggle('on', state.sort === 'date'); $('sIF').classList.toggle('on', state.sort === 'if');
 }
-async function shareView(){
-  syncHash();
-  const url = location.href, title = document.title;
-  if(navigator.share && matchMedia('(pointer:coarse)').matches){
-    try { await navigator.share({ title, url }); return; } catch(e) { if(e.name === 'AbortError') return; }
+const HOME_URL = location.origin + location.pathname;
+async function shareUrl(url, isView){
+  const title = '婦產科次專科每週文獻';
+  const text = isView ? '婦產科每週文獻（已套用篩選）：' : '婦產科 14 個次專科每週最新文獻，每週一自動更新：';
+  if(navigator.share && (matchMedia('(pointer:coarse)').matches || isStandalone())){
+    try { await navigator.share({ title, text, url }); return; } catch(e) { if(e.name === 'AbortError') return; }
   }
-  try { await navigator.clipboard.writeText(url); toast('🔗 已複製連結，貼給別人打開就是同樣的篩選畫面'); }
+  copyUrl(url, isView);
+}
+async function copyUrl(url, isView){
+  try { await navigator.clipboard.writeText(url); toast(isView ? '🔗 已複製連結，貼給別人打開就是同樣的篩選畫面' : '🔗 已複製網站連結'); }
   catch(e) { prompt('複製這個連結：', url); }
+}
+async function shareView(){ syncHash(); shareUrl(location.href, !!location.hash); }
+// 主畫面 App 的分享鍵：有篩選時讓使用者選擇分享首頁或目前畫面
+function appShare(){
+  syncHash();
+  if(!location.hash) return shareUrl(HOME_URL, false);
+  let m = $('shareSheet');
+  if(!m){
+    m = document.createElement('div'); m.id = 'shareSheet'; m.className = 'modal'; m.setAttribute('role', 'dialog'); m.setAttribute('aria-modal', 'true');
+    document.body.appendChild(m);
+    m.addEventListener('click', e => {
+      const b = e.target.closest('[data-share]');
+      if(e.target === m || e.target.closest('[data-close]') || b) m.classList.remove('show');
+      if(!b) return;
+      const k = b.dataset.share;
+      if(k === 'home') shareUrl(HOME_URL, false);
+      else if(k === 'view') shareUrl(location.href, true);
+      else copyUrl(location.href, true);
+    });
+  }
+  m.innerHTML = `<div class="mbox sbox">
+    <button class="mclose" data-close aria-label="關閉">✕</button>
+    <h3 class="stitle">分享給別人</h3>
+    <button class="sopt" data-share="home"><span>🏠</span><div><b>分享網站</b><small>對方打開是網站首頁</small></div></button>
+    <button class="sopt" data-share="view"><span>🔍</span><div><b>分享目前畫面</b><small>保留目前的週次、次專科與篩選條件</small></div></button>
+    <button class="sopt" data-share="copy"><span>📋</span><div><b>複製目前畫面的連結</b><small>自己貼到 LINE、Email 或筆記</small></div></button>
+  </div>`;
+  requestAnimationFrame(() => m.classList.add('show'));
 }
 
 // ===== 📱 加到主畫面 =====
@@ -1101,8 +1133,21 @@ load();
 .pwa-reload:focus-visible{outline:3px solid #d6336c;outline-offset:3px}
 .pwa-reload.spin svg{animation:pwaspin .8s linear infinite}
 @keyframes pwaspin{to{transform:rotate(360deg)}}
-@media print{.pwa-reload{display:none!important}}
+.pwa-share{position:fixed;left:16px;bottom:calc(76px + env(safe-area-inset-bottom));z-index:40;width:48px;height:48px;border:0;border-radius:50%;
+  display:none;place-items:center;background:#5c7c66;color:#fff;box-shadow:0 6px 18px -6px rgba(0,0,0,.45);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.pwa-share.show{display:grid}
+.pwa-share svg{width:23px;height:23px}
+.pwa-share:focus-visible{outline:3px solid #5c7c66;outline-offset:3px}
+.sbox .stitle{margin:0 40px 12px 0;font-size:1.05rem;color:var(--accent)}
+.sopt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin-bottom:8px;padding:11px 12px;border:1px solid var(--line);
+  border-radius:12px;background:var(--bg);color:var(--ink);font:inherit;cursor:pointer}
+.sopt:hover{border-color:var(--accent2)}
+.sopt>span{font-size:1.4rem;flex:none}
+.sopt b{display:block}
+.sopt small{display:block;color:var(--muted);font-size:.8rem;margin-top:2px}
+@media print{.pwa-reload,.pwa-share{display:none!important}}
 </style>
+<button class="pwa-share" id="pwaShare" type="button" title="分享" aria-label="分享"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3"/><path d="M7.5 7.5 12 3l4.5 4.5"/><path d="M5 12v6.5A2.5 2.5 0 0 0 7.5 21h9a2.5 2.5 0 0 0 2.5-2.5V12"/></svg></button>
 <button class="pwa-reload" id="pwaReload" type="button" title="重新整理" aria-label="重新整理"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/></svg></button>
 <script>
 {
@@ -1110,6 +1155,8 @@ load();
   let framed=true; try{framed=window.self!==window.top}catch(e){}
   const standalone=window.navigator.standalone===true||(window.matchMedia&&matchMedia("(display-mode: standalone)").matches);
   if(b&&standalone&&!framed){b.classList.add("show");b.addEventListener("click",()=>{b.classList.add("spin");location.reload()})}
+  const sh=document.getElementById("pwaShare");
+  if(sh&&standalone&&!framed){sh.classList.add("show");sh.addEventListener("click",()=>appShare())}
 }
 </script>
 </body>
