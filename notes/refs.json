@@ -55,6 +55,13 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "26735990": {
+  "t": "Predictive Value of the sFlt-1:PlGF Ratio in Women with Suspected Preeclampsia.",
+  "s": "Zeisler et al. N Engl J Med 2016;374:13-22",
+  "doi": "10.1056/NEJMoa1414838",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "34581729": {
   "t": "Aspirin Use to Prevent Preeclampsia and Related Morbidity and Mortality: US Preventive Services Task Force Recommendation Statement.",
   "s": "US Preventive Services Task Force JAMA 2021;326:1186-1191",
@@ -97,6 +104,20 @@
   "pmc": "PMC2803083",
   "lv": "摘要"
  },
+ "19788970": {
+  "t": "Multicenter randomized trial of cerclage for preterm birth prevention in high-risk women with shortened midtrimester cervical length.",
+  "s": "Owen et al. Am J Obstet Gynecol 2009;201:375.e1-8",
+  "doi": "10.1016/j.ajog.2009.08.015",
+  "pmc": "PMC2768604",
+  "lv": "摘要"
+ },
+ "11293640": {
+  "t": "Broad-spectrum antibiotics for preterm, prelabour rupture of fetal membranes: the ORACLE I randomised trial. ORACLE Collaborative Group.",
+  "s": "Kenyon et al. Lancet 2001;357:979-88",
+  "doi": "10.1016/s0140-6736(00)04233-1",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "18463375": {
   "t": "Hyperglycemia and adverse pregnancy outcomes.",
   "s": "HAPO Study Cooperative Research Group N Engl J Med 2008;358:1991-2002",
@@ -115,6 +136,20 @@
   "t": "Metformin in women with type 2 diabetes in pregnancy (MiTy): a multicentre, international, randomised, placebo-controlled trial.",
   "s": "Feig et al. Lancet Diabetes Endocrinol 2020;8:834-844",
   "doi": "10.1016/S2213-8587(20)30310-7",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "21177352": {
+  "t": "Induction versus expectant monitoring for intrauterine growth restriction at term: randomised equivalence trial (DIGITAT).",
+  "s": "Boers et al. BMJ 2010;341:c7087",
+  "doi": "10.1136/bmj.c7087",
+  "pmc": "PMC3005565",
+  "lv": "摘要"
+ },
+ "25747582": {
+  "t": "2 year neurodevelopmental and intermediate perinatal outcomes in infants with very preterm fetal growth restriction (TRUFFLE): a randomised trial.",
+  "s": "Lees et al. Lancet 2015;385:2162-72",
+  "doi": "10.1016/S0140-6736(14)62049-3",
   "pmc": "",
   "lv": "摘要"
  },
@@ -216,6 +251,41 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "20818904": {
+  "t": "Neoadjuvant chemotherapy or primary surgery in stage IIIC or IV ovarian cancer.",
+  "s": "Vergote et al. N Engl J Med 2010;363:943-53",
+  "doi": "10.1056/NEJMoa0908806",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "26002111": {
+  "t": "Primary chemotherapy versus primary surgery for newly diagnosed advanced ovarian cancer (CHORUS): an open-label, randomised, controlled, non-inferiority trial.",
+  "s": "Kehoe et al. Lancet 2015;386:249-57",
+  "doi": "10.1016/S0140-6736(14)62223-6",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "29342393": {
+  "t": "Hyperthermic Intraperitoneal Chemotherapy in Ovarian Cancer.",
+  "s": "van Driel et al. N Engl J Med 2018;378:230-240",
+  "doi": "10.1056/NEJMoa1708618",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "22204724": {
+  "t": "Incorporation of bevacizumab in the primary treatment of ovarian cancer.",
+  "s": "Burger et al. N Engl J Med 2011;365:2473-83",
+  "doi": "10.1056/NEJMoa1104390",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "33991479": {
+  "t": "Ovarian cancer population screening and mortality after long-term follow-up in the UK Collaborative Trial of Ovarian Cancer Screening (UKCTOCS): a randomised controlled trial.",
+  "s": "Menon et al. Lancet 2021;397:2182-2193",
+  "doi": "10.1016/S0140-6736(21)00731-5",
+  "pmc": "PMC8192829",
+  "lv": "摘要"
+ },
  "23636398": {
   "t": "Integrated genomic characterization of endometrial carcinoma.",
   "s": "Cancer Genome Atlas Research Network Nature 2013;497:67-73",
@@ -300,6 +370,13 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "18281661": {
+  "t": "Sentinel node dissection is safe in the treatment of early-stage vulvar cancer.",
+  "s": "Van der Zee et al. J Clin Oncol 2008;26:884-9",
+  "doi": "10.1200/JCO.2007.14.0566",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "20479459": {
   "t": "Retropubic versus transobturator midurethral slings for stress incontinence.",
   "s": "Richter et al. N Engl J Med 2010;362:2066-76",
@@ -321,6 +398,13 @@
   "pmc": "PMC5399419",
   "lv": "摘要"
  },
+ "31233095": {
+  "t": "Anticholinergic Drug Exposure and the Risk of Dementia: A Nested Case-Control Study.",
+  "s": "Coupland et al. JAMA Intern Med 2019;179:1084-1093",
+  "doi": "10.1001/jamainternmed.2019.0677",
+  "pmc": "PMC6593623",
+  "lv": "摘要"
+ },
  "8694033": {
   "t": "The standardization of terminology of female pelvic organ prolapse and pelvic floor dysfunction.",
   "s": "Bump et al. Am J Obstet Gynecol 1996;175:10-7",
@@ -340,6 +424,13 @@
   "s": "Baekelandt et al. BJOG 2019;126:105-113",
   "doi": "10.1111/1471-0528.15504",
   "pmc": "",
+  "lv": "摘要"
+ },
+ "37642285": {
+  "t": "Surgical approach to hysterectomy for benign gynaecological disease.",
+  "s": "Pickett et al. Cochrane Database Syst Rev 2023;8:CD003677",
+  "doi": "10.1002/14651858.CD003677.pub6",
+  "pmc": "PMC10464658",
   "lv": "摘要"
  },
  "30913199": {
@@ -391,6 +482,13 @@
   "pmc": "PMC11315372",
   "lv": "摘要"
  },
+ "31204114": {
+  "t": "HIV incidence among women using intramuscular depot medroxyprogesterone acetate, a copper intrauterine device, or a levonorgestrel implant for contraception: a randomised, multicentre, open-label trial.",
+  "s": "Evidence for Contraceptive Options and HIV Outcomes (ECHO) Trial Consortium Lancet 2019;394:303-313",
+  "doi": "10.1016/S0140-6736(19)31288-7",
+  "pmc": "PMC6675739",
+  "lv": "摘要"
+ },
  "20116841": {
   "t": "Ulipristal acetate versus levonorgestrel for emergency contraception: a randomised non-inferiority trial and meta-analysis.",
   "s": "Glasier et al. Lancet 2010;375:555-62",
@@ -424,6 +522,13 @@
   "s": "Anderson et al. JAMA 2004;291:1701-12",
   "doi": "10.1001/jama.291.14.1701",
   "pmc": "",
+  "lv": "摘要"
+ },
+ "32721007": {
+  "t": "Association of Menopausal Hormone Therapy With Breast Cancer Incidence and Mortality During Long-term Follow-up of the Women's Health Initiative Randomized Clinical Trials.",
+  "s": "Chlebowski et al. JAMA 2020;324:369-380",
+  "doi": "10.1001/jama.2020.9482",
+  "pmc": "PMC7388026",
   "lv": "摘要"
  },
  "35797481": {
@@ -517,6 +622,13 @@
   "pmc": "PMC5605129",
   "lv": "摘要"
  },
+ "31378395": {
+  "t": "Ursodeoxycholic acid versus placebo in women with intrahepatic cholestasis of pregnancy (PITCHES): a randomised controlled trial.",
+  "s": "Chappell et al. Lancet 2019;394:849-860",
+  "doi": "10.1016/S0140-6736(19)31270-X",
+  "pmc": "PMC6739598",
+  "lv": "摘要"
+ },
  "19369666": {
   "t": "Cognitive function at 3 years of age after fetal exposure to antiepileptic drugs.",
   "s": "Meador et al. N Engl J Med 2009;360:1597-605",
@@ -550,6 +662,13 @@
   "s": "Glazener et al. Lancet 2017;389:381-392",
   "doi": "10.1016/S0140-6736(16)31596-3",
   "pmc": "",
+  "lv": "摘要"
+ },
+ "37493538": {
+  "t": "Surgery for women with apical vaginal prolapse.",
+  "s": "Maher et al. Cochrane Database Syst Rev 2023;7:CD012376",
+  "doi": "10.1002/14651858.CD012376.pub2",
+  "pmc": "PMC10370901",
   "lv": "摘要"
  },
  "36379266": {
@@ -629,6 +748,13 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "29949473": {
+  "t": "Heat-Stable Carbetocin versus Oxytocin to Prevent Hemorrhage after Vaginal Birth.",
+  "s": "Widmer et al. N Engl J Med 2018;379:743-752",
+  "doi": "10.1056/NEJMoa1805489",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "30461695": {
   "t": "Obstetric Care Consensus No. 7: Placenta Accreta Spectrum.",
   "s": "American College of Obstetricians and Gynecologists Obstet Gynecol 2018;132:e259-e275",
@@ -662,6 +788,20 @@
   "s": "Grobman et al. N Engl J Med 2018;379:513-523",
   "doi": "10.1056/NEJMoa1800566",
   "pmc": "PMC6186292",
+  "lv": "摘要"
+ },
+ "26564381": {
+  "t": "Immediate delivery compared with expectant management after preterm pre-labour rupture of the membranes close to term (PPROMT trial): a randomised controlled trial.",
+  "s": "Morris et al. Lancet 2016;387:444-52",
+  "doi": "10.1016/S0140-6736(15)00724-2",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "15598960": {
+  "t": "Maternal and perinatal outcomes associated with a trial of labor after prior cesarean delivery.",
+  "s": "Landon et al. N Engl J Med 2004;351:2581-9",
+  "doi": "10.1056/NEJMoa040405",
+  "pmc": "",
   "lv": "摘要"
  },
  "32004519": {
