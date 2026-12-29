@@ -266,6 +266,8 @@
   .toolbar{display:flex;flex-wrap:wrap;gap:8px;margin:-2px 0 10px}
   .toolbar .tb{border:1.5px solid var(--line);color:var(--ink);background:var(--card);border-radius:999px;padding:6px 13px;font-weight:600}
   .toolbar .tb:hover{border-color:var(--accent);background:var(--accent-soft)}
+  .toolbar a.tb{text-decoration:none;display:inline-flex;align-items:center;justify-content:center;font-size:.85rem}
+  .toolbar .tbnotes{border-color:var(--accent2);color:var(--accent2)}
   .toolbar .tb.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
   .toolbar .tb:disabled{opacity:.5;cursor:wait}
   .toolbar .tb b{font-variant-numeric:tabular-nums}
@@ -423,6 +425,7 @@
       <span class="range" id="range"></span>
     </div>
     <div class="toolbar" id="toolbar">
+      <a class="tb tbnotes" href="notes/" title="婦產科 14 個次專科重點筆記，每句附來源">📖 重點筆記</a>
       <button id="favBtn" class="tb" aria-pressed="false">⭐ 收藏 <b id="favCount">0</b></button>
       <button id="risBtn" class="tb" title="匯出目前列表為 RIS（EndNote／Zotero）">📥 匯出引用</button>
       <button id="shareBtn" class="tb" title="複製含目前篩選條件的網址">🔗 分享此畫面</button>

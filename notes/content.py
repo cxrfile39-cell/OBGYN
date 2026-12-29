@@ -1,0 +1,223 @@
+# 婦產科次專科重點筆記：內容來源檔
+# 每一條 = ("文字", "來源代號 來源代號")；純數字為 PubMed PMID（書目在 refs.json），W_ 開頭為網頁（web_refs.json）
+# 多句條目逐句標示：來源以 | 分組，組數須等於句數；整條只有一筆來源時不必重複寫。
+CH = []
+def chap(id, name, note, secs): CH.append(dict(id=id, name=name, note=note, secs=secs))
+def T(head, rows, refs, cap=""): return dict(t="table", head=head, rows=rows, refs=refs.split(), cap=cap)
+
+chap("general", "一般婦產科 General Obstetrics and Gynecology", "AUB · cervical screening · fibroids · PID · endometriosis", [
+ ("Abnormal uterine bleeding (FIGO)", [
+  ("FIGO AUB System 2 (PALM-COEIN) classifies causes of AUB in the reproductive years: structural causes are polyp, adenomyosis, leiomyoma and malignancy/hyperplasia (PALM); non-structural causes are coagulopathy, ovulatory dysfunction, endometrial, iatrogenic and not yet classified (COEIN).", "21345435 30198563"),
+  ("FIGO AUB System 1 standardises the nomenclature for normal and abnormal bleeding symptoms; both systems were published together in 2011 and revised in 2018.", "30198563"),
+ ]),
+ ("Uterine fibroids", [
+  ("Relugolix combination therapy for fibroid-associated heavy menstrual bleeding (LIBERTY 1 and 2): response in 73% and 71% vs 19% and 15% with placebo, with improvement in blood loss, pain, anaemia and uterine volume but not fibroid volume. Bone mineral density was similar to placebo with combination therapy but decreased with relugolix monotherapy.", "33596357"),
+ ]),
+ ("Cervical cancer screening and HPV vaccination", [
+  T(["Age / situation", "USPSTF 2018 recommendation"], [["21–29 years", "Cytology every 3 years (A)"], ["30–65 years", "Cytology every 3 years, hrHPV alone every 5 years, or cotesting every 5 years (A)"], ["<21 years", "Do not screen (D)"], [">65 years with adequate prior screening, not high risk", "Do not screen (D)"], ["Hysterectomy with cervix removed, no history of high-grade lesion or cancer", "Do not screen (D)"]], "30140884", "USPSTF 2018 cervical cancer screening"),
+  ("Swedish registry cohort: quadrivalent HPV vaccination was associated with a lower risk of invasive cervical cancer (fully adjusted incidence rate ratio 0.37), and the reduction was largest when vaccinated before age 17 (IRR 0.12).", "32997908"),
+ ]),
+ ("Pelvic infection and endometriosis", [
+  ("CDC STI Treatment Guidelines 2021 added metronidazole to the recommended regimen for pelvic inflammatory disease and updated treatment of gonorrhoea, chlamydia and trichomoniasis.", "34292926"),
+  ("ESHRE endometriosis guideline 2022 (109 recommendations) challenges laparoscopy with histology as the diagnostic gold standard; options for pain are analgesics, medical treatment and surgery, with non-pharmacological approaches also discussed.", "35350465"),
+ ]),
+])
+
+chap("mfm", "母胎醫學 Maternal-Fetal Medicine", "Preeclampsia prevention · preterm birth · diabetes in pregnancy", [
+ ("Preeclampsia prevention and eclampsia", [
+  ("ASPRE: in singleton pregnancies at high risk of preterm preeclampsia (first-trimester screening), aspirin 150 mg/day from 11–14 to 36 weeks reduced preterm preeclampsia from 4.3% to 1.6% (OR 0.38).", "28657417"),
+  ("USPSTF 2021: low-dose aspirin 81 mg/day after 12 weeks of gestation for people at high risk of preeclampsia (B recommendation).", "34581729"),
+  ("Magpie: magnesium sulphate halved the risk of eclampsia (58% lower; 0.8% vs 1.9%) and probably reduces maternal death, without substantive short-term harm to mother or baby.", "12057549"),
+ ]),
+ ("Preterm birth", [
+  ("EPPPIC IPD meta-analysis: in singletons with previous spontaneous preterm birth or short cervix, vaginal progesterone reduced birth <34 weeks (RR 0.78); 17-OHPC showed a smaller, non-significant effect (RR 0.83, 0.68–1.01). In twins, vaginal progesterone did not reduce birth <34 weeks (RR 1.01).", "33773630"),
+  ("OPPTIMUM (vaginal progesterone 200 mg from 22–24 to 34 weeks in women at risk): no significant reduction in preterm birth or composite neonatal outcome, and no benefit or harm on child outcomes at 2 years.", "26921136"),
+  ("ALPS: betamethasone at 34+0 to 36+5 weeks in women at high risk of late preterm delivery reduced the neonatal respiratory composite (11.6% vs 14.4%, RR 0.80). Neonatal hypoglycaemia was more common (24.0% vs 15.0%).", "26842679"),
+  ("BEAM: magnesium sulphate before anticipated early preterm delivery did not reduce the combined outcome of moderate/severe cerebral palsy or death, but moderate or severe cerebral palsy among survivors fell from 3.5% to 1.9% (RR 0.55).", "18753646"),
+ ]),
+ ("Diabetes in pregnancy", [
+  ("HAPO: maternal glucose levels below those diagnostic of diabetes showed strong, continuous associations with birth weight >90th percentile and cord C-peptide >90th percentile, with no obvious threshold at which risk increased.", "18463375"),
+  ("TOBOGM: immediate treatment of gestational diabetes diagnosed before 20 weeks modestly lowered the composite of adverse neonatal outcomes (24.9% vs 30.5%), with no material difference in pregnancy-related hypertension or neonatal lean body mass.", "37144983"),
+  ("MiTy (type 2 diabetes, metformin added to insulin): no difference in the neonatal composite; better glycaemic control, less insulin, less weight gain and fewer caesarean births, but more small-for-gestational-age infants (13% vs 7%).", "32946820"),
+ ]),
+])
+
+chap("rei", "生殖內分泌與不孕症 Reproductive Endocrinology and Infertility", "PCOS · IVF strategy · PGT-A · pregnancy loss · POI", [
+ ("PCOS", [
+  ("2023 International PCOS Guideline: refined diagnostic criteria with a simplified algorithm, and AMH accepted as an alternative to ultrasound in adults only; recognises metabolic and cardiovascular risk, sleep apnoea, psychological features and high-risk status in pregnancy.", "37580037"),
+  ("Letrozole vs clomiphene in PCOS: higher cumulative live birth (27.5% vs 19.1%, rate ratio 1.44) and ovulation (61.7% vs 48.3% of cycles), with no significant difference in congenital anomalies.", "25006718"),
+ ]),
+ ("IVF strategy and PGT-A", [
+  ("Freeze-all in PCOS: higher live birth after first transfer (49.3% vs 42.0%), less pregnancy loss and OHSS (1.3% vs 7.1%), but more preeclampsia (4.4% vs 1.4%) than fresh transfer.", "27509101"),
+  ("Freeze-all in ovulatory women: no difference in live birth (48.7% vs 50.2%), but lower OHSS (0.6% vs 2.0%).", "29320646"),
+  ("PGT-A in women with ≥3 good-quality blastocysts: conventional IVF gave a cumulative live-birth rate noninferior to PGT-A (81.8% vs 77.2%), although clinical pregnancy loss was lower with PGT-A (8.7% vs 12.6%).", "34818479"),
+  ("STAR: PGT-A did not improve ongoing pregnancy overall, per transfer or per intention to treat; a per-transfer benefit in women aged 35–40 was not significant by intention to treat.", "31551155"),
+ ]),
+ ("Pregnancy loss and premature ovarian insufficiency", [
+  ("PROMISE: first-trimester progesterone did not increase live births in unexplained recurrent miscarriage (65.8% vs 63.3%). PRISM: in women with bleeding in early pregnancy, live birth ≥34 weeks was 75% vs 72% (RR 1.03, P=0.08), not significantly higher.", "26605928 | 31067371"),
+  ("ESHRE recurrent pregnancy loss guideline (2022 update): 77 recommendations, most supported by low or very low quality evidence; it explicitly lists investigations and treatments that should not be used.", "36873081"),
+  ("ESHRE/ASRM POI guideline 2024: prevalence about 3.5%; a single FSH >25 IU/L is now sufficient for diagnosis, with repeat FSH and/or AMH when the diagnosis is uncertain.", "39660328 39652037"),
+ ]),
+])
+
+chap("gynonc", "婦科腫瘤 Gynecologic Oncology", "Ovarian · endometrial · cervical cancer · GTD", [
+ ("Ovarian cancer", [
+  ("SOLO-1: maintenance olaparib in newly diagnosed advanced ovarian cancer with BRCA1/2 mutation cut the risk of progression or death by 70% (HR 0.30; 3-year PFS 60% vs 27%).", "30345884"),
+  ("PRIMA: niraparib maintenance after response to first-line platinum prolonged PFS in HRD tumours (21.9 vs 10.4 months, HR 0.43) and in the overall population (13.8 vs 8.2 months, HR 0.62). Grade ≥3 anaemia (31%) and thrombocytopenia (28.7%) were the most common toxicities.", "31562799"),
+  ("LION: in advanced ovarian cancer (FIGO IIB–IV) with macroscopically complete resection and clinically normal nodes, systematic pelvic and para-aortic lymphadenectomy did not improve overall or progression-free survival and increased serious complications.", "30811909"),
+ ]),
+ ("Endometrial cancer", [
+  ("TCGA defined four molecular groups of endometrial carcinoma: POLE ultramutated, microsatellite-instability hypermutated, copy-number low and copy-number high.", "23636398"),
+  ("FIGO 2023 staging adds histological type, lymphovascular space invasion and molecular subclassification, building on TCGA and the ESGO/ESTRO/ESP classification. Example: stage IC = aggressive histology without myometrial invasion; IIB = non-aggressive histology with substantial LVSI.", "37337978"),
+  ("First-line chemotherapy plus PD-1 blockade in advanced/recurrent disease: RUBY (dostarlimab) 24-month PFS in dMMR/MSI-H 61.4% vs 15.7% (HR 0.28). NRG-GY018 (pembrolizumab) 12-month PFS in dMMR 74% vs 38% (HR 0.30), with benefit also in pMMR (HR 0.54).", "36972026 | 36972022"),
+  ("Universal Lynch syndrome screening by MMR immunohistochemistry in newly diagnosed endometrial cancer: Lynch syndrome was confirmed in 2% of women who completed the protocol.", "31679916"),
+  ("Fertility-sparing treatment of stage IA endometrial cancer: pooled complete response within 12 months 86% with LNG-IUS vs 66% with oral progestin.", "39032722"),
+ ]),
+ ("Cervical cancer", [
+  ("LACC: minimally invasive radical hysterectomy (mostly stage IB1) had lower 4.5-year disease-free survival than open surgery (86.0% vs 96.5%; HR 3.74 for recurrence or cervical cancer death).", "30380365"),
+  ("SHAPE: in low-risk cervical cancer (≤2 cm, limited stromal invasion), simple hysterectomy with node assessment was noninferior to radical hysterectomy for 3-year pelvic recurrence (2.52% vs 2.17%) and caused less urinary incontinence and retention.", "38416430"),
+  ("INTERLACE: weekly carboplatin/paclitaxel induction for 6 weeks before chemoradiotherapy in locally advanced disease improved 5-year PFS (72% vs 64%, HR 0.65) and OS (80% vs 72%, HR 0.60).", "39419054"),
+  ("KEYNOTE-A18: pembrolizumab with chemoradiotherapy in high-risk locally advanced cervical cancer improved 24-month PFS (68% vs 57%, HR 0.70).", "38521086"),
+ ]),
+ ("Gestational trophoblastic disease", [
+  ("FIGO 2021: low-risk GTN (FIGO score <7, stages I–III) is treated with single-agent chemotherapy, with survival approaching 100%; high-risk GTN (score ≥7 or stage IV) needs multiagent chemotherapy.", "34669197"),
+  ("Low-risk GTN: first-line methotrexate or actinomycin-D; about 25–30% develop resistance, rising to about 70–80% with WHO scores 5–6.", "33741258"),
+ ]),
+])
+
+chap("urogyn", "泌尿婦科與骨盆重建 Urogynecology and Pelvic Reconstructive Surgery", "Stress and urgency incontinence · POP-Q · mesh counselling", [
+ ("Stress urinary incontinence", [
+  ("TOMUS: retropubic and transobturator midurethral slings were equivalent for 12-month objective success (80.8% vs 77.7%); retropubic slings caused more voiding dysfunction needing surgery (2.7% vs 0%), transobturator slings more neurological symptoms (9.4% vs 4.0%).", "20479459"),
+  ("SISTEr: autologous fascial sling had higher success than Burch colposuspension at 24 months (stress-specific 66% vs 49%) but more UTIs, voiding difficulty and postoperative urge incontinence.", "17517855"),
+ ]),
+ ("Refractory urgency urinary incontinence", [
+  ("ROSETTA: intradetrusor onabotulinumtoxinA 200 U gave a small, statistically significant greater reduction in daily urgency incontinence episodes than sacral neuromodulation (−3.9 vs −3.3) of uncertain clinical importance. UTIs were more frequent (35% vs 11%) and self-catheterisation was needed in 8% at 1 month and 2% at 6 months.", "27701661"),
+ ]),
+ ("Prolapse assessment and mesh counselling", [
+  ("POP-Q is the objective, site-specific system for describing, quantifying and staging pelvic organ support, approved by ICS, AUGS and SGS.", "8694033"),
+  ("Before synthetic mesh for prolapse, counsel about benefits, risks and native tissue alternatives; risks include de novo stress incontinence, visceral injury, dyspareunia, pelvic pain, mesh contraction and exposure requiring reoperation.", "21857223"),
+ ]),
+])
+
+chap("migs", "微創婦科手術 Minimally Invasive Gynecologic Surgery", "Route of surgery · vNOTES · opportunistic salpingectomy", [
+ ("Route of surgery", [
+  ("Malignancy changes the choice of route: in LACC, minimally invasive radical hysterectomy for early cervical cancer had worse disease-free survival than open surgery (4.5-year DFS 86.0% vs 96.5%).", "30380365"),
+  ("HALON: vNOTES hysterectomy was noninferior to total laparoscopic hysterectomy for completion without conversion, with more same-day discharge (77% vs 43%) and shorter stay (0.8 vs 1.3 days).", "30325565"),
+ ]),
+ ("Opportunistic salpingectomy", [
+  ("ACOG Committee Opinion 774: removing the fallopian tubes during surgery for benign disease (e.g. hysterectomy) reduces but does not eliminate ovarian cancer risk. Counselling should cover the role of oophorectomy, because bilateral salpingo-oophorectomy causes surgical menopause.", "30913199"),
+ ]),
+])
+
+chap("endoscopy", "婦科內視鏡 Gynecologic Endoscopy", "Hysteroscopy indications and safety", [
+ ("When hysteroscopy does not help", [
+  ("TRUST: hysteroscopic septum resection did not improve live birth in women with septate uterus and subfertility, pregnancy loss or preterm birth (31% vs 35%, RR 0.88), and one uterine perforation occurred.", "33793794"),
+  ("inSIGHT: routine hysteroscopy before a first IVF cycle in women with a normal transvaginal ultrasound did not improve live birth (57% vs 54%). TROPHY: in recurrent IVF failure with a normal cavity on ultrasound, live birth was 29% in both groups.", "27132052 | 27132053"),
+ ]),
+ ("Distension media safety", [
+  ("AAGL 2013: distension media absorbed systemically in sufficient amounts can cause life-threatening complications, so the physical properties and risks of each medium must be understood for safe diagnostic and operative hysteroscopy.", "23465255"),
+ ]),
+])
+
+chap("fp", "家庭計畫 Family Planning", "LARC · US MEC · emergency contraception · early pregnancy loss", [
+ ("Contraceptive effectiveness and eligibility", [
+  ("CHOICE: failure rate 4.55 per 100 participant-years with pills, patch or ring vs 0.27 with LARC (adjusted HR 21.8); users under 21 on short-acting methods had about twice the risk of older users.", "22621627"),
+  ("US MEC 2024 replaces the 2016 edition: new recommendations for chronic kidney disease and revisions for breastfeeding, postpartum, post-abortion, obesity, surgery and deep vein thrombosis/pulmonary embolism.", "39106314"),
+ ]),
+ ("Emergency contraception", [
+  ("Ulipristal acetate vs levonorgestrel within 72 h: pregnancy 1.8% vs 2.6% (OR 0.68, not significant); between 72 and 120 h all three pregnancies occurred with levonorgestrel. Ulipristal can be used up to 5 days after unprotected intercourse.", "20116841"),
+  ("The levonorgestrel 52 mg IUD was noninferior to the copper IUD for emergency contraception (pregnancy 0.3% vs 0%).", "33503342"),
+ ]),
+ ("Medical management of early pregnancy loss", [
+  ("Mifepristone 200 mg pretreatment before misoprostol increased complete expulsion after one misoprostol dose (83.8% vs 67.1%) and reduced uterine aspiration (8.8% vs 23.5%).", "29874535"),
+ ]),
+])
+
+chap("menopause", "更年期醫學 Menopause Medicine", "WHI · hormone therapy · non-hormonal VMS treatment · GSM", [
+ ("Hormone therapy", [
+  T(["WHI arm", "Raised risk (HR)", "Lower risk (HR)"], [["CEE + MPA (5.2 years, stopped for breast cancer)", "CHD 1.29, invasive breast cancer 1.26, stroke 1.41, PE 2.13", "Colorectal cancer 0.63, hip fracture 0.66"], ["CEE alone, hysterectomy (6.8 years)", "Stroke 1.39", "Hip fracture 0.61; breast cancer 0.77 (not significant)"]], "12117397 15082697", "Women's Health Initiative principal results"),
+  ("NAMS 2022: hormone therapy remains the most effective treatment for vasomotor symptoms and GSM and prevents bone loss and fracture. The benefit–risk ratio is favourable for women younger than 60 or within 10 years of menopause without contraindications, and less favourable when started later because of higher absolute risks of CHD, stroke, VTE and dementia.", "35797481"),
+ ]),
+ ("Non-hormonal treatment of vasomotor symptoms", [
+  ("Neurokinin receptor antagonists: fezolinetant 30 and 45 mg (SKYLIGHT 1) and elinzanetant (OASIS 1 and 2) significantly reduced VMS frequency vs placebo at weeks 4 and 12.", "36924778 39172446"),
+  ("NAMS 2023 non-hormone statement: recommended — CBT, clinical hypnosis, SSRIs/SNRIs, gabapentin, fezolinetant (Level I) and oxybutynin; not recommended — paced respiration, supplements and herbal remedies, among others.", "37252752"),
+ ]),
+ ("Genitourinary syndrome of menopause", [
+  ("GSM affects about 27–84% of postmenopausal women and is underdiagnosed. Low-dose vaginal estrogen, vaginal DHEA, systemic estrogen and ospemifene are effective for moderate to severe GSM; no progestogen is indicated with low-dose vaginal estrogen, DHEA or ospemifene, although endometrial safety has not been studied beyond 1 year.", "32852449"),
+ ]),
+])
+
+chap("pag", "兒童及青少年婦科 Pediatric and Adolescent Gynecology", "Precocious puberty · adolescent HMB · torsion · Müllerian agenesis", [
+ ("Puberty and amenorrhoea", [
+  ("Central precocious puberty: activation of the hypothalamic–pituitary–gonadal axis before age 8 in girls (9 in boys); most cases in girls are idiopathic, MKRN3 defects cause familial disease, and GnRH agonists are the standard treatment.", "26852255"),
+  ("Müllerian agenesis (MRKH) affects 1 in 4,500–5,000 females and usually presents as primary amenorrhoea with typical growth and pubertal development. Management includes evaluation for associated congenital anomalies and psychosocial counselling.", "29266078"),
+ ]),
+ ("Adolescent heavy menstrual bleeding", [
+  ("Evaluate adolescents with heavy menstrual bleeding for anaemia (including ferritin), endocrine causes of anovulation and a bleeding disorder, coordinating with haematology. First-line treatment of acute bleeding is medical.", "31441825"),
+ ]),
+ ("Adnexal torsion", [
+  ("In adolescents up to 46% of torsions involve an ovary without a mass; most associated lesions are functional cysts or benign teratomas. When torsion is suspected, prompt diagnostic laparoscopy is indicated to preserve ovarian function and fertility.", "31348225"),
+ ]),
+])
+
+chap("obmed", "產科內科學 Obstetric Medicine", "Chronic hypertension · PPCM · thyroid · epilepsy · autoimmune · VTE", [
+ ("Hypertension and heart", [
+  ("CHAP: treating mild chronic hypertension to <140/90 mm Hg lowered the composite of preeclampsia with severe features, medically indicated birth <35 weeks, abruption or fetal/neonatal death (30.2% vs 37.0%, aRR 0.82) without increasing small-for-gestational-age birth.", "35363951"),
+  ("Peripartum cardiomyopathy: bromocriptine added to heart failure therapy was associated with high rates of full LV recovery; 1-week and 8-week courses did not differ significantly (trend favouring 8 weeks).", "28934837"),
+ ]),
+ ("Thyroid", [
+  ("ATA 2017 pregnancy guideline covers interpretation of thyroid function tests in pregnancy, iodine nutrition, autoantibodies, hypothyroidism, thyrotoxicosis, nodules and cancer, postpartum thyroid disease and screening.", "28056690"),
+  ("Levothyroxine started at 8–20 weeks for subclinical hypothyroidism or hypothyroxinaemia did not improve child IQ or other outcomes to age 5.", "28249134"),
+ ]),
+ ("Epilepsy, rheumatic disease and VTE", [
+  ("NEAD: in utero valproate exposure lowered IQ at age 3 (mean 92 vs 101 with lamotrigine, 99 with phenytoin, 98 with carbamazepine), in a dose-dependent manner.", "19369666"),
+  ("ACR 2020 reproductive health guideline: use effective contraception and plan pregnancy during disease quiescence on pregnancy-compatible medication, with obstetric collaboration.", "32090480"),
+  ("ASH 2018: LMWH preferred over unfractionated heparin for acute VTE; antepartum prophylaxis strongly recommended after unprovoked or hormonally associated VTE, and conditionally not recommended after VTE with a resolved non-hormonal provoking factor.", "30482767"),
+ ]),
+])
+
+chap("fpmrs", "女性骨盆醫學與重建手術 Female Pelvic Medicine and Reconstructive Surgery", "Apical prolapse surgery · mesh · obstetric anal sphincter injury", [
+ ("Prolapse surgery", [
+  ("OPTIMAL: uterosacral ligament suspension and sacrospinous ligament fixation had similar 2-year surgical success (59.2% vs 60.5%) and serious adverse events (about 16.5%); perioperative pelvic muscle training added no benefit.", "24618964"),
+  ("PROSPECT: mesh or biological graft augmentation of primary transvaginal anterior/posterior repair did not improve effectiveness or quality of life at 1 year, and more than 1 in 10 women had a mesh complication.", "28010989"),
+ ]),
+ ("Obstetric anal sphincter injury (OASIS)", [
+  ("Anal incontinence after OASIS rises with tear grade: mean 22.4% (3a), 24.9% (3b), 26.8% (3c) and 28.6% (fourth degree); 3c (OR 1.79) and fourth-degree tears (OR 2.37) carry significantly higher risk than 3a.", "36379266"),
+  ("The degree of sphincter tear measured intrapartum was the most important factor for anal incontinence after primary repair, and better pelvic floor muscle strength was associated with fewer symptoms.", "27613623"),
+  ("After primary repair, 45% reported some faecal incontinence and forceps delivery doubled the risk; residual sphincter damage did not correlate directly with incontinence severity.", "30387531"),
+ ]),
+])
+
+chap("genetics", "生殖遺傳學 Reproductive Genetics", "cfDNA · CMA · prenatal exome · carrier screening", [
+ ("Aneuploidy screening", [
+  ("NEXT (routine-risk population, ~12.5 weeks): cfDNA detected 38/38 trisomy 21 cases vs 78.9% with standard screening, with false-positive rate 0.06% vs 5.4% and PPV 80.9% vs 3.4%.", "25830321"),
+  ("ACOG PB 226: every patient should be counselled in each pregnancy about options for chromosomal screening and diagnostic testing; no single test is superior in all circumstances.", "32804883"),
+ ]),
+ ("Diagnostic testing after an anomaly", [
+  ("Prenatal chromosomal microarray found all aneuploidies and unbalanced rearrangements seen on karyotype (but not balanced translocations or triploidy), plus clinically relevant CNVs in 6.0% of fetuses with a structural anomaly and 1.7% of those tested for maternal age or positive screening when karyotype was normal.", "23215555"),
+  ("Exome sequencing of fetuses with structural anomalies and normal karyotype/CMA added a diagnostic variant in 8.5% (PAGE) and 10% (Petrovski).", "30712880 30712878"),
+ ]),
+ ("Carrier screening", [
+  ("ACMG 2021: carrier screening moved from ethnicity-based conditions to panethnic screening (cystic fibrosis, then spinal muscular atrophy); next-generation sequencing enables a defined, equitable approach to screening for autosomal recessive and X-linked conditions.", "34285390"),
+ ]),
+])
+
+chap("hro", "高危險妊娠 High-Risk Obstetrics", "Postpartum haemorrhage · placenta accreta · twins · breech · induction · stillbirth", [
+ ("Postpartum haemorrhage", [
+  ("WOMAN: tranexamic acid reduced death due to bleeding in postpartum haemorrhage (1.5% vs 1.9%, RR 0.81), especially when given within 3 h of birth (RR 0.69), without reducing hysterectomy or increasing thromboembolic events.", "28456509"),
+  ("E-MOTIVE: a calibrated blood-collection drape for early detection plus a first-response bundle (uterine massage, oxytocics, tranexamic acid, IV fluids, examination, escalation) cut severe PPH, laparotomy for bleeding or death from 4.3% to 1.6% (RR 0.40) after vaginal birth.", "37158447"),
+ ]),
+ ("Placenta accreta spectrum", [
+  ("The most common risk factor is previous caesarean delivery, with risk rising with each additional caesarean; normal ultrasound does not exclude PAS, so clinical risk factors are equally important.", "30461695"),
+  ("Plan delivery at a level III–IV centre before labour or bleeding, avoid placental disruption, and perform caesarean hysterectomy with the placenta left in situ, with a multidisciplinary team and massive transfusion capability.", "30461695"),
+ ]),
+ ("Twins and breech", [
+  ("Eurofetus: for severe TTTS before 26 weeks, laser coagulation of anastomoses gave higher survival of at least one twin to 28 days (76% vs 56%) and less cystic PVL than serial amnioreduction.", "15238624"),
+  ("To minimise perinatal death, consider delivery of uncomplicated dichorionic twins at 37 weeks and monochorionic twins at 36 weeks.", "27599496"),
+  ("Term Breech Trial: planned caesarean reduced perinatal mortality or serious neonatal morbidity (1.6% vs 5.0%, RR 0.33) with similar serious maternal morbidity.", "11052579"),
+ ]),
+ ("Timing of delivery and stillbirth", [
+  ("ARRIVE: induction at 39 weeks in low-risk nulliparous women did not significantly lower the perinatal composite (4.3% vs 5.4%) but lowered caesarean delivery (18.6% vs 22.2%).", "30089070"),
+  ("Stillbirth occurs in about 1 in 160 US deliveries; evaluation should include fetal autopsy, gross and histological examination of placenta, cord and membranes, and genetic evaluation.", "32004519"),
+ ]),
+])
