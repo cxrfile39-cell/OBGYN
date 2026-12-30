@@ -1,6 +1,6 @@
 # 婦產科次專科重點筆記
 
-更新：2026-12-30　內容 110 條、來源 116 筆。此檔由 `build.py` 產生，請改 `content.py`。網頁版：https://cxrfile39-cell.github.io/OBGYN/notes/
+更新：2026-12-30　內容 120 條、來源 126 筆。此檔由 `build.py` 產生，請改 `content.py`。網頁版：https://cxrfile39-cell.github.io/OBGYN/notes/
 
 個人整理，僅供參考；非任何學會或醫院的官方文件，不能取代院內規範或原始文獻。
 
@@ -57,6 +57,10 @@ USPSTF 2018 cervical cancer screening [[4]](#r4)
 - CDC STI Treatment Guidelines 2021 added metronidazole to the recommended regimen for pelvic inflammatory disease and updated treatment of gonorrhoea, chlamydia and trichomoniasis. [[6]](#r6)
 - ESHRE endometriosis guideline 2022 (109 recommendations) challenges laparoscopy with histology as the diagnostic gold standard; options for pain are analgesics, medical treatment and surgery, with non-pharmacological approaches also discussed. [[7]](#r7)
 
+### Endometrial hyperplasia
+
+- Non-atypical endometrial hyperplasia (Norwegian RCT of LNG-IUS vs two oral MPA 10 mg regimens for 6 months): after an initial complete response, 41% relapsed histologically within 24 months of stopping therapy, with similar rates in all three arms; relapse depended on menopausal status and estrogen level, so continued surveillance and longer progestogen therapy should be considered. [[8]](#r8)
+
 <a id="mfm"></a>
 
 ## 母胎醫學 Maternal-Fetal Medicine
@@ -65,30 +69,30 @@ USPSTF 2018 cervical cancer screening [[4]](#r4)
 
 ### Preeclampsia prevention and eclampsia
 
-- ASPRE: in singleton pregnancies at high risk of preterm preeclampsia (first-trimester screening), aspirin 150 mg/day from 11–14 to 36 weeks reduced preterm preeclampsia from 4.3% to 1.6% (OR 0.38). [[8]](#r8)
-- PROGNOSIS: in women with clinically suspected preeclampsia at 24–36+6 weeks, an sFlt-1:PlGF ratio ≤38 ruled out preeclampsia within the next week (NPV 99.3%); a ratio >38 had a PPV of 36.7% for preeclampsia within 4 weeks. [[9]](#r9)
-- USPSTF 2021: low-dose aspirin 81 mg/day after 12 weeks of gestation for people at high risk of preeclampsia (B recommendation). [[10]](#r10)
-- Magpie: magnesium sulphate halved the risk of eclampsia (58% lower; 0.8% vs 1.9%) and probably reduces maternal death, without substantive short-term harm to mother or baby. [[11]](#r11)
+- ASPRE: in singleton pregnancies at high risk of preterm preeclampsia (first-trimester screening), aspirin 150 mg/day from 11–14 to 36 weeks reduced preterm preeclampsia from 4.3% to 1.6% (OR 0.38). [[9]](#r9)
+- PROGNOSIS: in women with clinically suspected preeclampsia at 24–36+6 weeks, an sFlt-1:PlGF ratio ≤38 ruled out preeclampsia within the next week (NPV 99.3%); a ratio >38 had a PPV of 36.7% for preeclampsia within 4 weeks. [[10]](#r10)
+- USPSTF 2021: low-dose aspirin 81 mg/day after 12 weeks of gestation for people at high risk of preeclampsia (B recommendation). [[11]](#r11)
+- Magpie: magnesium sulphate halved the risk of eclampsia (58% lower; 0.8% vs 1.9%) and probably reduces maternal death, without substantive short-term harm to mother or baby. [[12]](#r12)
 
 ### Preterm birth
 
-- EPPPIC IPD meta-analysis: in singletons with previous spontaneous preterm birth or short cervix, vaginal progesterone reduced birth &lt;34 weeks (RR 0.78); 17-OHPC showed a smaller, non-significant effect (RR 0.83, 0.68–1.01). [[12]](#r12) In twins, vaginal progesterone did not reduce birth &lt;34 weeks (RR 1.01). [[12]](#r12)
-- OPPTIMUM (vaginal progesterone 200 mg from 22–24 to 34 weeks in women at risk): no significant reduction in preterm birth or composite neonatal outcome, and no benefit or harm on child outcomes at 2 years. [[13]](#r13)
-- ALPS: betamethasone at 34+0 to 36+5 weeks in women at high risk of late preterm delivery reduced the neonatal respiratory composite (11.6% vs 14.4%, RR 0.80). [[14]](#r14) Neonatal hypoglycaemia was more common (24.0% vs 15.0%). [[14]](#r14)
-- BEAM: magnesium sulphate before anticipated early preterm delivery did not reduce the combined outcome of moderate/severe cerebral palsy or death, but moderate or severe cerebral palsy among survivors fell from 3.5% to 1.9% (RR 0.55). [[15]](#r15)
-- Cerclage for prior spontaneous preterm birth &lt;34 weeks with cervical length &lt;25 mm reduced previable birth and perinatal mortality, but reduced birth &lt;35 weeks only when cervical length was &lt;15 mm. [[16]](#r16)
-- ORACLE I (PPROM): erythromycin improved neonatal outcomes and prolonged pregnancy; co-amoxiclav also prolonged pregnancy but increased neonatal necrotising enterocolitis and should not be used routinely. [[17]](#r17)
+- EPPPIC IPD meta-analysis: in singletons with previous spontaneous preterm birth or short cervix, vaginal progesterone reduced birth &lt;34 weeks (RR 0.78); 17-OHPC showed a smaller, non-significant effect (RR 0.83, 0.68–1.01). [[13]](#r13) In twins, vaginal progesterone did not reduce birth &lt;34 weeks (RR 1.01). [[13]](#r13)
+- OPPTIMUM (vaginal progesterone 200 mg from 22–24 to 34 weeks in women at risk): no significant reduction in preterm birth or composite neonatal outcome, and no benefit or harm on child outcomes at 2 years. [[14]](#r14)
+- ALPS: betamethasone at 34+0 to 36+5 weeks in women at high risk of late preterm delivery reduced the neonatal respiratory composite (11.6% vs 14.4%, RR 0.80). [[15]](#r15) Neonatal hypoglycaemia was more common (24.0% vs 15.0%). [[15]](#r15)
+- BEAM: magnesium sulphate before anticipated early preterm delivery did not reduce the combined outcome of moderate/severe cerebral palsy or death, but moderate or severe cerebral palsy among survivors fell from 3.5% to 1.9% (RR 0.55). [[16]](#r16)
+- Cerclage for prior spontaneous preterm birth &lt;34 weeks with cervical length &lt;25 mm reduced previable birth and perinatal mortality, but reduced birth &lt;35 weeks only when cervical length was &lt;15 mm. [[17]](#r17)
+- ORACLE I (PPROM): erythromycin improved neonatal outcomes and prolonged pregnancy; co-amoxiclav also prolonged pregnancy but increased neonatal necrotising enterocolitis and should not be used routinely. [[18]](#r18)
 
 ### Diabetes in pregnancy
 
-- HAPO: maternal glucose levels below those diagnostic of diabetes showed strong, continuous associations with birth weight >90th percentile and cord C-peptide >90th percentile, with no obvious threshold at which risk increased. [[18]](#r18)
-- TOBOGM: immediate treatment of gestational diabetes diagnosed before 20 weeks modestly lowered the composite of adverse neonatal outcomes (24.9% vs 30.5%), with no material difference in pregnancy-related hypertension or neonatal lean body mass. [[19]](#r19)
-- MiTy (type 2 diabetes, metformin added to insulin): no difference in the neonatal composite; better glycaemic control, less insulin, less weight gain and fewer caesarean births, but more small-for-gestational-age infants (13% vs 7%). [[20]](#r20)
+- HAPO: maternal glucose levels below those diagnostic of diabetes showed strong, continuous associations with birth weight >90th percentile and cord C-peptide >90th percentile, with no obvious threshold at which risk increased. [[19]](#r19)
+- TOBOGM: immediate treatment of gestational diabetes diagnosed before 20 weeks modestly lowered the composite of adverse neonatal outcomes (24.9% vs 30.5%), with no material difference in pregnancy-related hypertension or neonatal lean body mass. [[20]](#r20)
+- MiTy (type 2 diabetes, metformin added to insulin): no difference in the neonatal composite; better glycaemic control, less insulin, less weight gain and fewer caesarean births, but more small-for-gestational-age infants (13% vs 7%). [[21]](#r21)
 
 ### Fetal growth restriction
 
-- DIGITAT: for suspected growth restriction at term, induction vs expectant monitoring gave no important difference in the composite adverse neonatal outcome (5.3% vs 6.1%) or caesarean rate (14.0% vs 13.7%); induced babies were born about 10 days earlier and 130 g lighter. [[21]](#r21)
-- TRUFFLE (early FGR, 26–32 weeks): survival without neuroimpairment at 2 years did not differ significantly between CTG short-term variation and ductus venosus–based timing, but among survivors more were free of neuroimpairment when delivery was timed by late ductus venosus changes (95% vs 85%). [[22]](#r22)
+- DIGITAT: for suspected growth restriction at term, induction vs expectant monitoring gave no important difference in the composite adverse neonatal outcome (5.3% vs 6.1%) or caesarean rate (14.0% vs 13.7%); induced babies were born about 10 days earlier and 130 g lighter. [[22]](#r22)
+- TRUFFLE (early FGR, 26–32 weeks): survival without neuroimpairment at 2 years did not differ significantly between CTG short-term variation and ductus venosus–based timing, but among survivors more were free of neuroimpairment when delivery was timed by late ductus venosus changes (95% vs 85%). [[23]](#r23)
 
 <a id="rei"></a>
 
@@ -98,21 +102,26 @@ USPSTF 2018 cervical cancer screening [[4]](#r4)
 
 ### PCOS
 
-- 2023 International PCOS Guideline: refined diagnostic criteria with a simplified algorithm, and AMH accepted as an alternative to ultrasound in adults only; recognises metabolic and cardiovascular risk, sleep apnoea, psychological features and high-risk status in pregnancy. [[23]](#r23)
-- Letrozole vs clomiphene in PCOS: higher cumulative live birth (27.5% vs 19.1%, rate ratio 1.44) and ovulation (61.7% vs 48.3% of cycles), with no significant difference in congenital anomalies. [[24]](#r24)
+- 2023 International PCOS Guideline: refined diagnostic criteria with a simplified algorithm, and AMH accepted as an alternative to ultrasound in adults only; recognises metabolic and cardiovascular risk, sleep apnoea, psychological features and high-risk status in pregnancy. [[24]](#r24)
+- Letrozole vs clomiphene in PCOS: higher cumulative live birth (27.5% vs 19.1%, rate ratio 1.44) and ovulation (61.7% vs 48.3% of cycles), with no significant difference in congenital anomalies. [[25]](#r25)
 
 ### IVF strategy and PGT-A
 
-- Freeze-all in PCOS: higher live birth after first transfer (49.3% vs 42.0%), less pregnancy loss and OHSS (1.3% vs 7.1%), but more preeclampsia (4.4% vs 1.4%) than fresh transfer. [[25]](#r25)
-- Freeze-all in ovulatory women: no difference in live birth (48.7% vs 50.2%), but lower OHSS (0.6% vs 2.0%). [[26]](#r26)
-- PGT-A in women with ≥3 good-quality blastocysts: conventional IVF gave a cumulative live-birth rate noninferior to PGT-A (81.8% vs 77.2%), although clinical pregnancy loss was lower with PGT-A (8.7% vs 12.6%). [[27]](#r27)
-- STAR: PGT-A did not improve ongoing pregnancy overall, per transfer or per intention to treat; a per-transfer benefit in women aged 35–40 was not significant by intention to treat. [[28]](#r28)
+- Freeze-all in PCOS: higher live birth after first transfer (49.3% vs 42.0%), less pregnancy loss and OHSS (1.3% vs 7.1%), but more preeclampsia (4.4% vs 1.4%) than fresh transfer. [[26]](#r26)
+- Freeze-all in ovulatory women: no difference in live birth (48.7% vs 50.2%), but lower OHSS (0.6% vs 2.0%). [[27]](#r27)
+- PGT-A in women with ≥3 good-quality blastocysts: conventional IVF gave a cumulative live-birth rate noninferior to PGT-A (81.8% vs 77.2%), although clinical pregnancy loss was lower with PGT-A (8.7% vs 12.6%). [[28]](#r28)
+- STAR: PGT-A did not improve ongoing pregnancy overall, per transfer or per intention to treat; a per-transfer benefit in women aged 35–40 was not significant by intention to treat. [[29]](#r29)
 
 ### Pregnancy loss and premature ovarian insufficiency
 
-- PROMISE: first-trimester progesterone did not increase live births in unexplained recurrent miscarriage (65.8% vs 63.3%). [[29]](#r29) PRISM: in women with bleeding in early pregnancy, live birth ≥34 weeks was 75% vs 72% (RR 1.03, P=0.08), not significantly higher. [[30]](#r30)
-- ESHRE recurrent pregnancy loss guideline (2022 update): 77 recommendations, most supported by low or very low quality evidence; it explicitly lists investigations and treatments that should not be used. [[31]](#r31)
-- ESHRE/ASRM POI guideline 2024: prevalence about 3.5%; a single FSH >25 IU/L is now sufficient for diagnosis, with repeat FSH and/or AMH when the diagnosis is uncertain. [[32]](#r32)[[33]](#r33)
+- PROMISE: first-trimester progesterone did not increase live births in unexplained recurrent miscarriage (65.8% vs 63.3%). [[30]](#r30) PRISM: in women with bleeding in early pregnancy, live birth ≥34 weeks was 75% vs 72% (RR 1.03, P=0.08), not significantly higher. [[31]](#r31)
+- ESHRE recurrent pregnancy loss guideline (2022 update): 77 recommendations, most supported by low or very low quality evidence; it explicitly lists investigations and treatments that should not be used. [[32]](#r32)
+- ESHRE/ASRM POI guideline 2024: prevalence about 3.5%; a single FSH >25 IU/L is now sufficient for diagnosis, with repeat FSH and/or AMH when the diagnosis is uncertain. [[33]](#r33)[[34]](#r34)
+
+### OHSS prevention and IUI vs IVF
+
+- Cochrane (GnRH antagonist cycles): a GnRH agonist trigger instead of HCG lowered OHSS in fresh autologous cycles (OR 0.15) but also lowered live birth (OR 0.47) and raised early miscarriage; the pregnancy deficit depended on the type of luteal phase support. [[35]](#r35)
+- RCT in unexplained or mild male subfertility: healthy child birth was 52% with IVF-single embryo transfer, 43% with modified natural cycle IVF and 47% with IUI plus ovarian stimulation, with multiple pregnancy rates of 6%, 5% and 7%; IVF strategies were non-inferior to IUI with stimulation. [[36]](#r36)
 
 <a id="gynonc"></a>
 
@@ -122,37 +131,42 @@ USPSTF 2018 cervical cancer screening [[4]](#r4)
 
 ### Ovarian cancer
 
-- SOLO-1: maintenance olaparib in newly diagnosed advanced ovarian cancer with BRCA1/2 mutation cut the risk of progression or death by 70% (HR 0.30; 3-year PFS 60% vs 27%). [[34]](#r34)
-- PRIMA: niraparib maintenance after response to first-line platinum prolonged PFS in HRD tumours (21.9 vs 10.4 months, HR 0.43) and in the overall population (13.8 vs 8.2 months, HR 0.62). [[35]](#r35) Grade ≥3 anaemia (31%) and thrombocytopenia (28.7%) were the most common toxicities. [[35]](#r35)
-- LION: in advanced ovarian cancer (FIGO IIB–IV) with macroscopically complete resection and clinically normal nodes, systematic pelvic and para-aortic lymphadenectomy did not improve overall or progression-free survival and increased serious complications. [[36]](#r36)
-- Neoadjuvant chemotherapy with interval debulking was noninferior to primary debulking for bulky stage IIIC–IV disease (EORTC 55971 HR for death 0.98; CHORUS 0.87), with fewer postoperative adverse events. [[37]](#r37)[[38]](#r38) Complete resection of all macroscopic disease was the strongest predictor of survival. [[37]](#r37)
-- OVHIPEC (stage III after neoadjuvant chemotherapy): adding HIPEC with cisplatin to interval cytoreductive surgery improved recurrence-free survival (14.2 vs 10.7 months, HR 0.66) and overall survival (45.7 vs 33.9 months, HR 0.67). [[39]](#r39)
-- GOG-218: bevacizumab with chemotherapy and continued as maintenance prolonged PFS (14.1 vs 10.3 months, HR 0.717) without an overall survival difference; hypertension requiring treatment was more common. [[40]](#r40)
-- UKCTOCS: after 16.3 years, annual multimodal or ultrasound screening did not reduce ovarian and tubal cancer deaths; the stage shift with multimodal screening did not translate into lives saved. [[41]](#r41)
+- SOLO-1: maintenance olaparib in newly diagnosed advanced ovarian cancer with BRCA1/2 mutation cut the risk of progression or death by 70% (HR 0.30; 3-year PFS 60% vs 27%). [[37]](#r37)
+- PRIMA: niraparib maintenance after response to first-line platinum prolonged PFS in HRD tumours (21.9 vs 10.4 months, HR 0.43) and in the overall population (13.8 vs 8.2 months, HR 0.62). [[38]](#r38) Grade ≥3 anaemia (31%) and thrombocytopenia (28.7%) were the most common toxicities. [[38]](#r38)
+- LION: in advanced ovarian cancer (FIGO IIB–IV) with macroscopically complete resection and clinically normal nodes, systematic pelvic and para-aortic lymphadenectomy did not improve overall or progression-free survival and increased serious complications. [[39]](#r39)
+- Neoadjuvant chemotherapy with interval debulking was noninferior to primary debulking for bulky stage IIIC–IV disease (EORTC 55971 HR for death 0.98; CHORUS 0.87), with fewer postoperative adverse events. [[40]](#r40)[[41]](#r41) Complete resection of all macroscopic disease was the strongest predictor of survival. [[40]](#r40)
+- OVHIPEC (stage III after neoadjuvant chemotherapy): adding HIPEC with cisplatin to interval cytoreductive surgery improved recurrence-free survival (14.2 vs 10.7 months, HR 0.66) and overall survival (45.7 vs 33.9 months, HR 0.67). [[42]](#r42)
+- GOG-218: bevacizumab with chemotherapy and continued as maintenance prolonged PFS (14.1 vs 10.3 months, HR 0.717) without an overall survival difference; hypertension requiring treatment was more common. [[43]](#r43)
+- UKCTOCS: after 16.3 years, annual multimodal or ultrasound screening did not reduce ovarian and tubal cancer deaths; the stage shift with multimodal screening did not translate into lives saved. [[44]](#r44)
 
 ### Endometrial cancer
 
-- TCGA defined four molecular groups of endometrial carcinoma: POLE ultramutated, microsatellite-instability hypermutated, copy-number low and copy-number high. [[42]](#r42)
-- FIGO 2023 staging adds histological type, lymphovascular space invasion and molecular subclassification, building on TCGA and the ESGO/ESTRO/ESP classification. [[43]](#r43) Example: stage IC = aggressive histology without myometrial invasion; IIB = non-aggressive histology with substantial LVSI. [[43]](#r43)
-- First-line chemotherapy plus PD-1 blockade in advanced/recurrent disease: RUBY (dostarlimab) 24-month PFS in dMMR/MSI-H 61.4% vs 15.7% (HR 0.28). [[44]](#r44) NRG-GY018 (pembrolizumab) 12-month PFS in dMMR 74% vs 38% (HR 0.30), with benefit also in pMMR (HR 0.54). [[45]](#r45)
-- Universal Lynch syndrome screening by MMR immunohistochemistry in newly diagnosed endometrial cancer: Lynch syndrome was confirmed in 2% of women who completed the protocol. [[46]](#r46)
-- Fertility-sparing treatment of stage IA endometrial cancer: pooled complete response within 12 months 86% with LNG-IUS vs 66% with oral progestin. [[47]](#r47)
+- TCGA defined four molecular groups of endometrial carcinoma: POLE ultramutated, microsatellite-instability hypermutated, copy-number low and copy-number high. [[45]](#r45)
+- FIGO 2023 staging adds histological type, lymphovascular space invasion and molecular subclassification, building on TCGA and the ESGO/ESTRO/ESP classification. [[46]](#r46) Example: stage IC = aggressive histology without myometrial invasion; IIB = non-aggressive histology with substantial LVSI. [[46]](#r46)
+- First-line chemotherapy plus PD-1 blockade in advanced/recurrent disease: RUBY (dostarlimab) 24-month PFS in dMMR/MSI-H 61.4% vs 15.7% (HR 0.28). [[47]](#r47) NRG-GY018 (pembrolizumab) 12-month PFS in dMMR 74% vs 38% (HR 0.30), with benefit also in pMMR (HR 0.54). [[48]](#r48)
+- Universal Lynch syndrome screening by MMR immunohistochemistry in newly diagnosed endometrial cancer: Lynch syndrome was confirmed in 2% of women who completed the protocol. [[49]](#r49)
+- Fertility-sparing treatment of stage IA endometrial cancer: pooled complete response within 12 months 86% with LNG-IUS vs 66% with oral progestin. [[50]](#r50)
 
 ### Cervical cancer
 
-- LACC: minimally invasive radical hysterectomy (mostly stage IB1) had lower 4.5-year disease-free survival than open surgery (86.0% vs 96.5%; HR 3.74 for recurrence or cervical cancer death). [[48]](#r48)
-- SHAPE: in low-risk cervical cancer (≤2 cm, limited stromal invasion), simple hysterectomy with node assessment was noninferior to radical hysterectomy for 3-year pelvic recurrence (2.52% vs 2.17%) and caused less urinary incontinence and retention. [[49]](#r49)
-- INTERLACE: weekly carboplatin/paclitaxel induction for 6 weeks before chemoradiotherapy in locally advanced disease improved 5-year PFS (72% vs 64%, HR 0.65) and OS (80% vs 72%, HR 0.60). [[50]](#r50)
-- KEYNOTE-A18: pembrolizumab with chemoradiotherapy in high-risk locally advanced cervical cancer improved 24-month PFS (68% vs 57%, HR 0.70). [[51]](#r51)
+- LACC: minimally invasive radical hysterectomy (mostly stage IB1) had lower 4.5-year disease-free survival than open surgery (86.0% vs 96.5%; HR 3.74 for recurrence or cervical cancer death). [[51]](#r51)
+- SHAPE: in low-risk cervical cancer (≤2 cm, limited stromal invasion), simple hysterectomy with node assessment was noninferior to radical hysterectomy for 3-year pelvic recurrence (2.52% vs 2.17%) and caused less urinary incontinence and retention. [[52]](#r52)
+- INTERLACE: weekly carboplatin/paclitaxel induction for 6 weeks before chemoradiotherapy in locally advanced disease improved 5-year PFS (72% vs 64%, HR 0.65) and OS (80% vs 72%, HR 0.60). [[53]](#r53)
+- KEYNOTE-A18: pembrolizumab with chemoradiotherapy in high-risk locally advanced cervical cancer improved 24-month PFS (68% vs 57%, HR 0.70). [[54]](#r54)
 
 ### Gestational trophoblastic disease
 
-- FIGO 2021: low-risk GTN (FIGO score &lt;7, stages I–III) is treated with single-agent chemotherapy, with survival approaching 100%; high-risk GTN (score ≥7 or stage IV) needs multiagent chemotherapy. [[52]](#r52)
-- Low-risk GTN: first-line methotrexate or actinomycin-D; about 25–30% develop resistance, rising to about 70–80% with WHO scores 5–6. [[53]](#r53)
+- FIGO 2021: low-risk GTN (FIGO score &lt;7, stages I–III) is treated with single-agent chemotherapy, with survival approaching 100%; high-risk GTN (score ≥7 or stage IV) needs multiagent chemotherapy. [[55]](#r55)
+- Low-risk GTN: first-line methotrexate or actinomycin-D; about 25–30% develop resistance, rising to about 70–80% with WHO scores 5–6. [[56]](#r56)
 
 ### Vulvar cancer
 
-- GROINSS-V: in early-stage unifocal vulvar cancer with a negative sentinel node, groin recurrence was 2.3% and 3-year survival 97%; sentinel node dissection alone caused far less wound breakdown, cellulitis, recurrent erysipelas and lymphoedema than inguinofemoral lymphadenectomy. [[54]](#r54)
+- GROINSS-V: in early-stage unifocal vulvar cancer with a negative sentinel node, groin recurrence was 2.3% and 3-year survival 97%; sentinel node dissection alone caused far less wound breakdown, cellulitis, recurrent erysipelas and lymphoedema than inguinofemoral lymphadenectomy. [[57]](#r57)
+
+### Endometrial cancer: nodes and adjuvant therapy
+
+- FIRES: indocyanine green sentinel node mapping succeeded in 86%; sensitivity for node-positive disease was 97.2% and negative predictive value 99.6%, so sentinel node biopsy can replace lymphadenectomy for staging, although it misses about 3% of node-positive cases. [[58]](#r58)
+- PORTEC-3 (high-risk endometrial cancer): chemoradiotherapy vs radiotherapy alone did not significantly improve 5-year overall survival (81.8% vs 76.7%) but improved failure-free survival (75.5% vs 68.6%), at the cost of more grade 3 or worse adverse events (60% vs 12%). [[59]](#r59)
 
 <a id="urogyn"></a>
 
@@ -162,18 +176,18 @@ USPSTF 2018 cervical cancer screening [[4]](#r4)
 
 ### Stress urinary incontinence
 
-- TOMUS: retropubic and transobturator midurethral slings were equivalent for 12-month objective success (80.8% vs 77.7%); retropubic slings caused more voiding dysfunction needing surgery (2.7% vs 0%), transobturator slings more neurological symptoms (9.4% vs 4.0%). [[55]](#r55)
-- SISTEr: autologous fascial sling had higher success than Burch colposuspension at 24 months (stress-specific 66% vs 49%) but more UTIs, voiding difficulty and postoperative urge incontinence. [[56]](#r56)
+- TOMUS: retropubic and transobturator midurethral slings were equivalent for 12-month objective success (80.8% vs 77.7%); retropubic slings caused more voiding dysfunction needing surgery (2.7% vs 0%), transobturator slings more neurological symptoms (9.4% vs 4.0%). [[60]](#r60)
+- SISTEr: autologous fascial sling had higher success than Burch colposuspension at 24 months (stress-specific 66% vs 49%) but more UTIs, voiding difficulty and postoperative urge incontinence. [[61]](#r61)
 
 ### Refractory urgency urinary incontinence
 
-- ROSETTA: intradetrusor onabotulinumtoxinA 200 U gave a small, statistically significant greater reduction in daily urgency incontinence episodes than sacral neuromodulation (−3.9 vs −3.3) of uncertain clinical importance. [[57]](#r57) UTIs were more frequent (35% vs 11%) and self-catheterisation was needed in 8% at 1 month and 2% at 6 months. [[57]](#r57)
-- Strong anticholinergic drugs are associated with dementia in a dose-dependent manner; for bladder antimuscarinics, adjusted OR 1.65 with >1095 total standardised daily doses (nested case–control study). [[58]](#r58)
+- ROSETTA: intradetrusor onabotulinumtoxinA 200 U gave a small, statistically significant greater reduction in daily urgency incontinence episodes than sacral neuromodulation (−3.9 vs −3.3) of uncertain clinical importance. [[62]](#r62) UTIs were more frequent (35% vs 11%) and self-catheterisation was needed in 8% at 1 month and 2% at 6 months. [[62]](#r62)
+- Strong anticholinergic drugs are associated with dementia in a dose-dependent manner; for bladder antimuscarinics, adjusted OR 1.65 with >1095 total standardised daily doses (nested case–control study). [[63]](#r63)
 
 ### Prolapse assessment and mesh counselling
 
-- POP-Q is the objective, site-specific system for describing, quantifying and staging pelvic organ support, approved by ICS, AUGS and SGS. [[59]](#r59)
-- Before synthetic mesh for prolapse, counsel about benefits, risks and native tissue alternatives; risks include de novo stress incontinence, visceral injury, dyspareunia, pelvic pain, mesh contraction and exposure requiring reoperation. [[60]](#r60)
+- POP-Q is the objective, site-specific system for describing, quantifying and staging pelvic organ support, approved by ICS, AUGS and SGS. [[64]](#r64)
+- Before synthetic mesh for prolapse, counsel about benefits, risks and native tissue alternatives; risks include de novo stress incontinence, visceral injury, dyspareunia, pelvic pain, mesh contraction and exposure requiring reoperation. [[65]](#r65)
 
 <a id="migs"></a>
 
@@ -183,13 +197,17 @@ USPSTF 2018 cervical cancer screening [[4]](#r4)
 
 ### Route of surgery
 
-- Malignancy changes the choice of route: in LACC, minimally invasive radical hysterectomy for early cervical cancer had worse disease-free survival than open surgery (4.5-year DFS 86.0% vs 96.5%). [[48]](#r48)
-- HALON: vNOTES hysterectomy was noninferior to total laparoscopic hysterectomy for completion without conversion, with more same-day discharge (77% vs 43%) and shorter stay (0.8 vs 1.3 days). [[61]](#r61)
-- Cochrane 2023 (63 RCTs): vaginal and laparoscopic hysterectomy allow faster return to normal activities than abdominal hysterectomy (about 11 and 13 days sooner); laparoscopic hysterectomy may carry more urinary tract injuries (OR 2.16), and differences between laparoscopic and vaginal hysterectomy are uncertain. [[62]](#r62)
+- Malignancy changes the choice of route: in LACC, minimally invasive radical hysterectomy for early cervical cancer had worse disease-free survival than open surgery (4.5-year DFS 86.0% vs 96.5%). [[51]](#r51)
+- HALON: vNOTES hysterectomy was noninferior to total laparoscopic hysterectomy for completion without conversion, with more same-day discharge (77% vs 43%) and shorter stay (0.8 vs 1.3 days). [[66]](#r66)
+- Cochrane 2023 (63 RCTs): vaginal and laparoscopic hysterectomy allow faster return to normal activities than abdominal hysterectomy (about 11 and 13 days sooner); laparoscopic hysterectomy may carry more urinary tract injuries (OR 2.16), and differences between laparoscopic and vaginal hysterectomy are uncertain. [[67]](#r67)
 
 ### Opportunistic salpingectomy
 
-- ACOG Committee Opinion 774: removing the fallopian tubes during surgery for benign disease (e.g. hysterectomy) reduces but does not eliminate ovarian cancer risk. [[63]](#r63) Counselling should cover the role of oophorectomy, because bilateral salpingo-oophorectomy causes surgical menopause. [[63]](#r63)
+- ACOG Committee Opinion 774: removing the fallopian tubes during surgery for benign disease (e.g. hysterectomy) reduces but does not eliminate ovarian cancer risk. [[68]](#r68) Counselling should cover the role of oophorectomy, because bilateral salpingo-oophorectomy causes surgical menopause. [[68]](#r68)
+
+### Tissue extraction and occult sarcoma
+
+- Occult leiomyosarcoma at fibroid surgery is estimated at about 1 per 1960–8300 procedures; advancing age is a key risk factor, tissue fragmentation is associated with poorer outcomes, and contained morcellation is an evolving alternative. [[69]](#r69)
 
 <a id="endoscopy"></a>
 
@@ -199,12 +217,12 @@ USPSTF 2018 cervical cancer screening [[4]](#r4)
 
 ### When hysteroscopy does not help
 
-- TRUST: hysteroscopic septum resection did not improve live birth in women with septate uterus and subfertility, pregnancy loss or preterm birth (31% vs 35%, RR 0.88), and one uterine perforation occurred. [[64]](#r64)
-- inSIGHT: routine hysteroscopy before a first IVF cycle in women with a normal transvaginal ultrasound did not improve live birth (57% vs 54%). [[65]](#r65) TROPHY: in recurrent IVF failure with a normal cavity on ultrasound, live birth was 29% in both groups. [[66]](#r66)
+- TRUST: hysteroscopic septum resection did not improve live birth in women with septate uterus and subfertility, pregnancy loss or preterm birth (31% vs 35%, RR 0.88), and one uterine perforation occurred. [[70]](#r70)
+- inSIGHT: routine hysteroscopy before a first IVF cycle in women with a normal transvaginal ultrasound did not improve live birth (57% vs 54%). [[71]](#r71) TROPHY: in recurrent IVF failure with a normal cavity on ultrasound, live birth was 29% in both groups. [[72]](#r72)
 
 ### Distension media safety
 
-- AAGL 2013: distension media absorbed systemically in sufficient amounts can cause life-threatening complications, so the physical properties and risks of each medium must be understood for safe diagnostic and operative hysteroscopy. [[67]](#r67)
+- AAGL 2013: distension media absorbed systemically in sufficient amounts can cause life-threatening complications, so the physical properties and risks of each medium must be understood for safe diagnostic and operative hysteroscopy. [[73]](#r73)
 
 <a id="fp"></a>
 
@@ -214,18 +232,22 @@ USPSTF 2018 cervical cancer screening [[4]](#r4)
 
 ### Contraceptive effectiveness and eligibility
 
-- CHOICE: failure rate 4.55 per 100 participant-years with pills, patch or ring vs 0.27 with LARC (adjusted HR 21.8); users under 21 on short-acting methods had about twice the risk of older users. [[68]](#r68)
-- US MEC 2024 replaces the 2016 edition: new recommendations for chronic kidney disease and revisions for breastfeeding, postpartum, post-abortion, obesity, surgery and deep vein thrombosis/pulmonary embolism. [[69]](#r69)
-- ECHO (eSwatini, Kenya, South Africa, Zambia): HIV incidence did not differ substantially among DMPA-IM, copper IUD and levonorgestrel implant users (DMPA vs copper IUD HR 1.04), and all methods were safe and highly effective. [[70]](#r70)
+- CHOICE: failure rate 4.55 per 100 participant-years with pills, patch or ring vs 0.27 with LARC (adjusted HR 21.8); users under 21 on short-acting methods had about twice the risk of older users. [[74]](#r74)
+- US MEC 2024 replaces the 2016 edition: new recommendations for chronic kidney disease and revisions for breastfeeding, postpartum, post-abortion, obesity, surgery and deep vein thrombosis/pulmonary embolism. [[75]](#r75)
+- ECHO (eSwatini, Kenya, South Africa, Zambia): HIV incidence did not differ substantially among DMPA-IM, copper IUD and levonorgestrel implant users (DMPA vs copper IUD HR 1.04), and all methods were safe and highly effective. [[76]](#r76)
 
 ### Emergency contraception
 
-- Ulipristal acetate vs levonorgestrel within 72 h: pregnancy 1.8% vs 2.6% (OR 0.68, not significant); between 72 and 120 h all three pregnancies occurred with levonorgestrel. [[71]](#r71) Ulipristal can be used up to 5 days after unprotected intercourse. [[71]](#r71)
-- The levonorgestrel 52 mg IUD was noninferior to the copper IUD for emergency contraception (pregnancy 0.3% vs 0%). [[72]](#r72)
+- Ulipristal acetate vs levonorgestrel within 72 h: pregnancy 1.8% vs 2.6% (OR 0.68, not significant); between 72 and 120 h all three pregnancies occurred with levonorgestrel. [[77]](#r77) Ulipristal can be used up to 5 days after unprotected intercourse. [[77]](#r77)
+- The levonorgestrel 52 mg IUD was noninferior to the copper IUD for emergency contraception (pregnancy 0.3% vs 0%). [[78]](#r78)
 
 ### Medical management of early pregnancy loss
 
-- Mifepristone 200 mg pretreatment before misoprostol increased complete expulsion after one misoprostol dose (83.8% vs 67.1%) and reduced uterine aspiration (8.8% vs 23.5%). [[73]](#r73)
+- Mifepristone 200 mg pretreatment before misoprostol increased complete expulsion after one misoprostol dose (83.8% vs 67.1%) and reduced uterine aspiration (8.8% vs 23.5%). [[79]](#r79)
+
+### Telemedicine medical abortion
+
+- England national cohort: a telemedicine-hybrid model with no-test assessment and no routine ultrasound shortened waiting time, with treatment success (98.8% vs 98.2%), serious adverse events and ectopic pregnancy (0.2% vs 0.2%) not different from traditional care; 96% were satisfied with telemedicine. [[80]](#r80)
 
 <a id="menopause"></a>
 
@@ -241,19 +263,23 @@ USPSTF 2018 cervical cancer screening [[4]](#r4)
 | CEE + MPA (5.2 years, stopped for breast cancer) | CHD 1.29, invasive breast cancer 1.26, stroke 1.41, PE 2.13 | Colorectal cancer 0.63, hip fracture 0.66 |
 | CEE alone, hysterectomy (6.8 years) | Stroke 1.39 | Hip fracture 0.61; breast cancer 0.77 (not significant) |
 
-Women's Health Initiative principal results [[74]](#r74)[[75]](#r75)
+Women's Health Initiative principal results [[81]](#r81)[[82]](#r82)
 
-- WHI long-term follow-up (>20 years): CEE alone after hysterectomy was associated with lower breast cancer incidence (HR 0.78) and breast cancer mortality (HR 0.60), whereas CEE plus MPA was associated with higher breast cancer incidence without a significant difference in breast cancer mortality. [[76]](#r76)
-- NAMS 2022: hormone therapy remains the most effective treatment for vasomotor symptoms and GSM and prevents bone loss and fracture. [[77]](#r77) The benefit–risk ratio is favourable for women younger than 60 or within 10 years of menopause without contraindications, and less favourable when started later because of higher absolute risks of CHD, stroke, VTE and dementia. [[77]](#r77)
+- WHI long-term follow-up (>20 years): CEE alone after hysterectomy was associated with lower breast cancer incidence (HR 0.78) and breast cancer mortality (HR 0.60), whereas CEE plus MPA was associated with higher breast cancer incidence without a significant difference in breast cancer mortality. [[83]](#r83)
+- NAMS 2022: hormone therapy remains the most effective treatment for vasomotor symptoms and GSM and prevents bone loss and fracture. [[84]](#r84) The benefit–risk ratio is favourable for women younger than 60 or within 10 years of menopause without contraindications, and less favourable when started later because of higher absolute risks of CHD, stroke, VTE and dementia. [[84]](#r84)
 
 ### Non-hormonal treatment of vasomotor symptoms
 
-- Neurokinin receptor antagonists: fezolinetant 30 and 45 mg (SKYLIGHT 1) and elinzanetant (OASIS 1 and 2) significantly reduced VMS frequency vs placebo at weeks 4 and 12. [[78]](#r78)[[79]](#r79)
-- NAMS 2023 non-hormone statement: recommended — CBT, clinical hypnosis, SSRIs/SNRIs, gabapentin, fezolinetant (Level I) and oxybutynin; not recommended — paced respiration, supplements and herbal remedies, among others. [[80]](#r80)
+- Neurokinin receptor antagonists: fezolinetant 30 and 45 mg (SKYLIGHT 1) and elinzanetant (OASIS 1 and 2) significantly reduced VMS frequency vs placebo at weeks 4 and 12. [[85]](#r85)[[86]](#r86)
+- NAMS 2023 non-hormone statement: recommended — CBT, clinical hypnosis, SSRIs/SNRIs, gabapentin, fezolinetant (Level I) and oxybutynin; not recommended — paced respiration, supplements and herbal remedies, among others. [[87]](#r87)
 
 ### Genitourinary syndrome of menopause
 
-- GSM affects about 27–84% of postmenopausal women and is underdiagnosed. [[81]](#r81) Low-dose vaginal estrogen, vaginal DHEA, systemic estrogen and ospemifene are effective for moderate to severe GSM; no progestogen is indicated with low-dose vaginal estrogen, DHEA or ospemifene, although endometrial safety has not been studied beyond 1 year. [[81]](#r81)
+- GSM affects about 27–84% of postmenopausal women and is underdiagnosed. [[88]](#r88) Low-dose vaginal estrogen, vaginal DHEA, systemic estrogen and ospemifene are effective for moderate to severe GSM; no progestogen is indicated with low-dose vaginal estrogen, DHEA or ospemifene, although endometrial safety has not been studied beyond 1 year. [[88]](#r88)
+
+### Postmenopausal osteoporosis
+
+- Endocrine Society 2019: assess future fracture risk with country-specific tools, incorporate patient preferences, combine all drug regimens with nutrition, lifestyle measures and fall prevention, and recognise that multiple pharmacologic therapies reduce fracture rates with acceptable risk-benefit profiles. [[89]](#r89)
 
 <a id="pag"></a>
 
@@ -263,16 +289,20 @@ Women's Health Initiative principal results [[74]](#r74)[[75]](#r75)
 
 ### Puberty and amenorrhoea
 
-- Central precocious puberty: activation of the hypothalamic–pituitary–gonadal axis before age 8 in girls (9 in boys); most cases in girls are idiopathic, MKRN3 defects cause familial disease, and GnRH agonists are the standard treatment. [[82]](#r82)
-- Müllerian agenesis (MRKH) affects 1 in 4,500–5,000 females and usually presents as primary amenorrhoea with typical growth and pubertal development. [[83]](#r83) Management includes evaluation for associated congenital anomalies and psychosocial counselling. [[83]](#r83)
+- Central precocious puberty: activation of the hypothalamic–pituitary–gonadal axis before age 8 in girls (9 in boys); most cases in girls are idiopathic, MKRN3 defects cause familial disease, and GnRH agonists are the standard treatment. [[90]](#r90)
+- Müllerian agenesis (MRKH) affects 1 in 4,500–5,000 females and usually presents as primary amenorrhoea with typical growth and pubertal development. [[91]](#r91) Management includes evaluation for associated congenital anomalies and psychosocial counselling. [[91]](#r91)
 
 ### Adolescent heavy menstrual bleeding
 
-- Evaluate adolescents with heavy menstrual bleeding for anaemia (including ferritin), endocrine causes of anovulation and a bleeding disorder, coordinating with haematology. [[84]](#r84) First-line treatment of acute bleeding is medical. [[84]](#r84)
+- Evaluate adolescents with heavy menstrual bleeding for anaemia (including ferritin), endocrine causes of anovulation and a bleeding disorder, coordinating with haematology. [[92]](#r92) First-line treatment of acute bleeding is medical. [[92]](#r92)
 
 ### Adnexal torsion
 
-- In adolescents up to 46% of torsions involve an ovary without a mass; most associated lesions are functional cysts or benign teratomas. [[85]](#r85) When torsion is suspected, prompt diagnostic laparoscopy is indicated to preserve ovarian function and fertility. [[85]](#r85)
+- In adolescents up to 46% of torsions involve an ovary without a mass; most associated lesions are functional cysts or benign teratomas. [[93]](#r93) When torsion is suspected, prompt diagnostic laparoscopy is indicated to preserve ovarian function and fertility. [[93]](#r93)
+
+### Turner syndrome
+
+- Turner syndrome affects about 50 per 100 000 females and involves multiple organs throughout life, needing multidisciplinary care; the 2024 international guideline covers diagnosis and genetics, growth, puberty and estrogen treatment, cardiovascular health, transition, fertility counselling, comorbidity surveillance and neurocognition. [[94]](#r94)
 
 <a id="obmed"></a>
 
@@ -282,23 +312,27 @@ Women's Health Initiative principal results [[74]](#r74)[[75]](#r75)
 
 ### Hypertension and heart
 
-- CHAP: treating mild chronic hypertension to &lt;140/90 mm Hg lowered the composite of preeclampsia with severe features, medically indicated birth &lt;35 weeks, abruption or fetal/neonatal death (30.2% vs 37.0%, aRR 0.82) without increasing small-for-gestational-age birth. [[86]](#r86)
-- Peripartum cardiomyopathy: bromocriptine added to heart failure therapy was associated with high rates of full LV recovery; 1-week and 8-week courses did not differ significantly (trend favouring 8 weeks). [[87]](#r87)
+- CHAP: treating mild chronic hypertension to &lt;140/90 mm Hg lowered the composite of preeclampsia with severe features, medically indicated birth &lt;35 weeks, abruption or fetal/neonatal death (30.2% vs 37.0%, aRR 0.82) without increasing small-for-gestational-age birth. [[95]](#r95)
+- Peripartum cardiomyopathy: bromocriptine added to heart failure therapy was associated with high rates of full LV recovery; 1-week and 8-week courses did not differ significantly (trend favouring 8 weeks). [[96]](#r96)
 
 ### Thyroid
 
-- ATA 2017 pregnancy guideline covers interpretation of thyroid function tests in pregnancy, iodine nutrition, autoantibodies, hypothyroidism, thyrotoxicosis, nodules and cancer, postpartum thyroid disease and screening. [[88]](#r88)
-- Levothyroxine started at 8–20 weeks for subclinical hypothyroidism or hypothyroxinaemia did not improve child IQ or other outcomes to age 5. [[89]](#r89)
+- ATA 2017 pregnancy guideline covers interpretation of thyroid function tests in pregnancy, iodine nutrition, autoantibodies, hypothyroidism, thyrotoxicosis, nodules and cancer, postpartum thyroid disease and screening. [[97]](#r97)
+- Levothyroxine started at 8–20 weeks for subclinical hypothyroidism or hypothyroxinaemia did not improve child IQ or other outcomes to age 5. [[98]](#r98)
 
 ### Intrahepatic cholestasis of pregnancy
 
-- PITCHES: ursodeoxycholic acid did not reduce the composite of perinatal death, preterm delivery or neonatal unit admission (23% vs 27%, aRR 0.85), so routine use for this purpose should be reconsidered. [[90]](#r90)
+- PITCHES: ursodeoxycholic acid did not reduce the composite of perinatal death, preterm delivery or neonatal unit admission (23% vs 27%, aRR 0.85), so routine use for this purpose should be reconsidered. [[99]](#r99)
 
 ### Epilepsy, rheumatic disease and VTE
 
-- NEAD: in utero valproate exposure lowered IQ at age 3 (mean 92 vs 101 with lamotrigine, 99 with phenytoin, 98 with carbamazepine), in a dose-dependent manner. [[91]](#r91)
-- ACR 2020 reproductive health guideline: use effective contraception and plan pregnancy during disease quiescence on pregnancy-compatible medication, with obstetric collaboration. [[92]](#r92)
-- ASH 2018: LMWH preferred over unfractionated heparin for acute VTE; antepartum prophylaxis strongly recommended after unprovoked or hormonally associated VTE, and conditionally not recommended after VTE with a resolved non-hormonal provoking factor. [[93]](#r93)
+- NEAD: in utero valproate exposure lowered IQ at age 3 (mean 92 vs 101 with lamotrigine, 99 with phenytoin, 98 with carbamazepine), in a dose-dependent manner. [[100]](#r100)
+- ACR 2020 reproductive health guideline: use effective contraception and plan pregnancy during disease quiescence on pregnancy-compatible medication, with obstetric collaboration. [[101]](#r101)
+- ASH 2018: LMWH preferred over unfractionated heparin for acute VTE; antepartum prophylaxis strongly recommended after unprovoked or hormonally associated VTE, and conditionally not recommended after VTE with a resolved non-hormonal provoking factor. [[102]](#r102)
+
+### Antiphospholipid syndrome
+
+- EULAR 2019: low-dose aspirin is recommended for high-risk aPL profiles in asymptomatic carriers, SLE without prior APS events, and non-pregnant women with obstetric APS only; first unprovoked venous thrombosis needs long-term VKA (INR 2–3), and rivaroxaban should not be used in triple-positive APS. [[103]](#r103) In pregnancy after obstetric APS, low-dose aspirin plus prophylactic heparin is recommended; for recurrent complications, therapeutic heparin, hydroxychloroquine or low-dose prednisolone in the first trimester may be considered. [[103]](#r103)
 
 <a id="fpmrs"></a>
 
@@ -308,15 +342,15 @@ Women's Health Initiative principal results [[74]](#r74)[[75]](#r75)
 
 ### Prolapse surgery
 
-- OPTIMAL: uterosacral ligament suspension and sacrospinous ligament fixation had similar 2-year surgical success (59.2% vs 60.5%) and serious adverse events (about 16.5%); perioperative pelvic muscle training added no benefit. [[94]](#r94)
-- PROSPECT: mesh or biological graft augmentation of primary transvaginal anterior/posterior repair did not improve effectiveness or quality of life at 1 year, and more than 1 in 10 women had a mesh complication. [[95]](#r95)
-- Cochrane 2023 (apical prolapse): compared with sacral colpopexy for vault prolapse, vaginal procedures led to more awareness of prolapse (RR 2.31), repeat prolapse surgery (RR 2.33), prolapse on examination (RR 1.87) and stress urinary incontinence (RR 1.86). [[96]](#r96)
+- OPTIMAL: uterosacral ligament suspension and sacrospinous ligament fixation had similar 2-year surgical success (59.2% vs 60.5%) and serious adverse events (about 16.5%); perioperative pelvic muscle training added no benefit. [[104]](#r104)
+- PROSPECT: mesh or biological graft augmentation of primary transvaginal anterior/posterior repair did not improve effectiveness or quality of life at 1 year, and more than 1 in 10 women had a mesh complication. [[105]](#r105)
+- Cochrane 2023 (apical prolapse): compared with sacral colpopexy for vault prolapse, vaginal procedures led to more awareness of prolapse (RR 2.31), repeat prolapse surgery (RR 2.33), prolapse on examination (RR 1.87) and stress urinary incontinence (RR 1.86). [[106]](#r106)
 
 ### Obstetric anal sphincter injury (OASIS)
 
-- Anal incontinence after OASIS rises with tear grade: mean 22.4% (3a), 24.9% (3b), 26.8% (3c) and 28.6% (fourth degree); 3c (OR 1.79) and fourth-degree tears (OR 2.37) carry significantly higher risk than 3a. [[97]](#r97)
-- The degree of sphincter tear measured intrapartum was the most important factor for anal incontinence after primary repair, and better pelvic floor muscle strength was associated with fewer symptoms. [[98]](#r98)
-- After primary repair, 45% reported some faecal incontinence and forceps delivery doubled the risk; residual sphincter damage did not correlate directly with incontinence severity. [[99]](#r99)
+- Anal incontinence after OASIS rises with tear grade: mean 22.4% (3a), 24.9% (3b), 26.8% (3c) and 28.6% (fourth degree); 3c (OR 1.79) and fourth-degree tears (OR 2.37) carry significantly higher risk than 3a. [[107]](#r107)
+- The degree of sphincter tear measured intrapartum was the most important factor for anal incontinence after primary repair, and better pelvic floor muscle strength was associated with fewer symptoms. [[108]](#r108)
+- After primary repair, 45% reported some faecal incontinence and forceps delivery doubled the risk; residual sphincter damage did not correlate directly with incontinence severity. [[109]](#r109)
 
 <a id="genetics"></a>
 
@@ -326,17 +360,17 @@ Women's Health Initiative principal results [[74]](#r74)[[75]](#r75)
 
 ### Aneuploidy screening
 
-- NEXT (routine-risk population, \~12.5 weeks): cfDNA detected 38/38 trisomy 21 cases vs 78.9% with standard screening, with false-positive rate 0.06% vs 5.4% and PPV 80.9% vs 3.4%. [[100]](#r100)
-- ACOG PB 226: every patient should be counselled in each pregnancy about options for chromosomal screening and diagnostic testing; no single test is superior in all circumstances. [[101]](#r101)
+- NEXT (routine-risk population, \~12.5 weeks): cfDNA detected 38/38 trisomy 21 cases vs 78.9% with standard screening, with false-positive rate 0.06% vs 5.4% and PPV 80.9% vs 3.4%. [[110]](#r110)
+- ACOG PB 226: every patient should be counselled in each pregnancy about options for chromosomal screening and diagnostic testing; no single test is superior in all circumstances. [[111]](#r111)
 
 ### Diagnostic testing after an anomaly
 
-- Prenatal chromosomal microarray found all aneuploidies and unbalanced rearrangements seen on karyotype (but not balanced translocations or triploidy), plus clinically relevant CNVs in 6.0% of fetuses with a structural anomaly and 1.7% of those tested for maternal age or positive screening when karyotype was normal. [[102]](#r102)
-- Exome sequencing of fetuses with structural anomalies and normal karyotype/CMA added a diagnostic variant in 8.5% (PAGE) and 10% (Petrovski). [[103]](#r103)[[104]](#r104)
+- Prenatal chromosomal microarray found all aneuploidies and unbalanced rearrangements seen on karyotype (but not balanced translocations or triploidy), plus clinically relevant CNVs in 6.0% of fetuses with a structural anomaly and 1.7% of those tested for maternal age or positive screening when karyotype was normal. [[112]](#r112)
+- Exome sequencing of fetuses with structural anomalies and normal karyotype/CMA added a diagnostic variant in 8.5% (PAGE) and 10% (Petrovski). [[113]](#r113)[[114]](#r114)
 
 ### Carrier screening
 
-- ACMG 2021: carrier screening moved from ethnicity-based conditions to panethnic screening (cystic fibrosis, then spinal muscular atrophy); next-generation sequencing enables a defined, equitable approach to screening for autosomal recessive and X-linked conditions. [[105]](#r105)
+- ACMG 2021: carrier screening moved from ethnicity-based conditions to panethnic screening (cystic fibrosis, then spinal muscular atrophy); next-generation sequencing enables a defined, equitable approach to screening for autosomal recessive and X-linked conditions. [[115]](#r115)
 
 <a id="hro"></a>
 
@@ -346,27 +380,27 @@ Women's Health Initiative principal results [[74]](#r74)[[75]](#r75)
 
 ### Postpartum haemorrhage
 
-- WOMAN: tranexamic acid reduced death due to bleeding in postpartum haemorrhage (1.5% vs 1.9%, RR 0.81), especially when given within 3 h of birth (RR 0.69), without reducing hysterectomy or increasing thromboembolic events. [[106]](#r106)
-- E-MOTIVE: a calibrated blood-collection drape for early detection plus a first-response bundle (uterine massage, oxytocics, tranexamic acid, IV fluids, examination, escalation) cut severe PPH, laparotomy for bleeding or death from 4.3% to 1.6% (RR 0.40) after vaginal birth. [[107]](#r107)
-- CHAMPION: heat-stable carbetocin was noninferior to oxytocin for blood loss ≥500 ml or additional uterotonics after vaginal birth (14.5% vs 14.4%); noninferiority was not shown for blood loss ≥1000 ml. [[108]](#r108)
+- WOMAN: tranexamic acid reduced death due to bleeding in postpartum haemorrhage (1.5% vs 1.9%, RR 0.81), especially when given within 3 h of birth (RR 0.69), without reducing hysterectomy or increasing thromboembolic events. [[116]](#r116)
+- E-MOTIVE: a calibrated blood-collection drape for early detection plus a first-response bundle (uterine massage, oxytocics, tranexamic acid, IV fluids, examination, escalation) cut severe PPH, laparotomy for bleeding or death from 4.3% to 1.6% (RR 0.40) after vaginal birth. [[117]](#r117)
+- CHAMPION: heat-stable carbetocin was noninferior to oxytocin for blood loss ≥500 ml or additional uterotonics after vaginal birth (14.5% vs 14.4%); noninferiority was not shown for blood loss ≥1000 ml. [[118]](#r118)
 
 ### Placenta accreta spectrum
 
-- The most common risk factor is previous caesarean delivery, with risk rising with each additional caesarean; normal ultrasound does not exclude PAS, so clinical risk factors are equally important. [[109]](#r109)
-- Plan delivery at a level III–IV centre before labour or bleeding, avoid placental disruption, and perform caesarean hysterectomy with the placenta left in situ, with a multidisciplinary team and massive transfusion capability. [[109]](#r109)
+- The most common risk factor is previous caesarean delivery, with risk rising with each additional caesarean; normal ultrasound does not exclude PAS, so clinical risk factors are equally important. [[119]](#r119)
+- Plan delivery at a level III–IV centre before labour or bleeding, avoid placental disruption, and perform caesarean hysterectomy with the placenta left in situ, with a multidisciplinary team and massive transfusion capability. [[119]](#r119)
 
 ### Twins and breech
 
-- Eurofetus: for severe TTTS before 26 weeks, laser coagulation of anastomoses gave higher survival of at least one twin to 28 days (76% vs 56%) and less cystic PVL than serial amnioreduction. [[110]](#r110)
-- To minimise perinatal death, consider delivery of uncomplicated dichorionic twins at 37 weeks and monochorionic twins at 36 weeks. [[111]](#r111)
-- Term Breech Trial: planned caesarean reduced perinatal mortality or serious neonatal morbidity (1.6% vs 5.0%, RR 0.33) with similar serious maternal morbidity. [[112]](#r112)
+- Eurofetus: for severe TTTS before 26 weeks, laser coagulation of anastomoses gave higher survival of at least one twin to 28 days (76% vs 56%) and less cystic PVL than serial amnioreduction. [[120]](#r120)
+- To minimise perinatal death, consider delivery of uncomplicated dichorionic twins at 37 weeks and monochorionic twins at 36 weeks. [[121]](#r121)
+- Term Breech Trial: planned caesarean reduced perinatal mortality or serious neonatal morbidity (1.6% vs 5.0%, RR 0.33) with similar serious maternal morbidity. [[122]](#r122)
 
 ### Timing of delivery and stillbirth
 
-- ARRIVE: induction at 39 weeks in low-risk nulliparous women did not significantly lower the perinatal composite (4.3% vs 5.4%) but lowered caesarean delivery (18.6% vs 22.2%). [[113]](#r113)
-- PPROMT (preterm pre-labour rupture of membranes close to term): immediate delivery did not reduce neonatal sepsis (2% vs 3%) but increased respiratory distress and caesarean delivery; without signs of infection or fetal compromise, expectant management with surveillance is recommended. [[114]](#r114)
-- Trial of labour after caesarean (MFMU): symptomatic uterine rupture 0.7%, with hypoxic-ischaemic encephalopathy after rupture in 0.46 per 1000 term trials of labour; maternal hysterectomy and death did not differ from elective repeat caesarean. [[115]](#r115) Perinatal risk is higher with trial of labour, although absolute risks are low. [[115]](#r115)
-- Stillbirth occurs in about 1 in 160 US deliveries; evaluation should include fetal autopsy, gross and histological examination of placenta, cord and membranes, and genetic evaluation. [[116]](#r116)
+- ARRIVE: induction at 39 weeks in low-risk nulliparous women did not significantly lower the perinatal composite (4.3% vs 5.4%) but lowered caesarean delivery (18.6% vs 22.2%). [[123]](#r123)
+- PPROMT (preterm pre-labour rupture of membranes close to term): immediate delivery did not reduce neonatal sepsis (2% vs 3%) but increased respiratory distress and caesarean delivery; without signs of infection or fetal compromise, expectant management with surveillance is recommended. [[124]](#r124)
+- Trial of labour after caesarean (MFMU): symptomatic uterine rupture 0.7%, with hypoxic-ischaemic encephalopathy after rupture in 0.46 per 1000 term trials of labour; maternal hysterectomy and death did not differ from elective repeat caesarean. [[125]](#r125) Perinatal risk is higher with trial of labour, although absolute risks are low. [[125]](#r125)
+- Stillbirth occurs in about 1 in 160 US deliveries; evaluation should include fetal autopsy, gross and histological examination of placenta, cord and membranes, and genetic evaluation. [[126]](#r126)
 
 <a id="refs"></a>
 
@@ -379,112 +413,122 @@ Women's Health Initiative principal results [[74]](#r74)[[75]](#r75)
 5. <a id="r5"></a>[HPV Vaccination and the Risk of Invasive Cervical Cancer.](<https://pubmed.ncbi.nlm.nih.gov/32997908/>). Lei et al. N Engl J Med 2020;383:1340-1348 [doi:10.1056/NEJMoa1917338](https://doi.org/10.1056/NEJMoa1917338)（核對依據：摘要）
 6. <a id="r6"></a>[Sexually Transmitted Infections Treatment Guidelines, 2021.](<https://pubmed.ncbi.nlm.nih.gov/34292926/>). Workowski et al. MMWR Recomm Rep 2021;70:1-187 [doi:10.15585/mmwr.rr7004a1](https://doi.org/10.15585/mmwr.rr7004a1)（核對依據：摘要）
 7. <a id="r7"></a>[ESHRE guideline: endometriosis.](<https://pubmed.ncbi.nlm.nih.gov/35350465/>). Becker et al. Hum Reprod Open 2022;2022:hoac009 [doi:10.1093/hropen/hoac009](https://doi.org/10.1093/hropen/hoac009)（核對依據：摘要）
-8. <a id="r8"></a>[Aspirin versus Placebo in Pregnancies at High Risk for Preterm Preeclampsia.](<https://pubmed.ncbi.nlm.nih.gov/28657417/>). Rolnik et al. N Engl J Med 2017;377:613-622 [doi:10.1056/NEJMoa1704559](https://doi.org/10.1056/NEJMoa1704559)（核對依據：摘要）
-9. <a id="r9"></a>[Predictive Value of the sFlt-1:PlGF Ratio in Women with Suspected Preeclampsia.](<https://pubmed.ncbi.nlm.nih.gov/26735990/>). Zeisler et al. N Engl J Med 2016;374:13-22 [doi:10.1056/NEJMoa1414838](https://doi.org/10.1056/NEJMoa1414838)（核對依據：摘要）
-10. <a id="r10"></a>[Aspirin Use to Prevent Preeclampsia and Related Morbidity and Mortality: US Preventive Services Task Force Recommendation Statement.](<https://pubmed.ncbi.nlm.nih.gov/34581729/>). US Preventive Services Task Force JAMA 2021;326:1186-1191 [doi:10.1001/jama.2021.14781](https://doi.org/10.1001/jama.2021.14781)（核對依據：摘要）
-11. <a id="r11"></a>[Do women with pre-eclampsia, and their babies, benefit from magnesium sulphate? The Magpie Trial: a randomised placebo-controlled trial.](<https://pubmed.ncbi.nlm.nih.gov/12057549/>). Altman et al. Lancet 2002;359:1877-90 [doi:10.1016/s0140-6736(02)08778-0](https://doi.org/10.1016/s0140-6736(02)08778-0)（核對依據：摘要）
-12. <a id="r12"></a>[Evaluating Progestogens for Preventing Preterm birth International Collaborative (EPPPIC): meta-analysis of individual participant data from randomised controlled trials.](<https://pubmed.ncbi.nlm.nih.gov/33773630/>). EPPPIC Group Lancet 2021;397:1183-1194 [doi:10.1016/S0140-6736(21)00217-8](https://doi.org/10.1016/S0140-6736(21)00217-8)（核對依據：摘要）
-13. <a id="r13"></a>[Vaginal progesterone prophylaxis for preterm birth (the OPPTIMUM study): a multicentre, randomised, double-blind trial.](<https://pubmed.ncbi.nlm.nih.gov/26921136/>). Norman et al. Lancet 2016;387:2106-2116 [doi:10.1016/S0140-6736(16)00350-0](https://doi.org/10.1016/S0140-6736(16)00350-0)（核對依據：摘要）
-14. <a id="r14"></a>[Antenatal Betamethasone for Women at Risk for Late Preterm Delivery.](<https://pubmed.ncbi.nlm.nih.gov/26842679/>). Gyamfi-Bannerman et al. N Engl J Med 2016;374:1311-20 [doi:10.1056/NEJMoa1516783](https://doi.org/10.1056/NEJMoa1516783)（核對依據：摘要）
-15. <a id="r15"></a>[A randomized, controlled trial of magnesium sulfate for the prevention of cerebral palsy.](<https://pubmed.ncbi.nlm.nih.gov/18753646/>). Rouse et al. N Engl J Med 2008;359:895-905 [doi:10.1056/NEJMoa0801187](https://doi.org/10.1056/NEJMoa0801187)（核對依據：摘要）
-16. <a id="r16"></a>[Multicenter randomized trial of cerclage for preterm birth prevention in high-risk women with shortened midtrimester cervical length.](<https://pubmed.ncbi.nlm.nih.gov/19788970/>). Owen et al. Am J Obstet Gynecol 2009;201:375.e1-8 [doi:10.1016/j.ajog.2009.08.015](https://doi.org/10.1016/j.ajog.2009.08.015)（核對依據：摘要）
-17. <a id="r17"></a>[Broad-spectrum antibiotics for preterm, prelabour rupture of fetal membranes: the ORACLE I randomised trial. ORACLE Collaborative Group.](<https://pubmed.ncbi.nlm.nih.gov/11293640/>). Kenyon et al. Lancet 2001;357:979-88 [doi:10.1016/s0140-6736(00)04233-1](https://doi.org/10.1016/s0140-6736(00)04233-1)（核對依據：摘要）
-18. <a id="r18"></a>[Hyperglycemia and adverse pregnancy outcomes.](<https://pubmed.ncbi.nlm.nih.gov/18463375/>). HAPO Study Cooperative Research Group N Engl J Med 2008;358:1991-2002 [doi:10.1056/NEJMoa0707943](https://doi.org/10.1056/NEJMoa0707943)（核對依據：摘要）
-19. <a id="r19"></a>[Treatment of Gestational Diabetes Mellitus Diagnosed Early in Pregnancy.](<https://pubmed.ncbi.nlm.nih.gov/37144983/>). Simmons et al. N Engl J Med 2023;388:2132-2144 [doi:10.1056/NEJMoa2214956](https://doi.org/10.1056/NEJMoa2214956)（核對依據：摘要）
-20. <a id="r20"></a>[Metformin in women with type 2 diabetes in pregnancy (MiTy): a multicentre, international, randomised, placebo-controlled trial.](<https://pubmed.ncbi.nlm.nih.gov/32946820/>). Feig et al. Lancet Diabetes Endocrinol 2020;8:834-844 [doi:10.1016/S2213-8587(20)30310-7](https://doi.org/10.1016/S2213-8587(20)30310-7)（核對依據：摘要）
-21. <a id="r21"></a>[Induction versus expectant monitoring for intrauterine growth restriction at term: randomised equivalence trial (DIGITAT).](<https://pubmed.ncbi.nlm.nih.gov/21177352/>). Boers et al. BMJ 2010;341:c7087 [doi:10.1136/bmj.c7087](https://doi.org/10.1136/bmj.c7087)（核對依據：摘要）
-22. <a id="r22"></a>[2 year neurodevelopmental and intermediate perinatal outcomes in infants with very preterm fetal growth restriction (TRUFFLE): a randomised trial.](<https://pubmed.ncbi.nlm.nih.gov/25747582/>). Lees et al. Lancet 2015;385:2162-72 [doi:10.1016/S0140-6736(14)62049-3](https://doi.org/10.1016/S0140-6736(14)62049-3)（核對依據：摘要）
-23. <a id="r23"></a>[Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome†.](<https://pubmed.ncbi.nlm.nih.gov/37580037/>). Teede et al. Hum Reprod 2023;38:1655-1679 [doi:10.1093/humrep/dead156](https://doi.org/10.1093/humrep/dead156)（核對依據：摘要）
-24. <a id="r24"></a>[Letrozole versus clomiphene for infertility in the polycystic ovary syndrome.](<https://pubmed.ncbi.nlm.nih.gov/25006718/>). Legro et al. N Engl J Med 2014;371:119-29 [doi:10.1056/NEJMoa1313517](https://doi.org/10.1056/NEJMoa1313517)（核對依據：摘要）
-25. <a id="r25"></a>[Fresh versus Frozen Embryos for Infertility in the Polycystic Ovary Syndrome.](<https://pubmed.ncbi.nlm.nih.gov/27509101/>). Chen et al. N Engl J Med 2016;375:523-33 [doi:10.1056/NEJMoa1513873](https://doi.org/10.1056/NEJMoa1513873)（核對依據：摘要）
-26. <a id="r26"></a>[Transfer of Fresh versus Frozen Embryos in Ovulatory Women.](<https://pubmed.ncbi.nlm.nih.gov/29320646/>). Shi et al. N Engl J Med 2018;378:126-136 [doi:10.1056/NEJMoa1705334](https://doi.org/10.1056/NEJMoa1705334)（核對依據：摘要）
-27. <a id="r27"></a>[Live Birth with or without Preimplantation Genetic Testing for Aneuploidy.](<https://pubmed.ncbi.nlm.nih.gov/34818479/>). Yan et al. N Engl J Med 2021;385:2047-2058 [doi:10.1056/NEJMoa2103613](https://doi.org/10.1056/NEJMoa2103613)（核對依據：摘要）
-28. <a id="r28"></a>[Preimplantation genetic testing for aneuploidy versus morphology as selection criteria for single frozen-thawed embryo transfer in good-prognosis patients: a multicenter randomized clinical trial.](<https://pubmed.ncbi.nlm.nih.gov/31551155/>). Munné et al. Fertil Steril 2019;112:1071-1079.e7 [doi:10.1016/j.fertnstert.2019.07.1346](https://doi.org/10.1016/j.fertnstert.2019.07.1346)（核對依據：摘要）
-29. <a id="r29"></a>[A Randomized Trial of Progesterone in Women with Recurrent Miscarriages.](<https://pubmed.ncbi.nlm.nih.gov/26605928/>). Coomarasamy et al. N Engl J Med 2015;373:2141-8 [doi:10.1056/NEJMoa1504927](https://doi.org/10.1056/NEJMoa1504927)（核對依據：摘要）
-30. <a id="r30"></a>[A Randomized Trial of Progesterone in Women with Bleeding in Early Pregnancy.](<https://pubmed.ncbi.nlm.nih.gov/31067371/>). Coomarasamy et al. N Engl J Med 2019;380:1815-1824 [doi:10.1056/NEJMoa1813730](https://doi.org/10.1056/NEJMoa1813730)（核對依據：摘要）
-31. <a id="r31"></a>[ESHRE guideline: recurrent pregnancy loss: an update in 2022.](<https://pubmed.ncbi.nlm.nih.gov/36873081/>). ESHRE Guideline Group on RPL et al. Hum Reprod Open 2023;2023:hoad002 [doi:10.1093/hropen/hoad002](https://doi.org/10.1093/hropen/hoad002)（核對依據：摘要）
-32. <a id="r32"></a>[Evidence-based guideline: premature ovarian insufficiency.](<https://pubmed.ncbi.nlm.nih.gov/39660328/>). Panay et al. Hum Reprod Open 2024;2024:hoae065 [doi:10.1093/hropen/hoae065](https://doi.org/10.1093/hropen/hoae065)（核對依據：摘要）
-33. <a id="r33"></a>[Evidence-based guideline: Premature Ovarian Insufficiency.](<https://pubmed.ncbi.nlm.nih.gov/39652037/>). ESHRE, ASRM, CREWHIRL and IMS Guideline Group on POI Fertil Steril 2025;123:221-236 [doi:10.1016/j.fertnstert.2024.11.007](https://doi.org/10.1016/j.fertnstert.2024.11.007)（核對依據：摘要）
-34. <a id="r34"></a>[Maintenance Olaparib in Patients with Newly Diagnosed Advanced Ovarian Cancer.](<https://pubmed.ncbi.nlm.nih.gov/30345884/>). Moore et al. N Engl J Med 2018;379:2495-2505 [doi:10.1056/NEJMoa1810858](https://doi.org/10.1056/NEJMoa1810858)（核對依據：摘要）
-35. <a id="r35"></a>[Niraparib in Patients with Newly Diagnosed Advanced Ovarian Cancer.](<https://pubmed.ncbi.nlm.nih.gov/31562799/>). González-Martín et al. N Engl J Med 2019;381:2391-2402 [doi:10.1056/NEJMoa1910962](https://doi.org/10.1056/NEJMoa1910962)（核對依據：摘要）
-36. <a id="r36"></a>[A Randomized Trial of Lymphadenectomy in Patients with Advanced Ovarian Neoplasms.](<https://pubmed.ncbi.nlm.nih.gov/30811909/>). Harter et al. N Engl J Med 2019;380:822-832 [doi:10.1056/NEJMoa1808424](https://doi.org/10.1056/NEJMoa1808424)（核對依據：摘要）
-37. <a id="r37"></a>[Neoadjuvant chemotherapy or primary surgery in stage IIIC or IV ovarian cancer.](<https://pubmed.ncbi.nlm.nih.gov/20818904/>). Vergote et al. N Engl J Med 2010;363:943-53 [doi:10.1056/NEJMoa0908806](https://doi.org/10.1056/NEJMoa0908806)（核對依據：摘要）
-38. <a id="r38"></a>[Primary chemotherapy versus primary surgery for newly diagnosed advanced ovarian cancer (CHORUS): an open-label, randomised, controlled, non-inferiority trial.](<https://pubmed.ncbi.nlm.nih.gov/26002111/>). Kehoe et al. Lancet 2015;386:249-57 [doi:10.1016/S0140-6736(14)62223-6](https://doi.org/10.1016/S0140-6736(14)62223-6)（核對依據：摘要）
-39. <a id="r39"></a>[Hyperthermic Intraperitoneal Chemotherapy in Ovarian Cancer.](<https://pubmed.ncbi.nlm.nih.gov/29342393/>). van Driel et al. N Engl J Med 2018;378:230-240 [doi:10.1056/NEJMoa1708618](https://doi.org/10.1056/NEJMoa1708618)（核對依據：摘要）
-40. <a id="r40"></a>[Incorporation of bevacizumab in the primary treatment of ovarian cancer.](<https://pubmed.ncbi.nlm.nih.gov/22204724/>). Burger et al. N Engl J Med 2011;365:2473-83 [doi:10.1056/NEJMoa1104390](https://doi.org/10.1056/NEJMoa1104390)（核對依據：摘要）
-41. <a id="r41"></a>[Ovarian cancer population screening and mortality after long-term follow-up in the UK Collaborative Trial of Ovarian Cancer Screening (UKCTOCS): a randomised controlled trial.](<https://pubmed.ncbi.nlm.nih.gov/33991479/>). Menon et al. Lancet 2021;397:2182-2193 [doi:10.1016/S0140-6736(21)00731-5](https://doi.org/10.1016/S0140-6736(21)00731-5)（核對依據：摘要）
-42. <a id="r42"></a>[Integrated genomic characterization of endometrial carcinoma.](<https://pubmed.ncbi.nlm.nih.gov/23636398/>). Cancer Genome Atlas Research Network Nature 2013;497:67-73 [doi:10.1038/nature12113](https://doi.org/10.1038/nature12113)（核對依據：摘要）
-43. <a id="r43"></a>[FIGO staging of endometrial cancer: 2023.](<https://pubmed.ncbi.nlm.nih.gov/37337978/>). Berek et al. Int J Gynaecol Obstet 2023;162:383-394 [doi:10.1002/ijgo.14923](https://doi.org/10.1002/ijgo.14923)（核對依據：摘要）
-44. <a id="r44"></a>[Dostarlimab for Primary Advanced or Recurrent Endometrial Cancer.](<https://pubmed.ncbi.nlm.nih.gov/36972026/>). Mirza et al. N Engl J Med 2023;388:2145-2158 [doi:10.1056/NEJMoa2216334](https://doi.org/10.1056/NEJMoa2216334)（核對依據：摘要）
-45. <a id="r45"></a>[Pembrolizumab plus Chemotherapy in Advanced Endometrial Cancer.](<https://pubmed.ncbi.nlm.nih.gov/36972022/>). Eskander et al. N Engl J Med 2023;388:2159-2170 [doi:10.1056/NEJMoa2302312](https://doi.org/10.1056/NEJMoa2302312)（核對依據：摘要）
-46. <a id="r46"></a>[Universal Testing to Identify Lynch Syndrome Among Women With Newly Diagnosed Endometrial Carcinoma.](<https://pubmed.ncbi.nlm.nih.gov/31679916/>). Cameron et al. J Obstet Gynaecol Can 2020;42:137-143 [doi:10.1016/j.jogc.2019.06.018](https://doi.org/10.1016/j.jogc.2019.06.018)（核對依據：摘要）
-47. <a id="r47"></a>[Fertility-preserving treatment for stage IA endometrial cancer: a systematic review and meta-analysis.](<https://pubmed.ncbi.nlm.nih.gov/39032722/>). Suzuki et al. Am J Obstet Gynecol 2024;231:599-610.e17 [doi:10.1016/j.ajog.2024.07.018](https://doi.org/10.1016/j.ajog.2024.07.018)（核對依據：摘要）
-48. <a id="r48"></a>[Minimally Invasive versus Abdominal Radical Hysterectomy for Cervical Cancer.](<https://pubmed.ncbi.nlm.nih.gov/30380365/>). Ramirez et al. N Engl J Med 2018;379:1895-1904 [doi:10.1056/NEJMoa1806395](https://doi.org/10.1056/NEJMoa1806395)（核對依據：摘要）
-49. <a id="r49"></a>[Simple versus Radical Hysterectomy in Women with Low-Risk Cervical Cancer.](<https://pubmed.ncbi.nlm.nih.gov/38416430/>). Plante et al. N Engl J Med 2024;390:819-829 [doi:10.1056/NEJMoa2308900](https://doi.org/10.1056/NEJMoa2308900)（核對依據：摘要）
-50. <a id="r50"></a>[Induction chemotherapy followed by standard chemoradiotherapy versus standard chemoradiotherapy alone in patients with locally advanced cervical cancer (GCIG INTERLACE): an international, multicentre, randomised phase 3 trial.](<https://pubmed.ncbi.nlm.nih.gov/39419054/>). McCormack et al. Lancet 2024;404:1525-1535 [doi:10.1016/S0140-6736(24)01438-7](https://doi.org/10.1016/S0140-6736(24)01438-7)（核對依據：摘要）
-51. <a id="r51"></a>[Pembrolizumab or placebo with chemoradiotherapy followed by pembrolizumab or placebo for newly diagnosed, high-risk, locally advanced cervical cancer (ENGOT-cx11/GOG-3047/KEYNOTE-A18): a randomised, double-blind, phase 3 clinical trial.](<https://pubmed.ncbi.nlm.nih.gov/38521086/>). Lorusso et al. Lancet 2024;403:1341-1350 [doi:10.1016/S0140-6736(24)00317-9](https://doi.org/10.1016/S0140-6736(24)00317-9)（核對依據：摘要）
-52. <a id="r52"></a>[Diagnosis and management of gestational trophoblastic disease: 2021 update.](<https://pubmed.ncbi.nlm.nih.gov/34669197/>). Ngan et al. Int J Gynaecol Obstet 2021;155 Suppl 1:86-93 [doi:10.1002/ijgo.13877](https://doi.org/10.1002/ijgo.13877)（核對依據：摘要）
-53. <a id="r53"></a>[Treatment of low-risk gestational trophoblastic neoplasia.](<https://pubmed.ncbi.nlm.nih.gov/33741258/>). Winter Best Pract Res Clin Obstet Gynaecol 2021;74:67-80 [doi:10.1016/j.bpobgyn.2021.01.006](https://doi.org/10.1016/j.bpobgyn.2021.01.006)（核對依據：摘要）
-54. <a id="r54"></a>[Sentinel node dissection is safe in the treatment of early-stage vulvar cancer.](<https://pubmed.ncbi.nlm.nih.gov/18281661/>). Van der Zee et al. J Clin Oncol 2008;26:884-9 [doi:10.1200/JCO.2007.14.0566](https://doi.org/10.1200/JCO.2007.14.0566)（核對依據：摘要）
-55. <a id="r55"></a>[Retropubic versus transobturator midurethral slings for stress incontinence.](<https://pubmed.ncbi.nlm.nih.gov/20479459/>). Richter et al. N Engl J Med 2010;362:2066-76 [doi:10.1056/NEJMoa0912658](https://doi.org/10.1056/NEJMoa0912658)（核對依據：摘要）
-56. <a id="r56"></a>[Burch colposuspension versus fascial sling to reduce urinary stress incontinence.](<https://pubmed.ncbi.nlm.nih.gov/17517855/>). Albo et al. N Engl J Med 2007;356:2143-55 [doi:10.1056/NEJMoa070416](https://doi.org/10.1056/NEJMoa070416)（核對依據：摘要）
-57. <a id="r57"></a>[OnabotulinumtoxinA vs Sacral Neuromodulation on Refractory Urgency Urinary Incontinence in Women: A Randomized Clinical Trial.](<https://pubmed.ncbi.nlm.nih.gov/27701661/>). Amundsen et al. JAMA 2016;316:1366-1374 [doi:10.1001/jama.2016.14617](https://doi.org/10.1001/jama.2016.14617)（核對依據：摘要）
-58. <a id="r58"></a>[Anticholinergic Drug Exposure and the Risk of Dementia: A Nested Case-Control Study.](<https://pubmed.ncbi.nlm.nih.gov/31233095/>). Coupland et al. JAMA Intern Med 2019;179:1084-1093 [doi:10.1001/jamainternmed.2019.0677](https://doi.org/10.1001/jamainternmed.2019.0677)（核對依據：摘要）
-59. <a id="r59"></a>[The standardization of terminology of female pelvic organ prolapse and pelvic floor dysfunction.](<https://pubmed.ncbi.nlm.nih.gov/8694033/>). Bump et al. Am J Obstet Gynecol 1996;175:10-7 [doi:10.1016/s0002-9378(96)70243-0](https://doi.org/10.1016/s0002-9378(96)70243-0)（核對依據：摘要）
-60. <a id="r60"></a>[Synthetic vaginal mesh for pelvic organ prolapse.](<https://pubmed.ncbi.nlm.nih.gov/21857223/>). Iglesia Curr Opin Obstet Gynecol 2011;23:362-5 [doi:10.1097/GCO.0b013e32834a92ab](https://doi.org/10.1097/GCO.0b013e32834a92ab)（核對依據：摘要）
-61. <a id="r61"></a>[Hysterectomy by transvaginal natural orifice transluminal endoscopic surgery versus laparoscopy as a day-care procedure: a randomised controlled trial.](<https://pubmed.ncbi.nlm.nih.gov/30325565/>). Baekelandt et al. BJOG 2019;126:105-113 [doi:10.1111/1471-0528.15504](https://doi.org/10.1111/1471-0528.15504)（核對依據：摘要）
-62. <a id="r62"></a>[Surgical approach to hysterectomy for benign gynaecological disease.](<https://pubmed.ncbi.nlm.nih.gov/37642285/>). Pickett et al. Cochrane Database Syst Rev 2023;8:CD003677 [doi:10.1002/14651858.CD003677.pub6](https://doi.org/10.1002/14651858.CD003677.pub6)（核對依據：摘要）
-63. <a id="r63"></a>[ACOG Committee Opinion No. 774: Opportunistic Salpingectomy as a Strategy for Epithelial Ovarian Cancer Prevention.](<https://pubmed.ncbi.nlm.nih.gov/30913199/>). Anonymous Obstet Gynecol 2019;133:e279-e284 [doi:10.1097/AOG.0000000000003164](https://doi.org/10.1097/AOG.0000000000003164)（核對依據：摘要）
-64. <a id="r64"></a>[Septum resection versus expectant management in women with a septate uterus: an international multicentre open-label randomized controlled trial.](<https://pubmed.ncbi.nlm.nih.gov/33793794/>). Rikken et al. Hum Reprod 2021;36:1260-1267 [doi:10.1093/humrep/deab037](https://doi.org/10.1093/humrep/deab037)（核對依據：摘要）
-65. <a id="r65"></a>[Hysteroscopy before in-vitro fertilisation (inSIGHT): a multicentre, randomised controlled trial.](<https://pubmed.ncbi.nlm.nih.gov/27132052/>). Smit et al. Lancet 2016;387:2622-2629 [doi:10.1016/S0140-6736(16)00231-2](https://doi.org/10.1016/S0140-6736(16)00231-2)（核對依據：摘要）
-66. <a id="r66"></a>[Hysteroscopy in recurrent in-vitro fertilisation failure (TROPHY): a multicentre, randomised controlled trial.](<https://pubmed.ncbi.nlm.nih.gov/27132053/>). El-Toukhy et al. Lancet 2016;387:2614-2621 [doi:10.1016/S0140-6736(16)00258-0](https://doi.org/10.1016/S0140-6736(16)00258-0)（核對依據：摘要）
-67. <a id="r67"></a>[AAGL Practice Report: Practice Guidelines for the Management of Hysteroscopic Distending Media: (Replaces Hysteroscopic Fluid Monitoring Guidelines. J Am Assoc Gynecol Laparosc. 2000;7:167-168.).](<https://pubmed.ncbi.nlm.nih.gov/23465255/>). AAGL Advancing Minimally Invasive Gynecology Worldwide J Minim Invasive Gynecol 2013;20:137-48 [doi:10.1016/j.jmig.2012.12.002](https://doi.org/10.1016/j.jmig.2012.12.002)（核對依據：摘要）
-68. <a id="r68"></a>[Effectiveness of long-acting reversible contraception.](<https://pubmed.ncbi.nlm.nih.gov/22621627/>). Winner et al. N Engl J Med 2012;366:1998-2007 [doi:10.1056/NEJMoa1110855](https://doi.org/10.1056/NEJMoa1110855)（核對依據：摘要）
-69. <a id="r69"></a>[U.S. Medical Eligibility Criteria for Contraceptive Use, 2024.](<https://pubmed.ncbi.nlm.nih.gov/39106314/>). Nguyen et al. MMWR Recomm Rep 2024;73:1-126 [doi:10.15585/mmwr.rr7304a1](https://doi.org/10.15585/mmwr.rr7304a1)（核對依據：摘要）
-70. <a id="r70"></a>[HIV incidence among women using intramuscular depot medroxyprogesterone acetate, a copper intrauterine device, or a levonorgestrel implant for contraception: a randomised, multicentre, open-label trial.](<https://pubmed.ncbi.nlm.nih.gov/31204114/>). Evidence for Contraceptive Options and HIV Outcomes (ECHO) Trial Consortium Lancet 2019;394:303-313 [doi:10.1016/S0140-6736(19)31288-7](https://doi.org/10.1016/S0140-6736(19)31288-7)（核對依據：摘要）
-71. <a id="r71"></a>[Ulipristal acetate versus levonorgestrel for emergency contraception: a randomised non-inferiority trial and meta-analysis.](<https://pubmed.ncbi.nlm.nih.gov/20116841/>). Glasier et al. Lancet 2010;375:555-62 [doi:10.1016/S0140-6736(10)60101-8](https://doi.org/10.1016/S0140-6736(10)60101-8)（核對依據：摘要）
-72. <a id="r72"></a>[Levonorgestrel vs. Copper Intrauterine Devices for Emergency Contraception.](<https://pubmed.ncbi.nlm.nih.gov/33503342/>). Turok et al. N Engl J Med 2021;384:335-344 [doi:10.1056/NEJMoa2022141](https://doi.org/10.1056/NEJMoa2022141)（核對依據：摘要）
-73. <a id="r73"></a>[Mifepristone Pretreatment for the Medical Management of Early Pregnancy Loss.](<https://pubmed.ncbi.nlm.nih.gov/29874535/>). Schreiber et al. N Engl J Med 2018;378:2161-2170 [doi:10.1056/NEJMoa1715726](https://doi.org/10.1056/NEJMoa1715726)（核對依據：摘要）
-74. <a id="r74"></a>[Risks and benefits of estrogen plus progestin in healthy postmenopausal women: principal results From the Women's Health Initiative randomized controlled trial.](<https://pubmed.ncbi.nlm.nih.gov/12117397/>). Rossouw et al. JAMA 2002;288:321-33 [doi:10.1001/jama.288.3.321](https://doi.org/10.1001/jama.288.3.321)（核對依據：摘要）
-75. <a id="r75"></a>[Effects of conjugated equine estrogen in postmenopausal women with hysterectomy: the Women's Health Initiative randomized controlled trial.](<https://pubmed.ncbi.nlm.nih.gov/15082697/>). Anderson et al. JAMA 2004;291:1701-12 [doi:10.1001/jama.291.14.1701](https://doi.org/10.1001/jama.291.14.1701)（核對依據：摘要）
-76. <a id="r76"></a>[Association of Menopausal Hormone Therapy With Breast Cancer Incidence and Mortality During Long-term Follow-up of the Women's Health Initiative Randomized Clinical Trials.](<https://pubmed.ncbi.nlm.nih.gov/32721007/>). Chlebowski et al. JAMA 2020;324:369-380 [doi:10.1001/jama.2020.9482](https://doi.org/10.1001/jama.2020.9482)（核對依據：摘要）
-77. <a id="r77"></a>[The 2022 hormone therapy position statement of The North American Menopause Society.](<https://pubmed.ncbi.nlm.nih.gov/35797481/>). “The 2022 Hormone Therapy Position  Statement of The North American Menopause Society” Advisory  Panel Menopause 2022;29:767-794 [doi:10.1097/GME.0000000000002028](https://doi.org/10.1097/GME.0000000000002028)（核對依據：摘要）
-78. <a id="r78"></a>[Fezolinetant for treatment of moderate-to-severe vasomotor symptoms associated with menopause (SKYLIGHT 1): a phase 3 randomised controlled study.](<https://pubmed.ncbi.nlm.nih.gov/36924778/>). Lederman et al. Lancet 2023;401:1091-1102 [doi:10.1016/S0140-6736(23)00085-5](https://doi.org/10.1016/S0140-6736(23)00085-5)（核對依據：摘要）
-79. <a id="r79"></a>[Elinzanetant for the Treatment of Vasomotor Symptoms Associated With Menopause: OASIS 1 and 2 Randomized Clinical Trials.](<https://pubmed.ncbi.nlm.nih.gov/39172446/>). Pinkerton et al. JAMA 2024;332:1343-54 [doi:10.1001/jama.2024.14618](https://doi.org/10.1001/jama.2024.14618)（核對依據：摘要）
-80. <a id="r80"></a>[The 2023 nonhormone therapy position statement of The North American Menopause Society.](<https://pubmed.ncbi.nlm.nih.gov/37252752/>). New Collective Author Menopause 2023;30:573-590 [doi:10.1097/GME.0000000000002200](https://doi.org/10.1097/GME.0000000000002200)（核對依據：摘要）
-81. <a id="r81"></a>[The 2020 genitourinary syndrome of menopause position statement of The North American Menopause Society.](<https://pubmed.ncbi.nlm.nih.gov/32852449/>). The NAMS 2020 GSM Position Statement Editorial Panel Menopause 2020;27:976-992 [doi:10.1097/GME.0000000000001609](https://doi.org/10.1097/GME.0000000000001609)（核對依據：摘要）
-82. <a id="r82"></a>[Causes, diagnosis, and treatment of central precocious puberty.](<https://pubmed.ncbi.nlm.nih.gov/26852255/>). Latronico et al. Lancet Diabetes Endocrinol 2016;4:265-274 [doi:10.1016/S2213-8587(15)00380-0](https://doi.org/10.1016/S2213-8587(15)00380-0)（核對依據：摘要）
-83. <a id="r83"></a>[ACOG Committee Opinion No. 728: Müllerian Agenesis: Diagnosis, Management, And Treatment.](<https://pubmed.ncbi.nlm.nih.gov/29266078/>). Committee on Adolescent Health Care Obstet Gynecol 2018;131:e35-e42 [doi:10.1097/AOG.0000000000002458](https://doi.org/10.1097/AOG.0000000000002458)（核對依據：摘要）
-84. <a id="r84"></a>[Screening and Management of Bleeding Disorders in Adolescents With Heavy Menstrual Bleeding: ACOG COMMITTEE OPINION, Number 785.](<https://pubmed.ncbi.nlm.nih.gov/31441825/>). Anonymous Obstet Gynecol 2019;134:e71-e83 [doi:10.1097/AOG.0000000000003411](https://doi.org/10.1097/AOG.0000000000003411)（核對依據：摘要）
-85. <a id="r85"></a>[Adnexal Torsion in Adolescents: ACOG Committee Opinion No, 783.](<https://pubmed.ncbi.nlm.nih.gov/31348225/>). Anonymous Obstet Gynecol 2019;134:e56-e63 [doi:10.1097/AOG.0000000000003373](https://doi.org/10.1097/AOG.0000000000003373)（核對依據：摘要）
-86. <a id="r86"></a>[Treatment for Mild Chronic Hypertension during Pregnancy.](<https://pubmed.ncbi.nlm.nih.gov/35363951/>). Tita et al. N Engl J Med 2022;386:1781-1792 [doi:10.1056/NEJMoa2201295](https://doi.org/10.1056/NEJMoa2201295)（核對依據：摘要）
-87. <a id="r87"></a>[Bromocriptine for the treatment of peripartum cardiomyopathy: a multicentre randomized study.](<https://pubmed.ncbi.nlm.nih.gov/28934837/>). Hilfiker-Kleiner et al. Eur Heart J 2017;38:2671-2679 [doi:10.1093/eurheartj/ehx355](https://doi.org/10.1093/eurheartj/ehx355)（核對依據：摘要）
-88. <a id="r88"></a>[2017 Guidelines of the American Thyroid Association for the Diagnosis and Management of Thyroid Disease During Pregnancy and the Postpartum.](<https://pubmed.ncbi.nlm.nih.gov/28056690/>). Alexander et al. Thyroid 2017;27:315-389 [doi:10.1089/thy.2016.0457](https://doi.org/10.1089/thy.2016.0457)（核對依據：摘要）
-89. <a id="r89"></a>[Treatment of Subclinical Hypothyroidism or Hypothyroxinemia in Pregnancy.](<https://pubmed.ncbi.nlm.nih.gov/28249134/>). Casey et al. N Engl J Med 2017;376:815-825 [doi:10.1056/NEJMoa1606205](https://doi.org/10.1056/NEJMoa1606205)（核對依據：摘要）
-90. <a id="r90"></a>[Ursodeoxycholic acid versus placebo in women with intrahepatic cholestasis of pregnancy (PITCHES): a randomised controlled trial.](<https://pubmed.ncbi.nlm.nih.gov/31378395/>). Chappell et al. Lancet 2019;394:849-860 [doi:10.1016/S0140-6736(19)31270-X](https://doi.org/10.1016/S0140-6736(19)31270-X)（核對依據：摘要）
-91. <a id="r91"></a>[Cognitive function at 3 years of age after fetal exposure to antiepileptic drugs.](<https://pubmed.ncbi.nlm.nih.gov/19369666/>). Meador et al. N Engl J Med 2009;360:1597-605 [doi:10.1056/NEJMoa0803531](https://doi.org/10.1056/NEJMoa0803531)（核對依據：摘要）
-92. <a id="r92"></a>[2020 American College of Rheumatology Guideline for the Management of Reproductive Health in Rheumatic and Musculoskeletal Diseases.](<https://pubmed.ncbi.nlm.nih.gov/32090480/>). Sammaritano et al. Arthritis Rheumatol 2020;72:529-556 [doi:10.1002/art.41191](https://doi.org/10.1002/art.41191)（核對依據：摘要）
-93. <a id="r93"></a>[American Society of Hematology 2018 guidelines for management of venous thromboembolism: venous thromboembolism in the context of pregnancy.](<https://pubmed.ncbi.nlm.nih.gov/30482767/>). Bates et al. Blood Adv 2018;2:3317-3359 [doi:10.1182/bloodadvances.2018024802](https://doi.org/10.1182/bloodadvances.2018024802)（核對依據：摘要）
-94. <a id="r94"></a>[Comparison of 2 transvaginal surgical approaches and perioperative behavioral therapy for apical vaginal prolapse: the OPTIMAL randomized trial.](<https://pubmed.ncbi.nlm.nih.gov/24618964/>). Barber et al. JAMA 2014;311:1023-34 [doi:10.1001/jama.2014.1719](https://doi.org/10.1001/jama.2014.1719)（核對依據：摘要）
-95. <a id="r95"></a>[Mesh, graft, or standard repair for women having primary transvaginal anterior or posterior compartment prolapse surgery: two parallel-group, multicentre, randomised, controlled trials (PROSPECT).](<https://pubmed.ncbi.nlm.nih.gov/28010989/>). Glazener et al. Lancet 2017;389:381-392 [doi:10.1016/S0140-6736(16)31596-3](https://doi.org/10.1016/S0140-6736(16)31596-3)（核對依據：摘要）
-96. <a id="r96"></a>[Surgery for women with apical vaginal prolapse.](<https://pubmed.ncbi.nlm.nih.gov/37493538/>). Maher et al. Cochrane Database Syst Rev 2023;7:CD012376 [doi:10.1002/14651858.CD012376.pub2](https://doi.org/10.1002/14651858.CD012376.pub2)（核對依據：摘要）
-97. <a id="r97"></a>[The incidence of anal incontinence following obstetric anal sphincter injury graded using the Sultan classification: a network meta-analysis.](<https://pubmed.ncbi.nlm.nih.gov/36379266/>). Okeahialam et al. Am J Obstet Gynecol 2023;228:675-688.e13 [doi:10.1016/j.ajog.2022.11.1279](https://doi.org/10.1016/j.ajog.2022.11.1279)（核對依據：摘要）
-98. <a id="r98"></a>[Residual defects after repair of obstetric anal sphincter injuries and pelvic floor muscle strength are related to anal incontinence symptoms.](<https://pubmed.ncbi.nlm.nih.gov/27613623/>). Cerro et al. Int Urogynecol J 2017;28:455-460 [doi:10.1007/s00192-016-3136-z](https://doi.org/10.1007/s00192-016-3136-z)（核對依據：摘要）
-99. <a id="r99"></a>[The relationship between residual sphincter damage after primary repair, faecal incontinence, and anal sphincter function in primiparous women with an obstetric anal sphincter injury.](<https://pubmed.ncbi.nlm.nih.gov/30387531/>). Patton et al. Neurourol Urodyn 2019;38:193-199 [doi:10.1002/nau.23826](https://doi.org/10.1002/nau.23826)（核對依據：摘要）
-100. <a id="r100"></a>[Cell-free DNA analysis for noninvasive examination of trisomy.](<https://pubmed.ncbi.nlm.nih.gov/25830321/>). Norton et al. N Engl J Med 2015;372:1589-97 [doi:10.1056/NEJMoa1407349](https://doi.org/10.1056/NEJMoa1407349)（核對依據：摘要）
-101. <a id="r101"></a>[Screening for Fetal Chromosomal Abnormalities: ACOG Practice Bulletin, Number 226.](<https://pubmed.ncbi.nlm.nih.gov/32804883/>). American College of Obstetricians and Gynecologists’ Committee on Practice Bulletins—Obstetrics Obstet Gynecol 2020;136:e48-e69 [doi:10.1097/AOG.0000000000004084](https://doi.org/10.1097/AOG.0000000000004084)（核對依據：摘要）
-102. <a id="r102"></a>[Chromosomal microarray versus karyotyping for prenatal diagnosis.](<https://pubmed.ncbi.nlm.nih.gov/23215555/>). Wapner et al. N Engl J Med 2012;367:2175-84 [doi:10.1056/NEJMoa1203382](https://doi.org/10.1056/NEJMoa1203382)（核對依據：摘要）
-103. <a id="r103"></a>[Prenatal exome sequencing analysis in fetal structural anomalies detected by ultrasonography (PAGE): a cohort study.](<https://pubmed.ncbi.nlm.nih.gov/30712880/>). Lord et al. Lancet 2019;393:747-757 [doi:10.1016/S0140-6736(18)31940-8](https://doi.org/10.1016/S0140-6736(18)31940-8)（核對依據：摘要）
-104. <a id="r104"></a>[Whole-exome sequencing in the evaluation of fetal structural anomalies: a prospective cohort study.](<https://pubmed.ncbi.nlm.nih.gov/30712878/>). Petrovski et al. Lancet 2019;393:758-767 [doi:10.1016/S0140-6736(18)32042-7](https://doi.org/10.1016/S0140-6736(18)32042-7)（核對依據：摘要）
-105. <a id="r105"></a>[Screening for autosomal recessive and X-linked conditions during pregnancy and preconception: a practice resource of the American College of Medical Genetics and Genomics (ACMG).](<https://pubmed.ncbi.nlm.nih.gov/34285390/>). Gregg et al. Genet Med 2021;23:1793-1806 [doi:10.1038/s41436-021-01203-z](https://doi.org/10.1038/s41436-021-01203-z)（核對依據：摘要）
-106. <a id="r106"></a>[Effect of early tranexamic acid administration on mortality, hysterectomy, and other morbidities in women with post-partum haemorrhage (WOMAN): an international, randomised, double-blind, placebo-controlled trial.](<https://pubmed.ncbi.nlm.nih.gov/28456509/>). WOMAN Trial Collaborators Lancet 2017;389:2105-2116 [doi:10.1016/S0140-6736(17)30638-4](https://doi.org/10.1016/S0140-6736(17)30638-4)（核對依據：摘要）
-107. <a id="r107"></a>[Randomized Trial of Early Detection and Treatment of Postpartum Hemorrhage.](<https://pubmed.ncbi.nlm.nih.gov/37158447/>). Gallos et al. N Engl J Med 2023;389:11-21 [doi:10.1056/NEJMoa2303966](https://doi.org/10.1056/NEJMoa2303966)（核對依據：摘要）
-108. <a id="r108"></a>[Heat-Stable Carbetocin versus Oxytocin to Prevent Hemorrhage after Vaginal Birth.](<https://pubmed.ncbi.nlm.nih.gov/29949473/>). Widmer et al. N Engl J Med 2018;379:743-752 [doi:10.1056/NEJMoa1805489](https://doi.org/10.1056/NEJMoa1805489)（核對依據：摘要）
-109. <a id="r109"></a>[Obstetric Care Consensus No. 7: Placenta Accreta Spectrum.](<https://pubmed.ncbi.nlm.nih.gov/30461695/>). American College of Obstetricians and Gynecologists Obstet Gynecol 2018;132:e259-e275 [doi:10.1097/AOG.0000000000002983](https://doi.org/10.1097/AOG.0000000000002983)（核對依據：摘要）
-110. <a id="r110"></a>[Endoscopic laser surgery versus serial amnioreduction for severe twin-to-twin transfusion syndrome.](<https://pubmed.ncbi.nlm.nih.gov/15238624/>). Senat et al. N Engl J Med 2004;351:136-44 [doi:10.1056/NEJMoa032597](https://doi.org/10.1056/NEJMoa032597)（核對依據：摘要）
-111. <a id="r111"></a>[Prospective risk of stillbirth and neonatal complications in twin pregnancies: systematic review and meta-analysis.](<https://pubmed.ncbi.nlm.nih.gov/27599496/>). Cheong-See et al. BMJ 2016;354:i4353 [doi:10.1136/bmj.i4353](https://doi.org/10.1136/bmj.i4353)（核對依據：摘要）
-112. <a id="r112"></a>[Planned caesarean section versus planned vaginal birth for breech presentation at term: a randomised multicentre trial. Term Breech Trial Collaborative Group.](<https://pubmed.ncbi.nlm.nih.gov/11052579/>). Hannah et al. Lancet 2000;356:1375-83 [doi:10.1016/s0140-6736(00)02840-3](https://doi.org/10.1016/s0140-6736(00)02840-3)（核對依據：摘要）
-113. <a id="r113"></a>[Labor Induction versus Expectant Management in Low-Risk Nulliparous Women.](<https://pubmed.ncbi.nlm.nih.gov/30089070/>). Grobman et al. N Engl J Med 2018;379:513-523 [doi:10.1056/NEJMoa1800566](https://doi.org/10.1056/NEJMoa1800566)（核對依據：摘要）
-114. <a id="r114"></a>[Immediate delivery compared with expectant management after preterm pre-labour rupture of the membranes close to term (PPROMT trial): a randomised controlled trial.](<https://pubmed.ncbi.nlm.nih.gov/26564381/>). Morris et al. Lancet 2016;387:444-52 [doi:10.1016/S0140-6736(15)00724-2](https://doi.org/10.1016/S0140-6736(15)00724-2)（核對依據：摘要）
-115. <a id="r115"></a>[Maternal and perinatal outcomes associated with a trial of labor after prior cesarean delivery.](<https://pubmed.ncbi.nlm.nih.gov/15598960/>). Landon et al. N Engl J Med 2004;351:2581-9 [doi:10.1056/NEJMoa040405](https://doi.org/10.1056/NEJMoa040405)（核對依據：摘要）
-116. <a id="r116"></a>[Obstetric Care Consensus #10: Management of Stillbirth: (Replaces Practice Bulletin Number 102, March 2009).](<https://pubmed.ncbi.nlm.nih.gov/32004519/>). American College of Obstetricians and Gynecologists Am J Obstet Gynecol 2020;222:B2-B20 [doi:10.1016/j.ajog.2020.01.017](https://doi.org/10.1016/j.ajog.2020.01.017)（核對依據：摘要）
+8. <a id="r8"></a>[Relapse risk of endometrial hyperplasia after treatment with the levonorgestrel-impregnated intrauterine system or oral progestogens.](<https://pubmed.ncbi.nlm.nih.gov/26630538/>). Ørbo et al. BJOG 2016;123:1512-9 [doi:10.1111/1471-0528.13763](https://doi.org/10.1111/1471-0528.13763)（核對依據：摘要）
+9. <a id="r9"></a>[Aspirin versus Placebo in Pregnancies at High Risk for Preterm Preeclampsia.](<https://pubmed.ncbi.nlm.nih.gov/28657417/>). Rolnik et al. N Engl J Med 2017;377:613-622 [doi:10.1056/NEJMoa1704559](https://doi.org/10.1056/NEJMoa1704559)（核對依據：摘要）
+10. <a id="r10"></a>[Predictive Value of the sFlt-1:PlGF Ratio in Women with Suspected Preeclampsia.](<https://pubmed.ncbi.nlm.nih.gov/26735990/>). Zeisler et al. N Engl J Med 2016;374:13-22 [doi:10.1056/NEJMoa1414838](https://doi.org/10.1056/NEJMoa1414838)（核對依據：摘要）
+11. <a id="r11"></a>[Aspirin Use to Prevent Preeclampsia and Related Morbidity and Mortality: US Preventive Services Task Force Recommendation Statement.](<https://pubmed.ncbi.nlm.nih.gov/34581729/>). US Preventive Services Task Force JAMA 2021;326:1186-1191 [doi:10.1001/jama.2021.14781](https://doi.org/10.1001/jama.2021.14781)（核對依據：摘要）
+12. <a id="r12"></a>[Do women with pre-eclampsia, and their babies, benefit from magnesium sulphate? The Magpie Trial: a randomised placebo-controlled trial.](<https://pubmed.ncbi.nlm.nih.gov/12057549/>). Altman et al. Lancet 2002;359:1877-90 [doi:10.1016/s0140-6736(02)08778-0](https://doi.org/10.1016/s0140-6736(02)08778-0)（核對依據：摘要）
+13. <a id="r13"></a>[Evaluating Progestogens for Preventing Preterm birth International Collaborative (EPPPIC): meta-analysis of individual participant data from randomised controlled trials.](<https://pubmed.ncbi.nlm.nih.gov/33773630/>). EPPPIC Group Lancet 2021;397:1183-1194 [doi:10.1016/S0140-6736(21)00217-8](https://doi.org/10.1016/S0140-6736(21)00217-8)（核對依據：摘要）
+14. <a id="r14"></a>[Vaginal progesterone prophylaxis for preterm birth (the OPPTIMUM study): a multicentre, randomised, double-blind trial.](<https://pubmed.ncbi.nlm.nih.gov/26921136/>). Norman et al. Lancet 2016;387:2106-2116 [doi:10.1016/S0140-6736(16)00350-0](https://doi.org/10.1016/S0140-6736(16)00350-0)（核對依據：摘要）
+15. <a id="r15"></a>[Antenatal Betamethasone for Women at Risk for Late Preterm Delivery.](<https://pubmed.ncbi.nlm.nih.gov/26842679/>). Gyamfi-Bannerman et al. N Engl J Med 2016;374:1311-20 [doi:10.1056/NEJMoa1516783](https://doi.org/10.1056/NEJMoa1516783)（核對依據：摘要）
+16. <a id="r16"></a>[A randomized, controlled trial of magnesium sulfate for the prevention of cerebral palsy.](<https://pubmed.ncbi.nlm.nih.gov/18753646/>). Rouse et al. N Engl J Med 2008;359:895-905 [doi:10.1056/NEJMoa0801187](https://doi.org/10.1056/NEJMoa0801187)（核對依據：摘要）
+17. <a id="r17"></a>[Multicenter randomized trial of cerclage for preterm birth prevention in high-risk women with shortened midtrimester cervical length.](<https://pubmed.ncbi.nlm.nih.gov/19788970/>). Owen et al. Am J Obstet Gynecol 2009;201:375.e1-8 [doi:10.1016/j.ajog.2009.08.015](https://doi.org/10.1016/j.ajog.2009.08.015)（核對依據：摘要）
+18. <a id="r18"></a>[Broad-spectrum antibiotics for preterm, prelabour rupture of fetal membranes: the ORACLE I randomised trial. ORACLE Collaborative Group.](<https://pubmed.ncbi.nlm.nih.gov/11293640/>). Kenyon et al. Lancet 2001;357:979-88 [doi:10.1016/s0140-6736(00)04233-1](https://doi.org/10.1016/s0140-6736(00)04233-1)（核對依據：摘要）
+19. <a id="r19"></a>[Hyperglycemia and adverse pregnancy outcomes.](<https://pubmed.ncbi.nlm.nih.gov/18463375/>). HAPO Study Cooperative Research Group N Engl J Med 2008;358:1991-2002 [doi:10.1056/NEJMoa0707943](https://doi.org/10.1056/NEJMoa0707943)（核對依據：摘要）
+20. <a id="r20"></a>[Treatment of Gestational Diabetes Mellitus Diagnosed Early in Pregnancy.](<https://pubmed.ncbi.nlm.nih.gov/37144983/>). Simmons et al. N Engl J Med 2023;388:2132-2144 [doi:10.1056/NEJMoa2214956](https://doi.org/10.1056/NEJMoa2214956)（核對依據：摘要）
+21. <a id="r21"></a>[Metformin in women with type 2 diabetes in pregnancy (MiTy): a multicentre, international, randomised, placebo-controlled trial.](<https://pubmed.ncbi.nlm.nih.gov/32946820/>). Feig et al. Lancet Diabetes Endocrinol 2020;8:834-844 [doi:10.1016/S2213-8587(20)30310-7](https://doi.org/10.1016/S2213-8587(20)30310-7)（核對依據：摘要）
+22. <a id="r22"></a>[Induction versus expectant monitoring for intrauterine growth restriction at term: randomised equivalence trial (DIGITAT).](<https://pubmed.ncbi.nlm.nih.gov/21177352/>). Boers et al. BMJ 2010;341:c7087 [doi:10.1136/bmj.c7087](https://doi.org/10.1136/bmj.c7087)（核對依據：摘要）
+23. <a id="r23"></a>[2 year neurodevelopmental and intermediate perinatal outcomes in infants with very preterm fetal growth restriction (TRUFFLE): a randomised trial.](<https://pubmed.ncbi.nlm.nih.gov/25747582/>). Lees et al. Lancet 2015;385:2162-72 [doi:10.1016/S0140-6736(14)62049-3](https://doi.org/10.1016/S0140-6736(14)62049-3)（核對依據：摘要）
+24. <a id="r24"></a>[Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome†.](<https://pubmed.ncbi.nlm.nih.gov/37580037/>). Teede et al. Hum Reprod 2023;38:1655-1679 [doi:10.1093/humrep/dead156](https://doi.org/10.1093/humrep/dead156)（核對依據：摘要）
+25. <a id="r25"></a>[Letrozole versus clomiphene for infertility in the polycystic ovary syndrome.](<https://pubmed.ncbi.nlm.nih.gov/25006718/>). Legro et al. N Engl J Med 2014;371:119-29 [doi:10.1056/NEJMoa1313517](https://doi.org/10.1056/NEJMoa1313517)（核對依據：摘要）
+26. <a id="r26"></a>[Fresh versus Frozen Embryos for Infertility in the Polycystic Ovary Syndrome.](<https://pubmed.ncbi.nlm.nih.gov/27509101/>). Chen et al. N Engl J Med 2016;375:523-33 [doi:10.1056/NEJMoa1513873](https://doi.org/10.1056/NEJMoa1513873)（核對依據：摘要）
+27. <a id="r27"></a>[Transfer of Fresh versus Frozen Embryos in Ovulatory Women.](<https://pubmed.ncbi.nlm.nih.gov/29320646/>). Shi et al. N Engl J Med 2018;378:126-136 [doi:10.1056/NEJMoa1705334](https://doi.org/10.1056/NEJMoa1705334)（核對依據：摘要）
+28. <a id="r28"></a>[Live Birth with or without Preimplantation Genetic Testing for Aneuploidy.](<https://pubmed.ncbi.nlm.nih.gov/34818479/>). Yan et al. N Engl J Med 2021;385:2047-2058 [doi:10.1056/NEJMoa2103613](https://doi.org/10.1056/NEJMoa2103613)（核對依據：摘要）
+29. <a id="r29"></a>[Preimplantation genetic testing for aneuploidy versus morphology as selection criteria for single frozen-thawed embryo transfer in good-prognosis patients: a multicenter randomized clinical trial.](<https://pubmed.ncbi.nlm.nih.gov/31551155/>). Munné et al. Fertil Steril 2019;112:1071-1079.e7 [doi:10.1016/j.fertnstert.2019.07.1346](https://doi.org/10.1016/j.fertnstert.2019.07.1346)（核對依據：摘要）
+30. <a id="r30"></a>[A Randomized Trial of Progesterone in Women with Recurrent Miscarriages.](<https://pubmed.ncbi.nlm.nih.gov/26605928/>). Coomarasamy et al. N Engl J Med 2015;373:2141-8 [doi:10.1056/NEJMoa1504927](https://doi.org/10.1056/NEJMoa1504927)（核對依據：摘要）
+31. <a id="r31"></a>[A Randomized Trial of Progesterone in Women with Bleeding in Early Pregnancy.](<https://pubmed.ncbi.nlm.nih.gov/31067371/>). Coomarasamy et al. N Engl J Med 2019;380:1815-1824 [doi:10.1056/NEJMoa1813730](https://doi.org/10.1056/NEJMoa1813730)（核對依據：摘要）
+32. <a id="r32"></a>[ESHRE guideline: recurrent pregnancy loss: an update in 2022.](<https://pubmed.ncbi.nlm.nih.gov/36873081/>). ESHRE Guideline Group on RPL et al. Hum Reprod Open 2023;2023:hoad002 [doi:10.1093/hropen/hoad002](https://doi.org/10.1093/hropen/hoad002)（核對依據：摘要）
+33. <a id="r33"></a>[Evidence-based guideline: premature ovarian insufficiency.](<https://pubmed.ncbi.nlm.nih.gov/39660328/>). Panay et al. Hum Reprod Open 2024;2024:hoae065 [doi:10.1093/hropen/hoae065](https://doi.org/10.1093/hropen/hoae065)（核對依據：摘要）
+34. <a id="r34"></a>[Evidence-based guideline: Premature Ovarian Insufficiency.](<https://pubmed.ncbi.nlm.nih.gov/39652037/>). ESHRE, ASRM, CREWHIRL and IMS Guideline Group on POI Fertil Steril 2025;123:221-236 [doi:10.1016/j.fertnstert.2024.11.007](https://doi.org/10.1016/j.fertnstert.2024.11.007)（核對依據：摘要）
+35. <a id="r35"></a>[Gonadotropin-releasing hormone agonist versus HCG for oocyte triggering in antagonist-assisted reproductive technology.](<https://pubmed.ncbi.nlm.nih.gov/25358904/>). Youssef et al. Cochrane Database Syst Rev 2014;2014:CD008046 [doi:10.1002/14651858.CD008046.pub4](https://doi.org/10.1002/14651858.CD008046.pub4)（核對依據：摘要）
+36. <a id="r36"></a>[Prevention of multiple pregnancies in couples with unexplained or mild male subfertility: randomised controlled trial of in vitro fertilisation with single embryo transfer or in vitro fertilisation in modified natural cycle compared with intrauterine insemination with controlled ovarian hyperstimulation.](<https://pubmed.ncbi.nlm.nih.gov/25576320/>). Bensdorp et al. BMJ 2015;350:g7771 [doi:10.1136/bmj.g7771](https://doi.org/10.1136/bmj.g7771)（核對依據：摘要）
+37. <a id="r37"></a>[Maintenance Olaparib in Patients with Newly Diagnosed Advanced Ovarian Cancer.](<https://pubmed.ncbi.nlm.nih.gov/30345884/>). Moore et al. N Engl J Med 2018;379:2495-2505 [doi:10.1056/NEJMoa1810858](https://doi.org/10.1056/NEJMoa1810858)（核對依據：摘要）
+38. <a id="r38"></a>[Niraparib in Patients with Newly Diagnosed Advanced Ovarian Cancer.](<https://pubmed.ncbi.nlm.nih.gov/31562799/>). González-Martín et al. N Engl J Med 2019;381:2391-2402 [doi:10.1056/NEJMoa1910962](https://doi.org/10.1056/NEJMoa1910962)（核對依據：摘要）
+39. <a id="r39"></a>[A Randomized Trial of Lymphadenectomy in Patients with Advanced Ovarian Neoplasms.](<https://pubmed.ncbi.nlm.nih.gov/30811909/>). Harter et al. N Engl J Med 2019;380:822-832 [doi:10.1056/NEJMoa1808424](https://doi.org/10.1056/NEJMoa1808424)（核對依據：摘要）
+40. <a id="r40"></a>[Neoadjuvant chemotherapy or primary surgery in stage IIIC or IV ovarian cancer.](<https://pubmed.ncbi.nlm.nih.gov/20818904/>). Vergote et al. N Engl J Med 2010;363:943-53 [doi:10.1056/NEJMoa0908806](https://doi.org/10.1056/NEJMoa0908806)（核對依據：摘要）
+41. <a id="r41"></a>[Primary chemotherapy versus primary surgery for newly diagnosed advanced ovarian cancer (CHORUS): an open-label, randomised, controlled, non-inferiority trial.](<https://pubmed.ncbi.nlm.nih.gov/26002111/>). Kehoe et al. Lancet 2015;386:249-57 [doi:10.1016/S0140-6736(14)62223-6](https://doi.org/10.1016/S0140-6736(14)62223-6)（核對依據：摘要）
+42. <a id="r42"></a>[Hyperthermic Intraperitoneal Chemotherapy in Ovarian Cancer.](<https://pubmed.ncbi.nlm.nih.gov/29342393/>). van Driel et al. N Engl J Med 2018;378:230-240 [doi:10.1056/NEJMoa1708618](https://doi.org/10.1056/NEJMoa1708618)（核對依據：摘要）
+43. <a id="r43"></a>[Incorporation of bevacizumab in the primary treatment of ovarian cancer.](<https://pubmed.ncbi.nlm.nih.gov/22204724/>). Burger et al. N Engl J Med 2011;365:2473-83 [doi:10.1056/NEJMoa1104390](https://doi.org/10.1056/NEJMoa1104390)（核對依據：摘要）
+44. <a id="r44"></a>[Ovarian cancer population screening and mortality after long-term follow-up in the UK Collaborative Trial of Ovarian Cancer Screening (UKCTOCS): a randomised controlled trial.](<https://pubmed.ncbi.nlm.nih.gov/33991479/>). Menon et al. Lancet 2021;397:2182-2193 [doi:10.1016/S0140-6736(21)00731-5](https://doi.org/10.1016/S0140-6736(21)00731-5)（核對依據：摘要）
+45. <a id="r45"></a>[Integrated genomic characterization of endometrial carcinoma.](<https://pubmed.ncbi.nlm.nih.gov/23636398/>). Cancer Genome Atlas Research Network Nature 2013;497:67-73 [doi:10.1038/nature12113](https://doi.org/10.1038/nature12113)（核對依據：摘要）
+46. <a id="r46"></a>[FIGO staging of endometrial cancer: 2023.](<https://pubmed.ncbi.nlm.nih.gov/37337978/>). Berek et al. Int J Gynaecol Obstet 2023;162:383-394 [doi:10.1002/ijgo.14923](https://doi.org/10.1002/ijgo.14923)（核對依據：摘要）
+47. <a id="r47"></a>[Dostarlimab for Primary Advanced or Recurrent Endometrial Cancer.](<https://pubmed.ncbi.nlm.nih.gov/36972026/>). Mirza et al. N Engl J Med 2023;388:2145-2158 [doi:10.1056/NEJMoa2216334](https://doi.org/10.1056/NEJMoa2216334)（核對依據：摘要）
+48. <a id="r48"></a>[Pembrolizumab plus Chemotherapy in Advanced Endometrial Cancer.](<https://pubmed.ncbi.nlm.nih.gov/36972022/>). Eskander et al. N Engl J Med 2023;388:2159-2170 [doi:10.1056/NEJMoa2302312](https://doi.org/10.1056/NEJMoa2302312)（核對依據：摘要）
+49. <a id="r49"></a>[Universal Testing to Identify Lynch Syndrome Among Women With Newly Diagnosed Endometrial Carcinoma.](<https://pubmed.ncbi.nlm.nih.gov/31679916/>). Cameron et al. J Obstet Gynaecol Can 2020;42:137-143 [doi:10.1016/j.jogc.2019.06.018](https://doi.org/10.1016/j.jogc.2019.06.018)（核對依據：摘要）
+50. <a id="r50"></a>[Fertility-preserving treatment for stage IA endometrial cancer: a systematic review and meta-analysis.](<https://pubmed.ncbi.nlm.nih.gov/39032722/>). Suzuki et al. Am J Obstet Gynecol 2024;231:599-610.e17 [doi:10.1016/j.ajog.2024.07.018](https://doi.org/10.1016/j.ajog.2024.07.018)（核對依據：摘要）
+51. <a id="r51"></a>[Minimally Invasive versus Abdominal Radical Hysterectomy for Cervical Cancer.](<https://pubmed.ncbi.nlm.nih.gov/30380365/>). Ramirez et al. N Engl J Med 2018;379:1895-1904 [doi:10.1056/NEJMoa1806395](https://doi.org/10.1056/NEJMoa1806395)（核對依據：摘要）
+52. <a id="r52"></a>[Simple versus Radical Hysterectomy in Women with Low-Risk Cervical Cancer.](<https://pubmed.ncbi.nlm.nih.gov/38416430/>). Plante et al. N Engl J Med 2024;390:819-829 [doi:10.1056/NEJMoa2308900](https://doi.org/10.1056/NEJMoa2308900)（核對依據：摘要）
+53. <a id="r53"></a>[Induction chemotherapy followed by standard chemoradiotherapy versus standard chemoradiotherapy alone in patients with locally advanced cervical cancer (GCIG INTERLACE): an international, multicentre, randomised phase 3 trial.](<https://pubmed.ncbi.nlm.nih.gov/39419054/>). McCormack et al. Lancet 2024;404:1525-1535 [doi:10.1016/S0140-6736(24)01438-7](https://doi.org/10.1016/S0140-6736(24)01438-7)（核對依據：摘要）
+54. <a id="r54"></a>[Pembrolizumab or placebo with chemoradiotherapy followed by pembrolizumab or placebo for newly diagnosed, high-risk, locally advanced cervical cancer (ENGOT-cx11/GOG-3047/KEYNOTE-A18): a randomised, double-blind, phase 3 clinical trial.](<https://pubmed.ncbi.nlm.nih.gov/38521086/>). Lorusso et al. Lancet 2024;403:1341-1350 [doi:10.1016/S0140-6736(24)00317-9](https://doi.org/10.1016/S0140-6736(24)00317-9)（核對依據：摘要）
+55. <a id="r55"></a>[Diagnosis and management of gestational trophoblastic disease: 2021 update.](<https://pubmed.ncbi.nlm.nih.gov/34669197/>). Ngan et al. Int J Gynaecol Obstet 2021;155 Suppl 1:86-93 [doi:10.1002/ijgo.13877](https://doi.org/10.1002/ijgo.13877)（核對依據：摘要）
+56. <a id="r56"></a>[Treatment of low-risk gestational trophoblastic neoplasia.](<https://pubmed.ncbi.nlm.nih.gov/33741258/>). Winter Best Pract Res Clin Obstet Gynaecol 2021;74:67-80 [doi:10.1016/j.bpobgyn.2021.01.006](https://doi.org/10.1016/j.bpobgyn.2021.01.006)（核對依據：摘要）
+57. <a id="r57"></a>[Sentinel node dissection is safe in the treatment of early-stage vulvar cancer.](<https://pubmed.ncbi.nlm.nih.gov/18281661/>). Van der Zee et al. J Clin Oncol 2008;26:884-9 [doi:10.1200/JCO.2007.14.0566](https://doi.org/10.1200/JCO.2007.14.0566)（核對依據：摘要）
+58. <a id="r58"></a>[A comparison of sentinel lymph node biopsy to lymphadenectomy for endometrial cancer staging (FIRES trial): a multicentre, prospective, cohort study.](<https://pubmed.ncbi.nlm.nih.gov/28159465/>). Rossi et al. Lancet Oncol 2017;18:384-392 [doi:10.1016/S1470-2045(17)30068-2](https://doi.org/10.1016/S1470-2045(17)30068-2)（核對依據：摘要）
+59. <a id="r59"></a>[Adjuvant chemoradiotherapy versus radiotherapy alone for women with high-risk endometrial cancer (PORTEC-3): final results of an international, open-label, multicentre, randomised, phase 3 trial.](<https://pubmed.ncbi.nlm.nih.gov/29449189/>). de Boer et al. Lancet Oncol 2018;19:295-309 [doi:10.1016/S1470-2045(18)30079-2](https://doi.org/10.1016/S1470-2045(18)30079-2)（核對依據：摘要）
+60. <a id="r60"></a>[Retropubic versus transobturator midurethral slings for stress incontinence.](<https://pubmed.ncbi.nlm.nih.gov/20479459/>). Richter et al. N Engl J Med 2010;362:2066-76 [doi:10.1056/NEJMoa0912658](https://doi.org/10.1056/NEJMoa0912658)（核對依據：摘要）
+61. <a id="r61"></a>[Burch colposuspension versus fascial sling to reduce urinary stress incontinence.](<https://pubmed.ncbi.nlm.nih.gov/17517855/>). Albo et al. N Engl J Med 2007;356:2143-55 [doi:10.1056/NEJMoa070416](https://doi.org/10.1056/NEJMoa070416)（核對依據：摘要）
+62. <a id="r62"></a>[OnabotulinumtoxinA vs Sacral Neuromodulation on Refractory Urgency Urinary Incontinence in Women: A Randomized Clinical Trial.](<https://pubmed.ncbi.nlm.nih.gov/27701661/>). Amundsen et al. JAMA 2016;316:1366-1374 [doi:10.1001/jama.2016.14617](https://doi.org/10.1001/jama.2016.14617)（核對依據：摘要）
+63. <a id="r63"></a>[Anticholinergic Drug Exposure and the Risk of Dementia: A Nested Case-Control Study.](<https://pubmed.ncbi.nlm.nih.gov/31233095/>). Coupland et al. JAMA Intern Med 2019;179:1084-1093 [doi:10.1001/jamainternmed.2019.0677](https://doi.org/10.1001/jamainternmed.2019.0677)（核對依據：摘要）
+64. <a id="r64"></a>[The standardization of terminology of female pelvic organ prolapse and pelvic floor dysfunction.](<https://pubmed.ncbi.nlm.nih.gov/8694033/>). Bump et al. Am J Obstet Gynecol 1996;175:10-7 [doi:10.1016/s0002-9378(96)70243-0](https://doi.org/10.1016/s0002-9378(96)70243-0)（核對依據：摘要）
+65. <a id="r65"></a>[Synthetic vaginal mesh for pelvic organ prolapse.](<https://pubmed.ncbi.nlm.nih.gov/21857223/>). Iglesia Curr Opin Obstet Gynecol 2011;23:362-5 [doi:10.1097/GCO.0b013e32834a92ab](https://doi.org/10.1097/GCO.0b013e32834a92ab)（核對依據：摘要）
+66. <a id="r66"></a>[Hysterectomy by transvaginal natural orifice transluminal endoscopic surgery versus laparoscopy as a day-care procedure: a randomised controlled trial.](<https://pubmed.ncbi.nlm.nih.gov/30325565/>). Baekelandt et al. BJOG 2019;126:105-113 [doi:10.1111/1471-0528.15504](https://doi.org/10.1111/1471-0528.15504)（核對依據：摘要）
+67. <a id="r67"></a>[Surgical approach to hysterectomy for benign gynaecological disease.](<https://pubmed.ncbi.nlm.nih.gov/37642285/>). Pickett et al. Cochrane Database Syst Rev 2023;8:CD003677 [doi:10.1002/14651858.CD003677.pub6](https://doi.org/10.1002/14651858.CD003677.pub6)（核對依據：摘要）
+68. <a id="r68"></a>[ACOG Committee Opinion No. 774: Opportunistic Salpingectomy as a Strategy for Epithelial Ovarian Cancer Prevention.](<https://pubmed.ncbi.nlm.nih.gov/30913199/>). Anonymous Obstet Gynecol 2019;133:e279-e284 [doi:10.1097/AOG.0000000000003164](https://doi.org/10.1097/AOG.0000000000003164)（核對依據：摘要）
+69. <a id="r69"></a>[Updates in uterine fibroid tissue extraction.](<https://pubmed.ncbi.nlm.nih.gov/27253236/>). Cohen et al. Curr Opin Obstet Gynecol 2016;28:277-82 [doi:10.1097/GCO.0000000000000280](https://doi.org/10.1097/GCO.0000000000000280)（核對依據：摘要）
+70. <a id="r70"></a>[Septum resection versus expectant management in women with a septate uterus: an international multicentre open-label randomized controlled trial.](<https://pubmed.ncbi.nlm.nih.gov/33793794/>). Rikken et al. Hum Reprod 2021;36:1260-1267 [doi:10.1093/humrep/deab037](https://doi.org/10.1093/humrep/deab037)（核對依據：摘要）
+71. <a id="r71"></a>[Hysteroscopy before in-vitro fertilisation (inSIGHT): a multicentre, randomised controlled trial.](<https://pubmed.ncbi.nlm.nih.gov/27132052/>). Smit et al. Lancet 2016;387:2622-2629 [doi:10.1016/S0140-6736(16)00231-2](https://doi.org/10.1016/S0140-6736(16)00231-2)（核對依據：摘要）
+72. <a id="r72"></a>[Hysteroscopy in recurrent in-vitro fertilisation failure (TROPHY): a multicentre, randomised controlled trial.](<https://pubmed.ncbi.nlm.nih.gov/27132053/>). El-Toukhy et al. Lancet 2016;387:2614-2621 [doi:10.1016/S0140-6736(16)00258-0](https://doi.org/10.1016/S0140-6736(16)00258-0)（核對依據：摘要）
+73. <a id="r73"></a>[AAGL Practice Report: Practice Guidelines for the Management of Hysteroscopic Distending Media: (Replaces Hysteroscopic Fluid Monitoring Guidelines. J Am Assoc Gynecol Laparosc. 2000;7:167-168.).](<https://pubmed.ncbi.nlm.nih.gov/23465255/>). AAGL Advancing Minimally Invasive Gynecology Worldwide J Minim Invasive Gynecol 2013;20:137-48 [doi:10.1016/j.jmig.2012.12.002](https://doi.org/10.1016/j.jmig.2012.12.002)（核對依據：摘要）
+74. <a id="r74"></a>[Effectiveness of long-acting reversible contraception.](<https://pubmed.ncbi.nlm.nih.gov/22621627/>). Winner et al. N Engl J Med 2012;366:1998-2007 [doi:10.1056/NEJMoa1110855](https://doi.org/10.1056/NEJMoa1110855)（核對依據：摘要）
+75. <a id="r75"></a>[U.S. Medical Eligibility Criteria for Contraceptive Use, 2024.](<https://pubmed.ncbi.nlm.nih.gov/39106314/>). Nguyen et al. MMWR Recomm Rep 2024;73:1-126 [doi:10.15585/mmwr.rr7304a1](https://doi.org/10.15585/mmwr.rr7304a1)（核對依據：摘要）
+76. <a id="r76"></a>[HIV incidence among women using intramuscular depot medroxyprogesterone acetate, a copper intrauterine device, or a levonorgestrel implant for contraception: a randomised, multicentre, open-label trial.](<https://pubmed.ncbi.nlm.nih.gov/31204114/>). Evidence for Contraceptive Options and HIV Outcomes (ECHO) Trial Consortium Lancet 2019;394:303-313 [doi:10.1016/S0140-6736(19)31288-7](https://doi.org/10.1016/S0140-6736(19)31288-7)（核對依據：摘要）
+77. <a id="r77"></a>[Ulipristal acetate versus levonorgestrel for emergency contraception: a randomised non-inferiority trial and meta-analysis.](<https://pubmed.ncbi.nlm.nih.gov/20116841/>). Glasier et al. Lancet 2010;375:555-62 [doi:10.1016/S0140-6736(10)60101-8](https://doi.org/10.1016/S0140-6736(10)60101-8)（核對依據：摘要）
+78. <a id="r78"></a>[Levonorgestrel vs. Copper Intrauterine Devices for Emergency Contraception.](<https://pubmed.ncbi.nlm.nih.gov/33503342/>). Turok et al. N Engl J Med 2021;384:335-344 [doi:10.1056/NEJMoa2022141](https://doi.org/10.1056/NEJMoa2022141)（核對依據：摘要）
+79. <a id="r79"></a>[Mifepristone Pretreatment for the Medical Management of Early Pregnancy Loss.](<https://pubmed.ncbi.nlm.nih.gov/29874535/>). Schreiber et al. N Engl J Med 2018;378:2161-2170 [doi:10.1056/NEJMoa1715726](https://doi.org/10.1056/NEJMoa1715726)（核對依據：摘要）
+80. <a id="r80"></a>[Effectiveness, safety and acceptability of no-test medical abortion (termination of pregnancy) provided via telemedicine: a national cohort study.](<https://pubmed.ncbi.nlm.nih.gov/33605016/>). Aiken et al. BJOG 2021;128:1464-1474 [doi:10.1111/1471-0528.16668](https://doi.org/10.1111/1471-0528.16668)（核對依據：摘要）
+81. <a id="r81"></a>[Risks and benefits of estrogen plus progestin in healthy postmenopausal women: principal results From the Women's Health Initiative randomized controlled trial.](<https://pubmed.ncbi.nlm.nih.gov/12117397/>). Rossouw et al. JAMA 2002;288:321-33 [doi:10.1001/jama.288.3.321](https://doi.org/10.1001/jama.288.3.321)（核對依據：摘要）
+82. <a id="r82"></a>[Effects of conjugated equine estrogen in postmenopausal women with hysterectomy: the Women's Health Initiative randomized controlled trial.](<https://pubmed.ncbi.nlm.nih.gov/15082697/>). Anderson et al. JAMA 2004;291:1701-12 [doi:10.1001/jama.291.14.1701](https://doi.org/10.1001/jama.291.14.1701)（核對依據：摘要）
+83. <a id="r83"></a>[Association of Menopausal Hormone Therapy With Breast Cancer Incidence and Mortality During Long-term Follow-up of the Women's Health Initiative Randomized Clinical Trials.](<https://pubmed.ncbi.nlm.nih.gov/32721007/>). Chlebowski et al. JAMA 2020;324:369-380 [doi:10.1001/jama.2020.9482](https://doi.org/10.1001/jama.2020.9482)（核對依據：摘要）
+84. <a id="r84"></a>[The 2022 hormone therapy position statement of The North American Menopause Society.](<https://pubmed.ncbi.nlm.nih.gov/35797481/>). “The 2022 Hormone Therapy Position  Statement of The North American Menopause Society” Advisory  Panel Menopause 2022;29:767-794 [doi:10.1097/GME.0000000000002028](https://doi.org/10.1097/GME.0000000000002028)（核對依據：摘要）
+85. <a id="r85"></a>[Fezolinetant for treatment of moderate-to-severe vasomotor symptoms associated with menopause (SKYLIGHT 1): a phase 3 randomised controlled study.](<https://pubmed.ncbi.nlm.nih.gov/36924778/>). Lederman et al. Lancet 2023;401:1091-1102 [doi:10.1016/S0140-6736(23)00085-5](https://doi.org/10.1016/S0140-6736(23)00085-5)（核對依據：摘要）
+86. <a id="r86"></a>[Elinzanetant for the Treatment of Vasomotor Symptoms Associated With Menopause: OASIS 1 and 2 Randomized Clinical Trials.](<https://pubmed.ncbi.nlm.nih.gov/39172446/>). Pinkerton et al. JAMA 2024;332:1343-54 [doi:10.1001/jama.2024.14618](https://doi.org/10.1001/jama.2024.14618)（核對依據：摘要）
+87. <a id="r87"></a>[The 2023 nonhormone therapy position statement of The North American Menopause Society.](<https://pubmed.ncbi.nlm.nih.gov/37252752/>). New Collective Author Menopause 2023;30:573-590 [doi:10.1097/GME.0000000000002200](https://doi.org/10.1097/GME.0000000000002200)（核對依據：摘要）
+88. <a id="r88"></a>[The 2020 genitourinary syndrome of menopause position statement of The North American Menopause Society.](<https://pubmed.ncbi.nlm.nih.gov/32852449/>). The NAMS 2020 GSM Position Statement Editorial Panel Menopause 2020;27:976-992 [doi:10.1097/GME.0000000000001609](https://doi.org/10.1097/GME.0000000000001609)（核對依據：摘要）
+89. <a id="r89"></a>[Pharmacological Management of Osteoporosis in Postmenopausal Women: An Endocrine Society* Clinical Practice Guideline.](<https://pubmed.ncbi.nlm.nih.gov/30907953/>). Eastell et al. J Clin Endocrinol Metab 2019;104:1595-1622 [doi:10.1210/jc.2019-00221](https://doi.org/10.1210/jc.2019-00221)（核對依據：摘要）
+90. <a id="r90"></a>[Causes, diagnosis, and treatment of central precocious puberty.](<https://pubmed.ncbi.nlm.nih.gov/26852255/>). Latronico et al. Lancet Diabetes Endocrinol 2016;4:265-274 [doi:10.1016/S2213-8587(15)00380-0](https://doi.org/10.1016/S2213-8587(15)00380-0)（核對依據：摘要）
+91. <a id="r91"></a>[ACOG Committee Opinion No. 728: Müllerian Agenesis: Diagnosis, Management, And Treatment.](<https://pubmed.ncbi.nlm.nih.gov/29266078/>). Committee on Adolescent Health Care Obstet Gynecol 2018;131:e35-e42 [doi:10.1097/AOG.0000000000002458](https://doi.org/10.1097/AOG.0000000000002458)（核對依據：摘要）
+92. <a id="r92"></a>[Screening and Management of Bleeding Disorders in Adolescents With Heavy Menstrual Bleeding: ACOG COMMITTEE OPINION, Number 785.](<https://pubmed.ncbi.nlm.nih.gov/31441825/>). Anonymous Obstet Gynecol 2019;134:e71-e83 [doi:10.1097/AOG.0000000000003411](https://doi.org/10.1097/AOG.0000000000003411)（核對依據：摘要）
+93. <a id="r93"></a>[Adnexal Torsion in Adolescents: ACOG Committee Opinion No, 783.](<https://pubmed.ncbi.nlm.nih.gov/31348225/>). Anonymous Obstet Gynecol 2019;134:e56-e63 [doi:10.1097/AOG.0000000000003373](https://doi.org/10.1097/AOG.0000000000003373)（核對依據：摘要）
+94. <a id="r94"></a>[Clinical practice guidelines for the care of girls and women with Turner syndrome.](<https://pubmed.ncbi.nlm.nih.gov/38748847/>). Gravholt et al. Eur J Endocrinol 2024;190:G53-G151 [doi:10.1093/ejendo/lvae050](https://doi.org/10.1093/ejendo/lvae050)（核對依據：摘要）
+95. <a id="r95"></a>[Treatment for Mild Chronic Hypertension during Pregnancy.](<https://pubmed.ncbi.nlm.nih.gov/35363951/>). Tita et al. N Engl J Med 2022;386:1781-1792 [doi:10.1056/NEJMoa2201295](https://doi.org/10.1056/NEJMoa2201295)（核對依據：摘要）
+96. <a id="r96"></a>[Bromocriptine for the treatment of peripartum cardiomyopathy: a multicentre randomized study.](<https://pubmed.ncbi.nlm.nih.gov/28934837/>). Hilfiker-Kleiner et al. Eur Heart J 2017;38:2671-2679 [doi:10.1093/eurheartj/ehx355](https://doi.org/10.1093/eurheartj/ehx355)（核對依據：摘要）
+97. <a id="r97"></a>[2017 Guidelines of the American Thyroid Association for the Diagnosis and Management of Thyroid Disease During Pregnancy and the Postpartum.](<https://pubmed.ncbi.nlm.nih.gov/28056690/>). Alexander et al. Thyroid 2017;27:315-389 [doi:10.1089/thy.2016.0457](https://doi.org/10.1089/thy.2016.0457)（核對依據：摘要）
+98. <a id="r98"></a>[Treatment of Subclinical Hypothyroidism or Hypothyroxinemia in Pregnancy.](<https://pubmed.ncbi.nlm.nih.gov/28249134/>). Casey et al. N Engl J Med 2017;376:815-825 [doi:10.1056/NEJMoa1606205](https://doi.org/10.1056/NEJMoa1606205)（核對依據：摘要）
+99. <a id="r99"></a>[Ursodeoxycholic acid versus placebo in women with intrahepatic cholestasis of pregnancy (PITCHES): a randomised controlled trial.](<https://pubmed.ncbi.nlm.nih.gov/31378395/>). Chappell et al. Lancet 2019;394:849-860 [doi:10.1016/S0140-6736(19)31270-X](https://doi.org/10.1016/S0140-6736(19)31270-X)（核對依據：摘要）
+100. <a id="r100"></a>[Cognitive function at 3 years of age after fetal exposure to antiepileptic drugs.](<https://pubmed.ncbi.nlm.nih.gov/19369666/>). Meador et al. N Engl J Med 2009;360:1597-605 [doi:10.1056/NEJMoa0803531](https://doi.org/10.1056/NEJMoa0803531)（核對依據：摘要）
+101. <a id="r101"></a>[2020 American College of Rheumatology Guideline for the Management of Reproductive Health in Rheumatic and Musculoskeletal Diseases.](<https://pubmed.ncbi.nlm.nih.gov/32090480/>). Sammaritano et al. Arthritis Rheumatol 2020;72:529-556 [doi:10.1002/art.41191](https://doi.org/10.1002/art.41191)（核對依據：摘要）
+102. <a id="r102"></a>[American Society of Hematology 2018 guidelines for management of venous thromboembolism: venous thromboembolism in the context of pregnancy.](<https://pubmed.ncbi.nlm.nih.gov/30482767/>). Bates et al. Blood Adv 2018;2:3317-3359 [doi:10.1182/bloodadvances.2018024802](https://doi.org/10.1182/bloodadvances.2018024802)（核對依據：摘要）
+103. <a id="r103"></a>[EULAR recommendations for the management of antiphospholipid syndrome in adults.](<https://pubmed.ncbi.nlm.nih.gov/31092409/>). Tektonidou et al. Ann Rheum Dis 2019;78:1296-1304 [doi:10.1136/annrheumdis-2019-215213](https://doi.org/10.1136/annrheumdis-2019-215213)（核對依據：摘要）
+104. <a id="r104"></a>[Comparison of 2 transvaginal surgical approaches and perioperative behavioral therapy for apical vaginal prolapse: the OPTIMAL randomized trial.](<https://pubmed.ncbi.nlm.nih.gov/24618964/>). Barber et al. JAMA 2014;311:1023-34 [doi:10.1001/jama.2014.1719](https://doi.org/10.1001/jama.2014.1719)（核對依據：摘要）
+105. <a id="r105"></a>[Mesh, graft, or standard repair for women having primary transvaginal anterior or posterior compartment prolapse surgery: two parallel-group, multicentre, randomised, controlled trials (PROSPECT).](<https://pubmed.ncbi.nlm.nih.gov/28010989/>). Glazener et al. Lancet 2017;389:381-392 [doi:10.1016/S0140-6736(16)31596-3](https://doi.org/10.1016/S0140-6736(16)31596-3)（核對依據：摘要）
+106. <a id="r106"></a>[Surgery for women with apical vaginal prolapse.](<https://pubmed.ncbi.nlm.nih.gov/37493538/>). Maher et al. Cochrane Database Syst Rev 2023;7:CD012376 [doi:10.1002/14651858.CD012376.pub2](https://doi.org/10.1002/14651858.CD012376.pub2)（核對依據：摘要）
+107. <a id="r107"></a>[The incidence of anal incontinence following obstetric anal sphincter injury graded using the Sultan classification: a network meta-analysis.](<https://pubmed.ncbi.nlm.nih.gov/36379266/>). Okeahialam et al. Am J Obstet Gynecol 2023;228:675-688.e13 [doi:10.1016/j.ajog.2022.11.1279](https://doi.org/10.1016/j.ajog.2022.11.1279)（核對依據：摘要）
+108. <a id="r108"></a>[Residual defects after repair of obstetric anal sphincter injuries and pelvic floor muscle strength are related to anal incontinence symptoms.](<https://pubmed.ncbi.nlm.nih.gov/27613623/>). Cerro et al. Int Urogynecol J 2017;28:455-460 [doi:10.1007/s00192-016-3136-z](https://doi.org/10.1007/s00192-016-3136-z)（核對依據：摘要）
+109. <a id="r109"></a>[The relationship between residual sphincter damage after primary repair, faecal incontinence, and anal sphincter function in primiparous women with an obstetric anal sphincter injury.](<https://pubmed.ncbi.nlm.nih.gov/30387531/>). Patton et al. Neurourol Urodyn 2019;38:193-199 [doi:10.1002/nau.23826](https://doi.org/10.1002/nau.23826)（核對依據：摘要）
+110. <a id="r110"></a>[Cell-free DNA analysis for noninvasive examination of trisomy.](<https://pubmed.ncbi.nlm.nih.gov/25830321/>). Norton et al. N Engl J Med 2015;372:1589-97 [doi:10.1056/NEJMoa1407349](https://doi.org/10.1056/NEJMoa1407349)（核對依據：摘要）
+111. <a id="r111"></a>[Screening for Fetal Chromosomal Abnormalities: ACOG Practice Bulletin, Number 226.](<https://pubmed.ncbi.nlm.nih.gov/32804883/>). American College of Obstetricians and Gynecologists’ Committee on Practice Bulletins—Obstetrics Obstet Gynecol 2020;136:e48-e69 [doi:10.1097/AOG.0000000000004084](https://doi.org/10.1097/AOG.0000000000004084)（核對依據：摘要）
+112. <a id="r112"></a>[Chromosomal microarray versus karyotyping for prenatal diagnosis.](<https://pubmed.ncbi.nlm.nih.gov/23215555/>). Wapner et al. N Engl J Med 2012;367:2175-84 [doi:10.1056/NEJMoa1203382](https://doi.org/10.1056/NEJMoa1203382)（核對依據：摘要）
+113. <a id="r113"></a>[Prenatal exome sequencing analysis in fetal structural anomalies detected by ultrasonography (PAGE): a cohort study.](<https://pubmed.ncbi.nlm.nih.gov/30712880/>). Lord et al. Lancet 2019;393:747-757 [doi:10.1016/S0140-6736(18)31940-8](https://doi.org/10.1016/S0140-6736(18)31940-8)（核對依據：摘要）
+114. <a id="r114"></a>[Whole-exome sequencing in the evaluation of fetal structural anomalies: a prospective cohort study.](<https://pubmed.ncbi.nlm.nih.gov/30712878/>). Petrovski et al. Lancet 2019;393:758-767 [doi:10.1016/S0140-6736(18)32042-7](https://doi.org/10.1016/S0140-6736(18)32042-7)（核對依據：摘要）
+115. <a id="r115"></a>[Screening for autosomal recessive and X-linked conditions during pregnancy and preconception: a practice resource of the American College of Medical Genetics and Genomics (ACMG).](<https://pubmed.ncbi.nlm.nih.gov/34285390/>). Gregg et al. Genet Med 2021;23:1793-1806 [doi:10.1038/s41436-021-01203-z](https://doi.org/10.1038/s41436-021-01203-z)（核對依據：摘要）
+116. <a id="r116"></a>[Effect of early tranexamic acid administration on mortality, hysterectomy, and other morbidities in women with post-partum haemorrhage (WOMAN): an international, randomised, double-blind, placebo-controlled trial.](<https://pubmed.ncbi.nlm.nih.gov/28456509/>). WOMAN Trial Collaborators Lancet 2017;389:2105-2116 [doi:10.1016/S0140-6736(17)30638-4](https://doi.org/10.1016/S0140-6736(17)30638-4)（核對依據：摘要）
+117. <a id="r117"></a>[Randomized Trial of Early Detection and Treatment of Postpartum Hemorrhage.](<https://pubmed.ncbi.nlm.nih.gov/37158447/>). Gallos et al. N Engl J Med 2023;389:11-21 [doi:10.1056/NEJMoa2303966](https://doi.org/10.1056/NEJMoa2303966)（核對依據：摘要）
+118. <a id="r118"></a>[Heat-Stable Carbetocin versus Oxytocin to Prevent Hemorrhage after Vaginal Birth.](<https://pubmed.ncbi.nlm.nih.gov/29949473/>). Widmer et al. N Engl J Med 2018;379:743-752 [doi:10.1056/NEJMoa1805489](https://doi.org/10.1056/NEJMoa1805489)（核對依據：摘要）
+119. <a id="r119"></a>[Obstetric Care Consensus No. 7: Placenta Accreta Spectrum.](<https://pubmed.ncbi.nlm.nih.gov/30461695/>). American College of Obstetricians and Gynecologists Obstet Gynecol 2018;132:e259-e275 [doi:10.1097/AOG.0000000000002983](https://doi.org/10.1097/AOG.0000000000002983)（核對依據：摘要）
+120. <a id="r120"></a>[Endoscopic laser surgery versus serial amnioreduction for severe twin-to-twin transfusion syndrome.](<https://pubmed.ncbi.nlm.nih.gov/15238624/>). Senat et al. N Engl J Med 2004;351:136-44 [doi:10.1056/NEJMoa032597](https://doi.org/10.1056/NEJMoa032597)（核對依據：摘要）
+121. <a id="r121"></a>[Prospective risk of stillbirth and neonatal complications in twin pregnancies: systematic review and meta-analysis.](<https://pubmed.ncbi.nlm.nih.gov/27599496/>). Cheong-See et al. BMJ 2016;354:i4353 [doi:10.1136/bmj.i4353](https://doi.org/10.1136/bmj.i4353)（核對依據：摘要）
+122. <a id="r122"></a>[Planned caesarean section versus planned vaginal birth for breech presentation at term: a randomised multicentre trial. Term Breech Trial Collaborative Group.](<https://pubmed.ncbi.nlm.nih.gov/11052579/>). Hannah et al. Lancet 2000;356:1375-83 [doi:10.1016/s0140-6736(00)02840-3](https://doi.org/10.1016/s0140-6736(00)02840-3)（核對依據：摘要）
+123. <a id="r123"></a>[Labor Induction versus Expectant Management in Low-Risk Nulliparous Women.](<https://pubmed.ncbi.nlm.nih.gov/30089070/>). Grobman et al. N Engl J Med 2018;379:513-523 [doi:10.1056/NEJMoa1800566](https://doi.org/10.1056/NEJMoa1800566)（核對依據：摘要）
+124. <a id="r124"></a>[Immediate delivery compared with expectant management after preterm pre-labour rupture of the membranes close to term (PPROMT trial): a randomised controlled trial.](<https://pubmed.ncbi.nlm.nih.gov/26564381/>). Morris et al. Lancet 2016;387:444-52 [doi:10.1016/S0140-6736(15)00724-2](https://doi.org/10.1016/S0140-6736(15)00724-2)（核對依據：摘要）
+125. <a id="r125"></a>[Maternal and perinatal outcomes associated with a trial of labor after prior cesarean delivery.](<https://pubmed.ncbi.nlm.nih.gov/15598960/>). Landon et al. N Engl J Med 2004;351:2581-9 [doi:10.1056/NEJMoa040405](https://doi.org/10.1056/NEJMoa040405)（核對依據：摘要）
+126. <a id="r126"></a>[Obstetric Care Consensus #10: Management of Stillbirth: (Replaces Practice Bulletin Number 102, March 2009).](<https://pubmed.ncbi.nlm.nih.gov/32004519/>). American College of Obstetricians and Gynecologists Am J Obstet Gynecol 2020;222:B2-B20 [doi:10.1016/j.ajog.2020.01.017](https://doi.org/10.1016/j.ajog.2020.01.017)（核對依據：摘要）

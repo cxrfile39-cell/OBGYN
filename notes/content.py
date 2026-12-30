@@ -21,6 +21,9 @@ chap("general", "一般婦產科 General Obstetrics and Gynecology", "AUB · cer
   ("CDC STI Treatment Guidelines 2021 added metronidazole to the recommended regimen for pelvic inflammatory disease and updated treatment of gonorrhoea, chlamydia and trichomoniasis.", "34292926"),
   ("ESHRE endometriosis guideline 2022 (109 recommendations) challenges laparoscopy with histology as the diagnostic gold standard; options for pain are analgesics, medical treatment and surgery, with non-pharmacological approaches also discussed.", "35350465"),
  ]),
+ ("Endometrial hyperplasia", [
+  ("Non-atypical endometrial hyperplasia (Norwegian RCT of LNG-IUS vs two oral MPA 10 mg regimens for 6 months): after an initial complete response, 41% relapsed histologically within 24 months of stopping therapy, with similar rates in all three arms; relapse depended on menopausal status and estrogen level, so continued surveillance and longer progestogen therapy should be considered.", "26630538"),
+ ]),
 ])
 
 chap("mfm", "母胎醫學 Maternal-Fetal Medicine", "Preeclampsia prevention · preterm birth · diabetes in pregnancy", [
@@ -65,6 +68,10 @@ chap("rei", "生殖內分泌與不孕症 Reproductive Endocrinology and Infertil
   ("ESHRE recurrent pregnancy loss guideline (2022 update): 77 recommendations, most supported by low or very low quality evidence; it explicitly lists investigations and treatments that should not be used.", "36873081"),
   ("ESHRE/ASRM POI guideline 2024: prevalence about 3.5%; a single FSH >25 IU/L is now sufficient for diagnosis, with repeat FSH and/or AMH when the diagnosis is uncertain.", "39660328 39652037"),
  ]),
+ ("OHSS prevention and IUI vs IVF", [
+  ("Cochrane (GnRH antagonist cycles): a GnRH agonist trigger instead of HCG lowered OHSS in fresh autologous cycles (OR 0.15) but also lowered live birth (OR 0.47) and raised early miscarriage; the pregnancy deficit depended on the type of luteal phase support.", "25358904"),
+  ("RCT in unexplained or mild male subfertility: healthy child birth was 52% with IVF-single embryo transfer, 43% with modified natural cycle IVF and 47% with IUI plus ovarian stimulation, with multiple pregnancy rates of 6%, 5% and 7%; IVF strategies were non-inferior to IUI with stimulation.", "25576320"),
+ ]),
 ])
 
 chap("gynonc", "婦科腫瘤 Gynecologic Oncology", "Ovarian · endometrial · cervical cancer · GTD", [
@@ -97,6 +104,10 @@ chap("gynonc", "婦科腫瘤 Gynecologic Oncology", "Ovarian · endometrial · c
  ("Vulvar cancer", [
   ("GROINSS-V: in early-stage unifocal vulvar cancer with a negative sentinel node, groin recurrence was 2.3% and 3-year survival 97%; sentinel node dissection alone caused far less wound breakdown, cellulitis, recurrent erysipelas and lymphoedema than inguinofemoral lymphadenectomy.", "18281661"),
  ]),
+ ("Endometrial cancer: nodes and adjuvant therapy", [
+  ("FIRES: indocyanine green sentinel node mapping succeeded in 86%; sensitivity for node-positive disease was 97.2% and negative predictive value 99.6%, so sentinel node biopsy can replace lymphadenectomy for staging, although it misses about 3% of node-positive cases.", "28159465"),
+  ("PORTEC-3 (high-risk endometrial cancer): chemoradiotherapy vs radiotherapy alone did not significantly improve 5-year overall survival (81.8% vs 76.7%) but improved failure-free survival (75.5% vs 68.6%), at the cost of more grade 3 or worse adverse events (60% vs 12%).", "29449189"),
+ ]),
 ])
 
 chap("urogyn", "泌尿婦科與骨盆重建 Urogynecology and Pelvic Reconstructive Surgery", "Stress and urgency incontinence · POP-Q · mesh counselling", [
@@ -123,6 +134,9 @@ chap("migs", "微創婦科手術 Minimally Invasive Gynecologic Surgery", "Route
  ("Opportunistic salpingectomy", [
   ("ACOG Committee Opinion 774: removing the fallopian tubes during surgery for benign disease (e.g. hysterectomy) reduces but does not eliminate ovarian cancer risk. Counselling should cover the role of oophorectomy, because bilateral salpingo-oophorectomy causes surgical menopause.", "30913199"),
  ]),
+ ("Tissue extraction and occult sarcoma", [
+  ("Occult leiomyosarcoma at fibroid surgery is estimated at about 1 per 1960–8300 procedures; advancing age is a key risk factor, tissue fragmentation is associated with poorer outcomes, and contained morcellation is an evolving alternative.", "27253236"),
+ ]),
 ])
 
 chap("endoscopy", "婦科內視鏡 Gynecologic Endoscopy", "Hysteroscopy indications and safety", [
@@ -148,6 +162,9 @@ chap("fp", "家庭計畫 Family Planning", "LARC · US MEC · emergency contrace
  ("Medical management of early pregnancy loss", [
   ("Mifepristone 200 mg pretreatment before misoprostol increased complete expulsion after one misoprostol dose (83.8% vs 67.1%) and reduced uterine aspiration (8.8% vs 23.5%).", "29874535"),
  ]),
+ ("Telemedicine medical abortion", [
+  ("England national cohort: a telemedicine-hybrid model with no-test assessment and no routine ultrasound shortened waiting time, with treatment success (98.8% vs 98.2%), serious adverse events and ectopic pregnancy (0.2% vs 0.2%) not different from traditional care; 96% were satisfied with telemedicine.", "33605016"),
+ ]),
 ])
 
 chap("menopause", "更年期醫學 Menopause Medicine", "WHI · hormone therapy · non-hormonal VMS treatment · GSM", [
@@ -163,6 +180,9 @@ chap("menopause", "更年期醫學 Menopause Medicine", "WHI · hormone therapy 
  ("Genitourinary syndrome of menopause", [
   ("GSM affects about 27–84% of postmenopausal women and is underdiagnosed. Low-dose vaginal estrogen, vaginal DHEA, systemic estrogen and ospemifene are effective for moderate to severe GSM; no progestogen is indicated with low-dose vaginal estrogen, DHEA or ospemifene, although endometrial safety has not been studied beyond 1 year.", "32852449"),
  ]),
+ ("Postmenopausal osteoporosis", [
+  ("Endocrine Society 2019: assess future fracture risk with country-specific tools, incorporate patient preferences, combine all drug regimens with nutrition, lifestyle measures and fall prevention, and recognise that multiple pharmacologic therapies reduce fracture rates with acceptable risk-benefit profiles.", "30907953"),
+ ]),
 ])
 
 chap("pag", "兒童及青少年婦科 Pediatric and Adolescent Gynecology", "Precocious puberty · adolescent HMB · torsion · Müllerian agenesis", [
@@ -175,6 +195,9 @@ chap("pag", "兒童及青少年婦科 Pediatric and Adolescent Gynecology", "Pre
  ]),
  ("Adnexal torsion", [
   ("In adolescents up to 46% of torsions involve an ovary without a mass; most associated lesions are functional cysts or benign teratomas. When torsion is suspected, prompt diagnostic laparoscopy is indicated to preserve ovarian function and fertility.", "31348225"),
+ ]),
+ ("Turner syndrome", [
+  ("Turner syndrome affects about 50 per 100 000 females and involves multiple organs throughout life, needing multidisciplinary care; the 2024 international guideline covers diagnosis and genetics, growth, puberty and estrogen treatment, cardiovascular health, transition, fertility counselling, comorbidity surveillance and neurocognition.", "38748847"),
  ]),
 ])
 
@@ -194,6 +217,9 @@ chap("obmed", "產科內科學 Obstetric Medicine", "Chronic hypertension · PPC
   ("NEAD: in utero valproate exposure lowered IQ at age 3 (mean 92 vs 101 with lamotrigine, 99 with phenytoin, 98 with carbamazepine), in a dose-dependent manner.", "19369666"),
   ("ACR 2020 reproductive health guideline: use effective contraception and plan pregnancy during disease quiescence on pregnancy-compatible medication, with obstetric collaboration.", "32090480"),
   ("ASH 2018: LMWH preferred over unfractionated heparin for acute VTE; antepartum prophylaxis strongly recommended after unprovoked or hormonally associated VTE, and conditionally not recommended after VTE with a resolved non-hormonal provoking factor.", "30482767"),
+ ]),
+ ("Antiphospholipid syndrome", [
+  ("EULAR 2019: low-dose aspirin is recommended for high-risk aPL profiles in asymptomatic carriers, SLE without prior APS events, and non-pregnant women with obstetric APS only; first unprovoked venous thrombosis needs long-term VKA (INR 2–3), and rivaroxaban should not be used in triple-positive APS. In pregnancy after obstetric APS, low-dose aspirin plus prophylactic heparin is recommended; for recurrent complications, therapeutic heparin, hydroxychloroquine or low-dose prednisolone in the first trimester may be considered.", "31092409"),
  ]),
 ])
 

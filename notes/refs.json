@@ -48,6 +48,13 @@
   "pmc": "PMC8951218",
   "lv": "摘要"
  },
+ "26630538": {
+  "t": "Relapse risk of endometrial hyperplasia after treatment with the levonorgestrel-impregnated intrauterine system or oral progestogens.",
+  "s": "Ørbo et al. BJOG 2016;123:1512-9",
+  "doi": "10.1111/1471-0528.13763",
+  "pmc": "PMC5215722",
+  "lv": "摘要"
+ },
  "28657417": {
   "t": "Aspirin versus Placebo in Pregnancies at High Risk for Preterm Preeclampsia.",
   "s": "Rolnik et al. N Engl J Med 2017;377:613-622",
@@ -230,6 +237,20 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "25358904": {
+  "t": "Gonadotropin-releasing hormone agonist versus HCG for oocyte triggering in antagonist-assisted reproductive technology.",
+  "s": "Youssef et al. Cochrane Database Syst Rev 2014;2014:CD008046",
+  "doi": "10.1002/14651858.CD008046.pub4",
+  "pmc": "PMC10767297",
+  "lv": "摘要"
+ },
+ "25576320": {
+  "t": "Prevention of multiple pregnancies in couples with unexplained or mild male subfertility: randomised controlled trial of in vitro fertilisation with single embryo transfer or in vitro fertilisation in modified natural cycle compared with intrauterine insemination with controlled ovarian hyperstimulation.",
+  "s": "Bensdorp et al. BMJ 2015;350:g7771",
+  "doi": "10.1136/bmj.g7771",
+  "pmc": "PMC4288434",
+  "lv": "摘要"
+ },
  "30345884": {
   "t": "Maintenance Olaparib in Patients with Newly Diagnosed Advanced Ovarian Cancer.",
   "s": "Moore et al. N Engl J Med 2018;379:2495-2505",
@@ -377,6 +398,20 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "28159465": {
+  "t": "A comparison of sentinel lymph node biopsy to lymphadenectomy for endometrial cancer staging (FIRES trial): a multicentre, prospective, cohort study.",
+  "s": "Rossi et al. Lancet Oncol 2017;18:384-392",
+  "doi": "10.1016/S1470-2045(17)30068-2",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "29449189": {
+  "t": "Adjuvant chemoradiotherapy versus radiotherapy alone for women with high-risk endometrial cancer (PORTEC-3): final results of an international, open-label, multicentre, randomised, phase 3 trial.",
+  "s": "de Boer et al. Lancet Oncol 2018;19:295-309",
+  "doi": "10.1016/S1470-2045(18)30079-2",
+  "pmc": "PMC5840256",
+  "lv": "摘要"
+ },
  "20479459": {
   "t": "Retropubic versus transobturator midurethral slings for stress incontinence.",
   "s": "Richter et al. N Engl J Med 2010;362:2066-76",
@@ -437,6 +472,13 @@
   "t": "ACOG Committee Opinion No. 774: Opportunistic Salpingectomy as a Strategy for Epithelial Ovarian Cancer Prevention.",
   "s": "Anonymous Obstet Gynecol 2019;133:e279-e284",
   "doi": "10.1097/AOG.0000000000003164",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "27253236": {
+  "t": "Updates in uterine fibroid tissue extraction.",
+  "s": "Cohen et al. Curr Opin Obstet Gynecol 2016;28:277-82",
+  "doi": "10.1097/GCO.0000000000000280",
   "pmc": "",
   "lv": "摘要"
  },
@@ -510,6 +552,13 @@
   "pmc": "PMC6437668",
   "lv": "摘要"
  },
+ "33605016": {
+  "t": "Effectiveness, safety and acceptability of no-test medical abortion (termination of pregnancy) provided via telemedicine: a national cohort study.",
+  "s": "Aiken et al. BJOG 2021;128:1464-1474",
+  "doi": "10.1111/1471-0528.16668",
+  "pmc": "PMC8360126",
+  "lv": "摘要"
+ },
  "12117397": {
   "t": "Risks and benefits of estrogen plus progestin in healthy postmenopausal women: principal results From the Women's Health Initiative randomized controlled trial.",
   "s": "Rossouw et al. JAMA 2002;288:321-33",
@@ -566,6 +615,13 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "30907953": {
+  "t": "Pharmacological Management of Osteoporosis in Postmenopausal Women: An Endocrine Society* Clinical Practice Guideline.",
+  "s": "Eastell et al. J Clin Endocrinol Metab 2019;104:1595-1622",
+  "doi": "10.1210/jc.2019-00221",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "26852255": {
   "t": "Causes, diagnosis, and treatment of central precocious puberty.",
   "s": "Latronico et al. Lancet Diabetes Endocrinol 2016;4:265-274",
@@ -592,6 +648,13 @@
   "s": "Anonymous Obstet Gynecol 2019;134:e56-e63",
   "doi": "10.1097/AOG.0000000000003373",
   "pmc": "",
+  "lv": "摘要"
+ },
+ "38748847": {
+  "t": "Clinical practice guidelines for the care of girls and women with Turner syndrome.",
+  "s": "Gravholt et al. Eur J Endocrinol 2024;190:G53-G151",
+  "doi": "10.1093/ejendo/lvae050",
+  "pmc": "PMC11759048",
   "lv": "摘要"
  },
  "35363951": {
@@ -648,6 +711,13 @@
   "s": "Bates et al. Blood Adv 2018;2:3317-3359",
   "doi": "10.1182/bloodadvances.2018024802",
   "pmc": "PMC6258928",
+  "lv": "摘要"
+ },
+ "31092409": {
+  "t": "EULAR recommendations for the management of antiphospholipid syndrome in adults.",
+  "s": "Tektonidou et al. Ann Rheum Dis 2019;78:1296-1304",
+  "doi": "10.1136/annrheumdis-2019-215213",
+  "pmc": "PMC11034817",
   "lv": "摘要"
  },
  "24618964": {
