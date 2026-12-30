@@ -433,6 +433,13 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "31803930": {
+  "t": "IUI for unexplained infertility-a network meta-analysis.",
+  "s": "Danhof et al. Hum Reprod Update 2020;26:1-15",
+  "doi": "10.1093/humupd/dmz035",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "30345884": {
   "t": "Maintenance Olaparib in Patients with Newly Diagnosed Advanced Ovarian Cancer.",
   "s": "Moore et al. N Engl J Med 2018;379:2495-2505",
@@ -797,6 +804,27 @@
   "pmc": "PMC10678826",
   "lv": "摘要"
  },
+ "36241144": {
+  "t": "Prophylactic vasopressin to reduce intraoperative blood loss and associated morbidities during myomectomy: A systematic review and meta-analysis of 11 controlled trials.",
+  "s": "Alomar et al. J Gynecol Obstet Hum Reprod 2022;51:102485",
+  "doi": "10.1016/j.jogoh.2022.102485",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "37150431": {
+  "t": "Preoperative Mechanical Bowel Preparation for Gynecologic Surgeries: A Systematic Review with Meta-analysis.",
+  "s": "Cardaillac et al. J Minim Invasive Gynecol 2023;30:695-704",
+  "doi": "10.1016/j.jmig.2023.05.001",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "25956576": {
+  "t": "Same-Day Discharge After Laparoscopic Hysterectomy for Endometrial Cancer.",
+  "s": "Melamed et al. Ann Surg Oncol 2016;23:178-85",
+  "doi": "10.1245/s10434-015-4582-4",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "27132052": {
   "t": "Hysteroscopy before in-vitro fertilisation (inSIGHT): a multicentre, randomised controlled trial.",
   "s": "Smit et al. Lancet 2016;387:2622-2629",
@@ -858,6 +886,13 @@
   "s": "Bofill Rodriguez et al. Cochrane Database Syst Rev 2020;6:CD002126",
   "doi": "10.1002/14651858.CD002126.pub4",
   "pmc": "PMC7388184",
+  "lv": "摘要"
+ },
+ "20374594": {
+  "t": "Vaginoscopic approach to outpatient hysteroscopy: a systematic review of the effect on pain.",
+  "s": "Cooper et al. BJOG 2010;117:532-9",
+  "doi": "10.1111/j.1471-0528.2010.02503.x",
+  "pmc": "",
   "lv": "摘要"
  },
  "22621627": {
@@ -928,6 +963,13 @@
   "s": "Lopez et al. Cochrane Database Syst Rev 2015;2015:CD003036",
   "doi": "10.1002/14651858.CD003036.pub3",
   "pmc": "PMC10777269",
+  "lv": "摘要"
+ },
+ "29526707": {
+  "t": "Effect of self-administration versus provider-administered injection of subcutaneous depot medroxyprogesterone acetate on continuation rates in Malawi: a randomised controlled trial.",
+  "s": "Burke et al. Lancet Glob Health 2018;6:e568-e578",
+  "doi": "10.1016/S2214-109X(18)30061-5",
+  "pmc": "",
   "lv": "摘要"
  },
  "12117397": {
@@ -1091,6 +1133,20 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "38049621": {
+  "t": "Durability of single-dose HPV vaccination in young Kenyan women: randomized controlled trial 3-year results.",
+  "s": "Barnabas et al. Nat Med 2023;29:3224-3232",
+  "doi": "10.1038/s41591-023-02658-0",
+  "pmc": "PMC10719107",
+  "lv": "摘要"
+ },
+ "23727940": {
+  "t": "Prevalence of endometriosis diagnosed by laparoscopy in adolescents with dysmenorrhea or chronic pelvic pain: a systematic review.",
+  "s": "Janssen et al. Hum Reprod Update 2013;19:570-82",
+  "doi": "10.1093/humupd/dmt016",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "35363951": {
   "t": "Treatment for Mild Chronic Hypertension during Pregnancy.",
   "s": "Tita et al. N Engl J Med 2022;386:1781-1792",
@@ -1231,6 +1287,20 @@
   "pmc": "PMC6734519",
   "lv": "摘要"
  },
+ "22716974": {
+  "t": "A midurethral sling to reduce incontinence after vaginal prolapse repair.",
+  "s": "Wei et al. N Engl J Med 2012;366:2358-67",
+  "doi": "10.1056/NEJMoa1111967",
+  "pmc": "PMC3433843",
+  "lv": "摘要"
+ },
+ "23677313": {
+  "t": "Long-term outcomes following abdominal sacrocolpopexy for pelvic organ prolapse.",
+  "s": "Nygaard et al. JAMA 2013;309:2016-24",
+  "doi": "10.1001/jama.2013.4919",
+  "pmc": "PMC3747840",
+  "lv": "摘要"
+ },
  "25830321": {
   "t": "Cell-free DNA analysis for noninvasive examination of trisomy.",
   "s": "Norton et al. N Engl J Med 2015;372:1589-97",
@@ -1313,6 +1383,20 @@
   "s": "Turriff et al. N Engl J Med 2024;391:2123-2132",
   "doi": "10.1056/NEJMoa2401029",
   "pmc": "PMC11711700",
+  "lv": "摘要"
+ },
+ "31165549": {
+  "t": "Screening for trisomies by cfDNA testing of maternal blood in twin pregnancy: update of The Fetal Medicine Foundation results and meta-analysis.",
+  "s": "Gil et al. Ultrasound Obstet Gynecol 2019;53:734-742",
+  "doi": "10.1002/uog.20284",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "27995424": {
+  "t": "Fragile X premutation in women: recognizing the health challenges beyond primary ovarian insufficiency.",
+  "s": "Hoyos et al. J Assist Reprod Genet 2017;34:315-323",
+  "doi": "10.1007/s10815-016-0854-6",
+  "pmc": "PMC5360682",
   "lv": "摘要"
  },
  "28456509": {

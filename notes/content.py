@@ -132,6 +132,9 @@ chap("rei", "生殖內分泌與不孕症 Reproductive Endocrinology and Infertil
  ("Endometrial scratching", [
   ("PIP trial (1364 women before IVF): endometrial scratching gave the same live birth rate as no intervention (26.1% vs 26.1%; adjusted OR 1.00), with no differences in pregnancy, miscarriage or ectopic pregnancy.", "30673547"),
  ]),
+ ("IUI stimulation choices", [
+  ("Network meta-analysis of IUI for unexplained infertility (26 studies, 5316 women): gonadotrophins gave higher live birth/ongoing pregnancy than clomiphene (RR 1.39), letrozole was similar to clomiphene, and gonadotrophin IUI increased multiple pregnancy vs natural cycle IUI.", "31803930"),
+ ]),
 ])
 
 chap("gynonc", "婦科腫瘤 Gynecologic Oncology", "Ovarian · endometrial · cervical cancer · GTD", [
@@ -239,6 +242,11 @@ chap("migs", "微創婦科手術 Minimally Invasive Gynecologic Surgery", "Route
  ("Robotic hysterectomy", [
   ("Meta-analysis of robotic benign hysterectomy: vs open surgery it gave shorter stay, less blood loss and fewer complications (OR 0.42); vs laparoscopy it was mainly comparable, with a shorter hospital stay as the main benefit.", "37856058"),
  ]),
+ ("Perioperative measures", [
+  ("Myomectomy (11 studies, 1067 patients): prophylactic vasopressin reduced intraoperative blood loss, transfusion and operative time without a significant excess of cardiovascular adverse events.", "36241144"),
+  ("Mechanical bowel preparation before gynaecological surgery did not improve surgical field view, bowel handling or outcomes and caused adverse effects, so routine use before benign surgery should be abandoned.", "37150431"),
+  ("Routine same-day discharge after laparoscopic hysterectomy for endometrial cancer (696 patients) rose from 3.9% to 69.6% without an increase in readmission or complications.", "25956576"),
+ ]),
 ])
 
 chap("endoscopy", "婦科內視鏡 Gynecologic Endoscopy", "Hysteroscopy indications and safety", [
@@ -260,6 +268,9 @@ chap("endoscopy", "婦科內視鏡 Gynecologic Endoscopy", "Hysteroscopy indicat
   ("IPD meta-analysis of endometrial thickness in postmenopausal bleeding (2896 women, 259 cancers): previous accuracy estimates were probably overstated, and a 3 mm cut-off is advised to exclude endometrial carcinoma.", "20567183"),
   ("Misoprostol before hysteroscopy (8 RCTs, 768 patients): oral and vaginal routes gave similar cervical width; the vaginal route dilated slightly faster and caused less diarrhoea.", "31689673"),
   ("Cochrane 2020 (HMB): compared with endometrial ablation, the LNG-IUS gave uncertain differences in amenorrhoea and similar satisfaction at 12 months, but probably more adverse events and possibly more treatment failure at one year.", "32529637"),
+ ]),
+ ("Office hysteroscopy technique", [
+  ("Vaginoscopic (no speculum or tenaculum) outpatient hysteroscopy was less painful than the traditional technique (SMD −0.44), with no difference in failed procedures.", "20374594"),
  ]),
 ])
 
@@ -283,6 +294,9 @@ chap("fp", "家庭計畫 Family Planning", "LARC · US MEC · emergency contrace
   ("Danish cohort (1.8 million women): current or recent hormonal contraception was associated with breast cancer RR 1.20, rising from 1.09 with <1 year to 1.38 with >10 years of use.", "29211679"),
   ("Danish cohort (>1 million women): hormonal contraception was associated with first antidepressant use (combined pill RR 1.23, progestogen-only pill 1.34, patch 2.0, ring 1.6, LNG-IUS 1.4), with the highest relative risks in adolescents.", "27680324"),
   ("Cochrane 2015: immediate postplacental IUD insertion carries a higher expulsion risk, but the benefit of effective contraception immediately after delivery may outweigh this; adequately powered trials are needed.", "26115018"),
+ ]),
+ ("Self-injected DMPA", [
+  ("Malawi RCT (731 women): self-administered subcutaneous DMPA raised 12-month continuation to 73% vs 45% with provider administration.", "29526707"),
  ]),
 ])
 
@@ -332,6 +346,10 @@ chap("pag", "兒童及青少年婦科 Pediatric and Adolescent Gynecology", "Pre
   ("Prepubertal labial adhesions: topical estrogen gave higher resolution than observation (100% vs 85%) in one cohort, and in an RCT with lateral traction reduced severity more than emollient although complete resolution did not differ significantly (36% vs 19%).", "37179197 30385397"),
   ("Betamethasone cream with petroleum ointment is an alternative: success 89.4% vs 80% with estrogen in a comparative study, with labial enlargement in 10% of estrogen-treated girls.", "25552168"),
  ]),
+ ("Adolescent HPV vaccination and endometriosis", [
+  ("KEN SHE (2275 Kenyan women aged 15–20): a single dose of bivalent or nonavalent HPV vaccine gave 97.5% and 98.8% efficacy against persistent HPV 16/18 infection at 3 years, with durable protection and no vaccine-related severe adverse events.", "38049621"),
+  ("Laparoscopy in adolescents: endometriosis was found in 62% of all girls investigated, 75% with treatment-resistant chronic pelvic pain and 70% with dysmenorrhoea, and about a third of affected girls had moderate-severe disease.", "23727940"),
+ ]),
 ])
 
 chap("obmed", "產科內科學 Obstetric Medicine", "Chronic hypertension · PPCM · thyroid · epilepsy · autoimmune · VTE", [
@@ -380,6 +398,10 @@ chap("fpmrs", "女性骨盆醫學與重建手術 Female Pelvic Medicine and Reco
  ("Uterine-preserving prolapse surgery", [
   ("SAVE U (5-year follow-up): sacrospinous hysteropexy had fewer apical failures with bothersome bulge or repeat surgery than vaginal hysterectomy with uterosacral ligament suspension (1% vs 7.8%) and higher composite success (87% vs 76%).", "31506252"),
  ]),
+ ("Sling at prolapse surgery and sacrocolpopexy durability", [
+  ("OPUS (337 women without stress incontinence symptoms having vaginal prolapse repair): a prophylactic midurethral sling reduced urinary incontinence at 12 months (27.3% vs 43.0%; NNT 6.3) but increased bladder perforation, UTI, major bleeding and incomplete emptying.", "22716974"),
+  ("E-CARE (7-year follow-up of abdominal sacrocolpopexy): failure rates increased over time in both groups, urethropexy prevented SUI longer, and mesh erosion probability reached 10.5%.", "23677313"),
+ ]),
 ])
 
 chap("genetics", "生殖遺傳學 Reproductive Genetics", "cfDNA · CMA · prenatal exome · carrier screening", [
@@ -404,6 +426,10 @@ chap("genetics", "生殖遺傳學 Reproductive Genetics", "cfDNA · CMA · prena
  ("Fetal surgery and incidental cfDNA findings", [
   ("MOMS trial: prenatal repair of myelomeningocele reduced shunt placement (40% vs 82%) and improved motor outcomes at 30 months vs postnatal repair, but increased preterm delivery and uterine dehiscence at delivery.", "21306277"),
   ("IDENTIFY: among pregnant people with unusual or nonreportable clinical cfDNA results, 48.6% had occult cancer; whole-body MRI detected cancer with 98.0% sensitivity, and gains and losses across ≥3 chromosomes predicted cancer in 95.9%.", "39774314"),
+ ]),
+ ("cfDNA in twins and fragile X premutation", [
+  ("cfDNA in twin pregnancies (pooled data): trisomy 21 detection 98.2% with false-positive rate 0.05%, performance similar to singletons for trisomy 21; trisomy 18 and 13 cases were too few for accurate assessment.", "31165549"),
+  ("FMR1 premutation carriers (55–200 CGG repeats): about 20% develop fragile X-associated primary ovarian insufficiency, with diminished ovarian reserve, earlier menopause and risk of an affected offspring.", "27995424"),
  ]),
 ])
 
