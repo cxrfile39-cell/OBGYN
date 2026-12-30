@@ -247,6 +247,9 @@ chap("migs", "微創婦科手術 Minimally Invasive Gynecologic Surgery", "Route
   ("Mechanical bowel preparation before gynaecological surgery did not improve surgical field view, bowel handling or outcomes and caused adverse effects, so routine use before benign surgery should be abandoned.", "37150431"),
   ("Routine same-day discharge after laparoscopic hysterectomy for endometrial cancer (696 patients) rose from 3.9% to 69.6% without an increase in readmission or complications.", "25956576"),
  ]),
+ ("Tranexamic acid", [
+  ("Tranexamic acid (usually 1 g IV intraoperatively) reduces blood loss and transfusion in hysterectomy and myomectomy (meta-analysis mean difference −213.1 mL for myomectomy) and delayed haemorrhage after cervical conisation (RR 0.23).", "31865770"),
+ ]),
 ])
 
 chap("endoscopy", "婦科內視鏡 Gynecologic Endoscopy", "Hysteroscopy indications and safety", [
@@ -271,6 +274,9 @@ chap("endoscopy", "婦科內視鏡 Gynecologic Endoscopy", "Hysteroscopy indicat
  ]),
  ("Office hysteroscopy technique", [
   ("Vaginoscopic (no speculum or tenaculum) outpatient hysteroscopy was less painful than the traditional technique (SMD −0.44), with no difference in failed procedures.", "20374594"),
+ ]),
+ ("Analgesia for office procedures", [
+  ("Network meta-analysis: lidocaine spray was the most effective analgesic for outpatient endometrial biopsy, and naproxen sodium the most effective for outpatient hysteroscopy with endometrial sampling.", "31056314"),
  ]),
 ])
 
@@ -297,6 +303,9 @@ chap("fp", "家庭計畫 Family Planning", "LARC · US MEC · emergency contrace
  ]),
  ("Self-injected DMPA", [
   ("Malawi RCT (731 women): self-administered subcutaneous DMPA raised 12-month continuation to 73% vs 45% with provider administration.", "29526707"),
+ ]),
+ ("Tubal sterilization failure", [
+  ("US CREST: 10-year cumulative pregnancy risk after tubal sterilization was highest with clips (36.5/1000) and lowest with unipolar coagulation and postpartum partial salpingectomy (7.5/1000), and highest in women sterilized young with bipolar coagulation (54.3/1000); failure risk persists for years.", "8623843"),
  ]),
 ])
 
@@ -350,6 +359,10 @@ chap("pag", "兒童及青少年婦科 Pediatric and Adolescent Gynecology", "Pre
   ("KEN SHE (2275 Kenyan women aged 15–20): a single dose of bivalent or nonavalent HPV vaccine gave 97.5% and 98.8% efficacy against persistent HPV 16/18 infection at 3 years, with durable protection and no vaccine-related severe adverse events.", "38049621"),
   ("Laparoscopy in adolescents: endometriosis was found in 62% of all girls investigated, 75% with treatment-resistant chronic pelvic pain and 70% with dysmenorrhoea, and about a third of affected girls had moderate-severe disease.", "23727940"),
  ]),
+ ("Adolescent contraception and prepubertal vulvovaginitis", [
+  ("IUDs, implants and DMPA are highly effective, estrogen-free options for adolescents; when barriers are removed, adolescents increasingly choose IUDs and implants and most continue with satisfaction.", "30466840"),
+  ("Vulvitis and vulvovaginitis are the most common gynaecological complaint in prepubertal girls, who are anatomically, physiologically and behaviourally at risk; assessment needs careful, non-traumatising anogenital examination, with microscopy and microbiology guiding therapy.", "12369152"),
+ ]),
 ])
 
 chap("obmed", "產科內科學 Obstetric Medicine", "Chronic hypertension · PPCM · thyroid · epilepsy · autoimmune · VTE", [
@@ -401,6 +414,9 @@ chap("fpmrs", "女性骨盆醫學與重建手術 Female Pelvic Medicine and Reco
  ("Sling at prolapse surgery and sacrocolpopexy durability", [
   ("OPUS (337 women without stress incontinence symptoms having vaginal prolapse repair): a prophylactic midurethral sling reduced urinary incontinence at 12 months (27.3% vs 43.0%; NNT 6.3) but increased bladder perforation, UTI, major bleeding and incomplete emptying.", "22716974"),
   ("E-CARE (7-year follow-up of abdominal sacrocolpopexy): failure rates increased over time in both groups, urethropexy prevented SUI longer, and mesh erosion probability reached 10.5%.", "23677313"),
+ ]),
+ ("Posterior compartment repair", [
+  ("Posterior vaginal wall prolapse: midline fascial plication without levatorplasty is the procedure of choice, the transvaginal approach is superior to transanal repair, levatorplasty raises dyspareunia, and no evidence supports mesh or biological grafts.", "24142058"),
  ]),
 ])
 

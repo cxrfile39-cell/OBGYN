@@ -825,6 +825,13 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "31865770": {
+  "t": "Tranexamic acid in gynecologic surgery.",
+  "s": "Zakhari et al. Curr Med Res Opin 2020;36:513-520",
+  "doi": "10.1080/03007995.2019.1708533",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "27132052": {
   "t": "Hysteroscopy before in-vitro fertilisation (inSIGHT): a multicentre, randomised controlled trial.",
   "s": "Smit et al. Lancet 2016;387:2622-2629",
@@ -892,6 +899,13 @@
   "t": "Vaginoscopic approach to outpatient hysteroscopy: a systematic review of the effect on pain.",
   "s": "Cooper et al. BJOG 2010;117:532-9",
   "doi": "10.1111/j.1471-0528.2010.02503.x",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "31056314": {
+  "t": "Medications for pain relief in outpatient endometrial sampling or biopsy: a systematic review and network meta-analysis.",
+  "s": "Abbas et al. Fertil Steril 2019;112:140-148.e12",
+  "doi": "10.1016/j.fertnstert.2019.03.028",
   "pmc": "",
   "lv": "摘要"
  },
@@ -969,6 +983,13 @@
   "t": "Effect of self-administration versus provider-administered injection of subcutaneous depot medroxyprogesterone acetate on continuation rates in Malawi: a randomised controlled trial.",
   "s": "Burke et al. Lancet Glob Health 2018;6:e568-e578",
   "doi": "10.1016/S2214-109X(18)30061-5",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "8623843": {
+  "t": "The risk of pregnancy after tubal sterilization: findings from the U.S. Collaborative Review of Sterilization.",
+  "s": "Peterson et al. Am J Obstet Gynecol 1996;174:1161-8; discussion 1168-70",
+  "doi": "10.1016/s0002-9378(96)70658-0",
   "pmc": "",
   "lv": "摘要"
  },
@@ -1147,6 +1168,20 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "30466840": {
+  "t": "Use of Long-Acting Reversible Contraception (LARC) and the Depo-Provera Shot in Adolescents.",
+  "s": "Itriyeva Curr Probl Pediatr Adolesc Health Care 2018;48:321-332",
+  "doi": "10.1016/j.cppeds.2018.11.002",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "12369152": {
+  "t": "[Genital infections in prepubertal girls].",
+  "s": "Navratil Ther Umsch 2002;59:475-9",
+  "doi": "10.1024/0040-5930.59.9.475",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "35363951": {
   "t": "Treatment for Mild Chronic Hypertension during Pregnancy.",
   "s": "Tita et al. N Engl J Med 2022;386:1781-1792",
@@ -1299,6 +1334,13 @@
   "s": "Nygaard et al. JAMA 2013;309:2016-24",
   "doi": "10.1001/jama.2013.4919",
   "pmc": "PMC3747840",
+  "lv": "摘要"
+ },
+ "24142058": {
+  "t": "Surgery for posterior vaginal wall prolapse.",
+  "s": "Karram et al. Int Urogynecol J 2013;24:1835-41",
+  "doi": "10.1007/s00192-013-2174-z",
+  "pmc": "",
   "lv": "摘要"
  },
  "25830321": {
