@@ -460,7 +460,7 @@
         <li>每個次專科每週最多取 <b id="mRetmax">300</b> 篇，依出版日期由新到舊；若超過上限，次專科標題會註明實際總數。</li>
         <li>同一篇文章若符合多個次專科，會同時出現在各次專科之下。</li>
         <li><b>本週焦點</b>（只在「7 天」週次模式）：符合任一條件即列入：① PubMed 文章類型含 Guideline、Practice Guideline 或 Consensus Development Conference；② 頂級期刊：「重點期刊」清單內、且 IF ≥ 15 的期刊（如 NEJM、Lancet、Hum Reprod Update；有填官方 JCR 者用 JCR，其餘用 OpenAlex 2 年平均被引次數）。指引排最前，其餘依 IF 由高到低，預設顯示 5 篇；只從左側目前勾選的次專科、文章類型與關鍵字搜尋結果中挑選。</li>
-        <li>瀏覽人次：由 GoatCounter 計算（不使用 cookie、不記錄個人資料），頁尾顯示網站累計瀏覽次數。</li>
+        <li>瀏覽人次：由 GoatCounter 計算（不使用 cookie、不記錄個人資料），頁尾顯示今日本頁瀏覽人次。</li>
       </ul>
     </div>
     <div class="mcard">
@@ -512,9 +512,9 @@
       <g class="sp sp2"><ellipse cx="82" cy="32" rx="2.6" ry="1.8" transform="rotate(-18 82 32)"/><path d="M79.5 33 C72 37 66 28 56 34"/></g>
     </g></svg>
   <div class="maker">製作者：<span class="m1">JHC</span> · <span class="m2">Claude 5.5</span></div>
-  <div class="visits" id="visits" hidden>
-    <span class="vlabel">👁 瀏覽人次</span>
-    <span class="vcount" id="gcTotal"></span>
+  <div class="visits" id="visits" data-gc-today-box hidden>
+    <span class="vlabel">👁 今日本頁瀏覽人次</span>
+    <span class="vcount" data-gc-today></span>
   </div>
   <div>資料每週一自動從 PubMed（NCBI E-utilities）擷取；分類依關鍵字與 MeSH 自動判定，僅供參考，臨床決策請以原文為準。</div>
 </footer>
@@ -1132,11 +1132,19 @@ load();
 <script data-goatcounter="https://cxrfile2.goatcounter.com/count" data-goatcounter-settings='{"allow_frame":true}'
         async src="//gc.zgo.at/count.js"></script>
 <script>
-  // 顯示累計瀏覽人次（需在 GoatCounter 設定中開啟「Allow adding visitor counts on your website」）
-  fetch('https://cxrfile2.goatcounter.com/counter/TOTAL.json')
-    .then(r => { if(!r.ok) throw new Error(r.status); return r.json(); })
-    .then(d => { if(d && d.count != null){ document.getElementById('gcTotal').textContent = d.count; document.getElementById('visits').hidden = false; } })
-    .catch(() => {});
+/* 今日本頁瀏覽人次：GoatCounter 本頁路徑、台北今天起算（數字最多延遲約 4 小時） */
+(function(){
+  var day=new Date(Date.now()+8*3600e3).toISOString().slice(0,10);
+  fetch("https://cxrfile2.goatcounter.com/counter/"+encodeURIComponent(location.pathname)+".json?start="+day)
+    .then(function(r){ return r.status===404 ? {count:"0"} : (r.ok ? r.json() : null); })
+    .then(function(j){
+      if(!j || j.count==null) return;
+      var n=String(j.count).trim();
+      document.querySelectorAll("[data-gc-today]").forEach(function(e){ e.textContent=n; });
+      document.querySelectorAll("[data-gc-today-text]").forEach(function(e){ e.textContent="今日本頁瀏覽人次 "+n; });
+      document.querySelectorAll("[data-gc-today-box]").forEach(function(e){ e.hidden=false; });
+    }).catch(function(){});
+})();
 </script>
 <!-- 重新整理按鈕：只在「加到主畫面」打開時出現（瀏覽器有自己的重新整理；在整合入口頁 iframe 中也不顯示） -->
 <style>
