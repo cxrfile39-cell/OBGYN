@@ -54,6 +54,10 @@ chap("mfm", "母胎醫學 Maternal-Fetal Medicine", "Preeclampsia prevention · 
   ("IPD meta-analysis (5 trials, 974 women, singleton with cervical length ≤25 mm): vaginal progesterone reduced preterm birth <33 weeks (RR 0.62) and also reduced respiratory distress syndrome, composite neonatal morbidity and mortality, and NICU admission, while maternal adverse events, congenital anomalies and neurodevelopmental outcomes at 2 years did not differ.", "29157866"),
   ("Singleton with previous spontaneous preterm birth and a midtrimester short cervix: indirect comparison found vaginal progesterone and cerclage equally effective for preventing preterm birth and improving perinatal outcomes.", "29630885"),
  ]),
+ ("Twin pregnancy: preterm birth prevention", [
+  ("Meta-analysis (11 studies, 3401 women with twins): vaginal progesterone in unselected twin gestations did not reduce preterm birth <34 weeks (RR 0.99) or improve perinatal outcomes, regardless of chorionicity or dose.", "37196896"),
+  ("Twins with a sonographic short cervix (IPD meta-analysis, 303 women): vaginal progesterone reduced preterm birth <33 weeks (31.4% vs 43.1%; RR 0.69) and neonatal death (RR 0.53). The 2023 analysis concluded more evidence is needed before routine recommendation in this subgroup.", "28067007|37196896"),
+ ]),
 ])
 
 chap("rei", "生殖內分泌與不孕症 Reproductive Endocrinology and Infertility", "PCOS · IVF strategy · PGT-A · pregnancy loss · POI", [
@@ -75,6 +79,10 @@ chap("rei", "生殖內分泌與不孕症 Reproductive Endocrinology and Infertil
  ("OHSS prevention and IUI vs IVF", [
   ("Cochrane (GnRH antagonist cycles): a GnRH agonist trigger instead of HCG lowered OHSS in fresh autologous cycles (OR 0.15) but also lowered live birth (OR 0.47) and raised early miscarriage; the pregnancy deficit depended on the type of luteal phase support.", "25358904"),
   ("RCT in unexplained or mild male subfertility: healthy child birth was 52% with IVF-single embryo transfer, 43% with modified natural cycle IVF and 47% with IUI plus ovarian stimulation, with multiple pregnancy rates of 6%, 5% and 7%; IVF strategies were non-inferior to IUI with stimulation.", "25576320"),
+ ]),
+ ("Fertility preservation and male factor", [
+  ("ESHRE 2020 female fertility preservation guideline: 78 recommendations covering organisation of care, information and support, pre-FP assessment, FP interventions and after-treatment care, for patients facing gonadotoxic treatment, genetic POI risk, transgender men and age-related fertility loss.", "33225079"),
+  ("EAU 2021: every infertile man should have a comprehensive urological assessment to treat modifiable risk factors; infertile men have higher risks of cardiovascular mortality and cancer and should be screened and counselled accordingly, while evidence for empirical treatments is low quality.", "34511305"),
  ]),
 ])
 
@@ -112,6 +120,10 @@ chap("gynonc", "婦科腫瘤 Gynecologic Oncology", "Ovarian · endometrial · c
   ("FIRES: indocyanine green sentinel node mapping succeeded in 86%; sensitivity for node-positive disease was 97.2% and negative predictive value 99.6%, so sentinel node biopsy can replace lymphadenectomy for staging, although it misses about 3% of node-positive cases.", "28159465"),
   ("PORTEC-3 (high-risk endometrial cancer): chemoradiotherapy vs radiotherapy alone did not significantly improve 5-year overall survival (81.8% vs 76.7%) but improved failure-free survival (75.5% vs 68.6%), at the cost of more grade 3 or worse adverse events (60% vs 12%).", "29449189"),
  ]),
+ ("Uterine leiomyosarcoma", [
+  ("Early-stage uterine leiomyosarcoma: 5-year disease-specific survival is 76% for FIGO stage I and 60% for stage II; adjuvant pelvic radiation did not improve outcomes in a randomised trial, and observation with surveillance is recommended after complete resection of non-morcellated, uterine-confined disease.", "29417238"),
+  ("Stage I uterine leiomyosarcoma cohort: adjuvant gemcitabine-docetaxel was not associated with lower recurrence (adjusted HR 1.01) or better overall survival than no chemotherapy.", "28747255"),
+ ]),
 ])
 
 chap("urogyn", "泌尿婦科與骨盆重建 Urogynecology and Pelvic Reconstructive Surgery", "Stress and urgency incontinence · POP-Q · mesh counselling", [
@@ -131,6 +143,9 @@ chap("urogyn", "泌尿婦科與骨盆重建 Urogynecology and Pelvic Reconstruct
   ("International Urogynecology Consultation 2022: evidence from 11 RCTs supports supervised PFMT as first-line treatment for POP-Q stage I–III prolapse, but adding PFMT before and after prolapse surgery gave no additional benefit in 9 of 10 RCTs.", "35980443"),
   ("Ontario HTA 2021: for prolapse, pessaries improved prolapse distress scores and sexual function vs PFMT-based care at 12 and 24 months (low certainty); reported pessary continuation at 12 months was 60%.", "34055111"),
   ("Cochrane 2023: evidence is insufficient for estrogen therapy alone for prolapse symptoms; topical estrogen with a pessary was associated with fewer adverse vaginal events than a pessary alone.", "37431855"),
+ ]),
+ ("Beta-3 agonist for overactive bladder", [
+  ("Mirabegron (β3-adrenoceptor agonist): phase III 12-week trials showed fewer incontinence episodes and micturitions per 24 h, with 50 mg once daily the main clinical dose; in patients aged ≥65 and ≥75 years it was effective and well tolerated, with dry mouth up to sixfold more frequent with tolterodine.", "24602031 24610862"),
  ]),
 ])
 
@@ -155,6 +170,9 @@ chap("endoscopy", "婦科內視鏡 Gynecologic Endoscopy", "Hysteroscopy indicat
  ]),
  ("Distension media safety", [
   ("AAGL 2013: distension media absorbed systemically in sufficient amounts can cause life-threatening complications, so the physical properties and risks of each medium must be understood for safe diagnostic and operative hysteroscopy.", "23465255"),
+ ]),
+ ("Hysteroscopic polypectomy", [
+  ("OPT trial (507 women with AUB and polyps): outpatient polypectomy was non-inferior to inpatient polypectomy for treatment success at 6 months (73% vs 80%), but failure to remove the polyp was higher (19% vs 7%) and acceptability lower; all 4 uterine perforations occurred in the inpatient group.", "25801579"),
  ]),
 ])
 
@@ -211,6 +229,10 @@ chap("pag", "兒童及青少年婦科 Pediatric and Adolescent Gynecology", "Pre
  ]),
  ("Turner syndrome", [
   ("Turner syndrome affects about 50 per 100 000 females and involves multiple organs throughout life, needing multidisciplinary care; the 2024 international guideline covers diagnosis and genetics, growth, puberty and estrogen treatment, cardiovascular health, transition, fertility counselling, comorbidity surveillance and neurocognition.", "38748847"),
+ ]),
+ ("Labial adhesions", [
+  ("Prepubertal labial adhesions: topical estrogen gave higher resolution than observation (100% vs 85%) in one cohort, and in an RCT with lateral traction reduced severity more than emollient although complete resolution did not differ significantly (36% vs 19%).", "37179197 30385397"),
+  ("Betamethasone cream with petroleum ointment is an alternative: success 89.4% vs 80% with estrogen in a comparative study, with labial enlargement in 10% of estrogen-treated girls.", "25552168"),
  ]),
 ])
 

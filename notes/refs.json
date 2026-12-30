@@ -174,6 +174,20 @@
   "pmc": "PMC6449041",
   "lv": "摘要"
  },
+ "37196896": {
+  "t": "Vaginal progesterone for preventing preterm birth and adverse perinatal outcomes in twin gestations: a systematic review and meta-analysis.",
+  "s": "Conde-Agudelo et al. Am J Obstet Gynecol 2023;229:599-616.e3",
+  "doi": "10.1016/j.ajog.2023.05.010",
+  "pmc": "PMC10646154",
+  "lv": "摘要"
+ },
+ "28067007": {
+  "t": "Vaginal progesterone decreases preterm birth and neonatal morbidity and mortality in women with a twin gestation and a short cervix: an updated meta-analysis of individual patient data.",
+  "s": "Romero et al. Ultrasound Obstet Gynecol 2017;49:303-314",
+  "doi": "10.1002/uog.17397",
+  "pmc": "PMC5396280",
+  "lv": "摘要"
+ },
  "37580037": {
   "t": "Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome†.",
   "s": "Teede et al. Hum Reprod 2023;38:1655-1679",
@@ -263,6 +277,20 @@
   "s": "Bensdorp et al. BMJ 2015;350:g7771",
   "doi": "10.1136/bmj.g7771",
   "pmc": "PMC4288434",
+  "lv": "摘要"
+ },
+ "33225079": {
+  "t": "ESHRE guideline: female fertility preservation.",
+  "s": "ESHRE Guideline Group on Female Fertility Preservation Hum Reprod Open 2020;2020:hoaa052",
+  "doi": "10.1093/hropen/hoaa052",
+  "pmc": "PMC7666361",
+  "lv": "摘要"
+ },
+ "34511305": {
+  "t": "European Association of Urology Guidelines on Male Sexual and Reproductive Health: 2021 Update on Male Infertility.",
+  "s": "Minhas et al. Eur Urol 2021;80:603-620",
+  "doi": "10.1016/j.eururo.2021.08.014",
+  "pmc": "",
   "lv": "摘要"
  },
  "30345884": {
@@ -426,6 +454,20 @@
   "pmc": "PMC5840256",
   "lv": "摘要"
  },
+ "29417238": {
+  "t": "Options for Adjuvant Therapy for Uterine Leiomyosarcoma.",
+  "s": "Friedman et al. Curr Treat Options Oncol 2018;19:7",
+  "doi": "10.1007/s11864-018-0526-0",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "28747255": {
+  "t": "Adjuvant gemcitabine-docetaxel chemotherapy for stage I uterine leiomyosarcoma: Trends and survival outcomes.",
+  "s": "Littell et al. Gynecol Oncol 2017;147:11-17",
+  "doi": "10.1016/j.ygyno.2017.07.122",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "20479459": {
   "t": "Retropubic versus transobturator midurethral slings for stress incontinence.",
   "s": "Richter et al. N Engl J Med 2010;362:2066-76",
@@ -489,6 +531,20 @@
   "pmc": "PMC10335326",
   "lv": "摘要"
  },
+ "24602031": {
+  "t": "Critical analysis of phase II and III randomised control trials (RCTs) evaluating efficacy and tolerability of a β₃-adrenoceptor agonist (Mirabegron) for overactive bladder (OAB).",
+  "s": "Rossanese et al. BJU Int 2015;115:32-40",
+  "doi": "10.1111/bju.12730",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "24610862": {
+  "t": "The efficacy and tolerability of the β3-adrenoceptor agonist mirabegron for the treatment of symptoms of overactive bladder in older patients.",
+  "s": "Wagg et al. Age Ageing 2014;43:666-75",
+  "doi": "10.1093/ageing/afu017",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "30325565": {
   "t": "Hysterectomy by transvaginal natural orifice transluminal endoscopic surgery versus laparoscopy as a day-care procedure: a randomised controlled trial.",
   "s": "Baekelandt et al. BJOG 2019;126:105-113",
@@ -543,6 +599,13 @@
   "s": "AAGL Advancing Minimally Invasive Gynecology Worldwide J Minim Invasive Gynecol 2013;20:137-48",
   "doi": "10.1016/j.jmig.2012.12.002",
   "pmc": "",
+  "lv": "摘要"
+ },
+ "25801579": {
+  "t": "Outpatient versus inpatient uterine polyp treatment for abnormal uterine bleeding: randomised controlled non-inferiority study.",
+  "s": "Cooper et al. BMJ 2015;350:h1398",
+  "doi": "10.1136/bmj.h1398",
+  "pmc": "PMC4370502",
   "lv": "摘要"
  },
  "22621627": {
@@ -704,6 +767,27 @@
   "s": "Gravholt et al. Eur J Endocrinol 2024;190:G53-G151",
   "doi": "10.1093/ejendo/lvae050",
   "pmc": "PMC11759048",
+  "lv": "摘要"
+ },
+ "37179197": {
+  "t": "Effect of topical estrogen cream compared with observation in prepubertal girls with labial adhesions.",
+  "s": "Kim et al. J Pediatr Urol 2023;19:403.e1-403.e6",
+  "doi": "10.1016/j.jpurol.2023.01.006",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "30385397": {
+  "t": "Treatment of Prepubertal Labial Adhesions: A Randomized Controlled Trial.",
+  "s": "Dowlut-McElroy et al. J Pediatr Adolesc Gynecol 2019;32:259-263",
+  "doi": "10.1016/j.jpag.2018.10.006",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "25552168": {
+  "t": "Comparison of estrogen and betamethasone in the topical treatment of labial adhesions in prepubertal girls.",
+  "s": "Ertürk Turk J Med Sci 2014;44:1103-7",
+  "doi": "10.3906/sag-1312-3",
+  "pmc": "",
   "lv": "摘要"
  },
  "35363951": {
