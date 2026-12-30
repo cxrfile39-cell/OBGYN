@@ -33,6 +33,10 @@ chap("general", "一般婦產科 General Obstetrics and Gynecology", "AUB · cer
   ("Prospective cohort (507 women): remission induced with potent topical corticosteroid followed by long-term titrated maintenance; among compliant patients no biopsy-proven SCC or VIN developed vs 4.7% of partially compliant patients, and symptom suppression was 93.3% vs 58.0%.", "26070005"),
   ("After symptom control with topical steroid, maintenance with a moisturising cream alone kept symptoms stable in 75% of women who had become symptom free, with no worsening of scarring.", "17603391"),
  ]),
+ ("Recurrent vulvovaginal candidiasis", [
+  ("Recurrent VVC (≥3 episodes in 12 months), VIOLET trials: after fluconazole induction, oral oteseconazole maintenance reduced recurrence through week 48 to 6.7% and 3.9% vs 42.8% and 39.4% with placebo, with no drug-related serious adverse events.", "38319878"),
+  ("Oteseconazole was non-inferior to fluconazole for the acute episode (resolution 93.2% vs 95.8%) and superior to placebo as maintenance through 50 weeks (5.1% vs 42.2% with a recurrence).", "35863457"),
+ ]),
 ])
 
 chap("mfm", "母胎醫學 Maternal-Fetal Medicine", "Preeclampsia prevention · preterm birth · diabetes in pregnancy", [
@@ -70,6 +74,10 @@ chap("mfm", "母胎醫學 Maternal-Fetal Medicine", "Preeclampsia prevention · 
  ("Group B streptococcus", [
   ("ACOG 2020: universal GBS vaginal-rectal culture at 36 0/7–37 6/7 weeks, with intrapartum prophylaxis for all positives unless prelabour caesarean with intact membranes; without prophylaxis 1–2% of newborns of colonised women develop early-onset disease. Prophylaxis ≥4 hours is most effective, but obstetric interventions should not be delayed solely to reach 4 hours.", "31977795"),
  ]),
+ ("Congenital cytomegalovirus", [
+  ("Primary maternal CMV infection in the first trimester or periconception (RCT): valaciclovir reduced fetal infection on amniocentesis (11% vs 30%; OR 0.29), and the effect was clearest for first-trimester infection (11% vs 48%).", "32919517"),
+  ("Revised protocol cohort (178 women): positive amniocentesis fell to 7.9% with valaciclovir, and efficacy improved with earlier treatment.", "37157938"),
+ ]),
 ])
 
 chap("rei", "生殖內分泌與不孕症 Reproductive Endocrinology and Infertility", "PCOS · IVF strategy · PGT-A · pregnancy loss · POI", [
@@ -102,6 +110,9 @@ chap("rei", "生殖內分泌與不孕症 Reproductive Endocrinology and Infertil
  ("Endometrioma and IVF", [
   ("Meta-analysis (33 studies): women with endometrioma had live birth rates similar to women without (OR 0.98) but fewer oocytes and more cycle cancellation; surgery before IVF/ICSI did not improve live birth (OR 0.90).", "26168799"),
   ("Surgery for endometrioma does not enhance IVF outcomes and may reduce ovarian reserve, especially with bilateral endometriomas or repeat surgery.", "38631927"),
+ ]),
+ ("Septate uterus", [
+  ("International RCT (80 women with a septate uterus): hysteroscopic septum resection did not improve live birth vs expectant management (31% vs 35%; RR 0.88), and one uterine perforation occurred.", "33793794"),
  ]),
 ])
 
@@ -150,6 +161,9 @@ chap("gynonc", "婦科腫瘤 Gynecologic Oncology", "Ovarian · endometrial · c
   ("Fertility-sparing surgery for malignant ovarian germ cell tumours (70 patients, median follow-up 92 months): 5-year overall survival was 95.7% for immature teratoma and 100% for dysgerminoma, bilateral involvement was rare (1.4%), all patients resumed regular menses after adjuvant therapy, and 67.6% of those trying conceived.", "37737565"),
   ("Most patients receiving postoperative chemotherapy were given BEP (bleomycin, etoposide, cisplatin); after fertility-sparing surgery 80% of those desiring pregnancy conceived spontaneously, and all had normal cycles within 1 year of chemotherapy.", "21256579"),
  ]),
+ ("Granulosa cell tumour", [
+  ("Adult-type granulosa cell tumour accounts for 2–4% of ovarian cancers, is usually diagnosed early with a better prognosis than other ovarian cancers, and about 97% carry a somatic FOXL2 missense mutation; surgery is central at diagnosis and relapse, while adjuvant therapy remains exploratory.", "36119817"),
+ ]),
 ])
 
 chap("urogyn", "泌尿婦科與骨盆重建 Urogynecology and Pelvic Reconstructive Surgery", "Stress and urgency incontinence · POP-Q · mesh counselling", [
@@ -189,6 +203,9 @@ chap("migs", "微創婦科手術 Minimally Invasive Gynecologic Surgery", "Route
  ]),
  ("Urinary tract injury", [
   ("US National Inpatient Sample (501 110 benign hysterectomies): vesicoureteral injury risk is low overall but varies by approach; total laparoscopic hysterectomy may carry a higher ureteral injury risk than total abdominal hysterectomy.", "31743796"),
+ ]),
+ ("Trocar-site hernia", [
+  ("Meta-analysis (23 studies, 2471 patients): single-incision laparoscopic surgery through the umbilicus had higher odds of trocar-site hernia than conventional laparoscopy (OR 2.37), and trial sequential analysis judged the evidence conclusive.", "28726142"),
  ]),
 ])
 
@@ -347,5 +364,8 @@ chap("hro", "高危險妊娠 High-Risk Obstetrics", "Postpartum haemorrhage · p
  ]),
  ("Rhesus D prophylaxis", [
   ("Cochrane 2015 (2 trials, >4500 women): routine antenatal anti-D at 28 and 34 weeks did not show a conclusive reduction in alloimmunisation (RR 0.42, 95% CI 0.15–1.17; low-quality evidence), although fewer women had a positive Kleihauer test and fewer may have antibodies in a later pregnancy.", "26334436"),
+ ]),
+ ("Placenta praevia", [
+  ("Uncomplicated placenta praevia (retrospective cohort): composite maternal outcomes were similar for elective caesarean vs expectant management at 36 and 37 weeks; maternal bleeding drove most urgent deliveries, and elective delivery at 36 weeks increased low 5-minute Apgar and hypoglycaemia. The authors suggest delivery at 38+0 to 38+6 weeks, especially without antepartum bleeding.", "36261133"),
  ]),
 ])

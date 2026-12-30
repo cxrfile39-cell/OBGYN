@@ -83,6 +83,20 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "38319878": {
+  "t": "Efficacy and Safety of Oteseconazole in Recurrent Vulvovaginal Candidiasis.",
+  "s": "Sobel et al. NEJM Evid 2022;1:EVIDoa2100055",
+  "doi": "10.1056/EVIDoa2100055",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "35863457": {
+  "t": "Phase 3 study evaluating the safety and efficacy of oteseconazole in the treatment of recurrent vulvovaginal candidiasis and acute vulvovaginal candidiasis infections.",
+  "s": "Martens et al. Am J Obstet Gynecol 2022;227:880.e1-880.e11",
+  "doi": "10.1016/j.ajog.2022.07.023",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "28657417": {
   "t": "Aspirin versus Placebo in Pregnancies at High Risk for Preterm Preeclampsia.",
   "s": "Rolnik et al. N Engl J Med 2017;377:613-622",
@@ -223,6 +237,20 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "32919517": {
+  "t": "Valaciclovir to prevent vertical transmission of cytomegalovirus after maternal primary infection during pregnancy: a randomised, double-blind, placebo-controlled trial.",
+  "s": "Shahar-Nissan et al. Lancet 2020;396:779-785",
+  "doi": "10.1016/S0140-6736(20)31868-7",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "37157938": {
+  "t": "Revised Protocol for Secondary Prevention of Congenital Cytomegalovirus Infection With Valaciclovir Following Infection in Early Pregnancy.",
+  "s": "Amir et al. Clin Infect Dis 2023;77:467-471",
+  "doi": "10.1093/cid/ciad230",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "37580037": {
   "t": "Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome†.",
   "s": "Teede et al. Hum Reprod 2023;38:1655-1679",
@@ -354,6 +382,13 @@
   "s": "Ferrero et al. Best Pract Res Clin Obstet Gynaecol 2024;95:102496",
   "doi": "10.1016/j.bpobgyn.2024.102496",
   "pmc": "",
+  "lv": "摘要"
+ },
+ "33793794": {
+  "t": "Septum resection versus expectant management in women with a septate uterus: an international multicentre open-label randomized controlled trial.",
+  "s": "Rikken et al. Hum Reprod 2021;36:1260-1267",
+  "doi": "10.1093/humrep/deab037",
+  "pmc": "PMC8058590",
   "lv": "摘要"
  },
  "30345884": {
@@ -552,6 +587,13 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "36119817": {
+  "t": "Adult-type granulosa cell tumor of the ovary.",
+  "s": "Li et al. Am J Cancer Res 2022;12:3495-3511",
+  "doi": "",
+  "pmc": "PMC9442026",
+  "lv": "摘要"
+ },
  "20479459": {
   "t": "Retropubic versus transobturator midurethral slings for stress incontinence.",
   "s": "Richter et al. N Engl J Med 2010;362:2066-76",
@@ -664,11 +706,11 @@
   "pmc": "PMC7526035",
   "lv": "摘要"
  },
- "33793794": {
-  "t": "Septum resection versus expectant management in women with a septate uterus: an international multicentre open-label randomized controlled trial.",
-  "s": "Rikken et al. Hum Reprod 2021;36:1260-1267",
-  "doi": "10.1093/humrep/deab037",
-  "pmc": "PMC8058590",
+ "28726142": {
+  "t": "Single-incision surgery trocar-site hernia: an updated systematic review meta-analysis with trial sequential analysis by the Minimally Invasive Surgery Synthesis of Interventions Outcomes Network (MISSION).",
+  "s": "Antoniou et al. Surg Endosc 2018;32:14-23",
+  "doi": "10.1007/s00464-017-5717-4",
+  "pmc": "",
   "lv": "摘要"
  },
  "27132052": {
@@ -1145,6 +1187,13 @@
   "s": "McBain et al. Cochrane Database Syst Rev 2015;2015:CD000020",
   "doi": "10.1002/14651858.CD000020.pub3",
   "pmc": "PMC7061251",
+  "lv": "摘要"
+ },
+ "36261133": {
+  "t": "Timing of cesarean delivery in women with uncomplicated placenta previa.",
+  "s": "Schwartz et al. J Matern Fetal Neonatal Med 2022;35:10559-10564",
+  "doi": "10.1080/14767058.2022.2134772",
+  "pmc": "",
   "lv": "摘要"
  }
 }
