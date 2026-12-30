@@ -212,6 +212,10 @@ chap("urogyn", "泌尿婦科與骨盆重建 Urogynecology and Pelvic Reconstruct
  ("Beta-3 agonist for overactive bladder", [
   ("Mirabegron (β3-adrenoceptor agonist): phase III 12-week trials showed fewer incontinence episodes and micturitions per 24 h, with 50 mg once daily the main clinical dose; in patients aged ≥65 and ≥75 years it was effective and well tolerated, with dry mouth up to sixfold more frequent with tolterodine.", "24602031 24610862"),
  ]),
+ ("Recurrent UTI and neuromodulation", [
+  ("ALTAR (RCT, women with recurrent UTI): methenamine hippurate was non-inferior to daily antibiotic prophylaxis over 12 months (0.89 vs 1.38 antibiotic-treated UTIs per person-year), offering a non-antibiotic option.", "35264408"),
+  ("SUmiT: percutaneous tibial nerve stimulation vs sham for overactive bladder gave moderate or marked improvement in 54.5% vs 20.9% at 13 weeks, with improvements in frequency, nocturia, urgency and urge incontinence.", "20171677"),
+ ]),
 ])
 
 chap("migs", "微創婦科手術 Minimally Invasive Gynecologic Surgery", "Route of surgery · vNOTES · opportunistic salpingectomy", [
@@ -232,6 +236,9 @@ chap("migs", "微創婦科手術 Minimally Invasive Gynecologic Surgery", "Route
  ("Trocar-site hernia", [
   ("Meta-analysis (23 studies, 2471 patients): single-incision laparoscopic surgery through the umbilicus had higher odds of trocar-site hernia than conventional laparoscopy (OR 2.37), and trial sequential analysis judged the evidence conclusive.", "28726142"),
  ]),
+ ("Robotic hysterectomy", [
+  ("Meta-analysis of robotic benign hysterectomy: vs open surgery it gave shorter stay, less blood loss and fewer complications (OR 0.42); vs laparoscopy it was mainly comparable, with a shorter hospital stay as the main benefit.", "37856058"),
+ ]),
 ])
 
 chap("endoscopy", "婦科內視鏡 Gynecologic Endoscopy", "Hysteroscopy indications and safety", [
@@ -248,6 +255,11 @@ chap("endoscopy", "婦科內視鏡 Gynecologic Endoscopy", "Hysteroscopy indicat
  ("Intrauterine adhesions", [
   ("Systematic review (249 publications): new adhesions follow evacuation for early pregnancy loss in 17%, hysteroscopic myomectomy in 16% and septum resection in 28%; intrauterine gel barriers lowered this risk (RR 0.29–0.45), and recurrence after adhesiolysis was about 35% without adjuvants.", "40914965"),
   ("Network meta-analysis (11 studies, 1596 women): after adhesiolysis, copper IUD with balloon or with cross-linked hyaluronic acid gel ranked best for preventing recurrence, and hyaluronic acid gel ranked highest for pregnancy rate.", "34555319"),
+ ]),
+ ("Postmenopausal bleeding and procedural aspects", [
+  ("IPD meta-analysis of endometrial thickness in postmenopausal bleeding (2896 women, 259 cancers): previous accuracy estimates were probably overstated, and a 3 mm cut-off is advised to exclude endometrial carcinoma.", "20567183"),
+  ("Misoprostol before hysteroscopy (8 RCTs, 768 patients): oral and vaginal routes gave similar cervical width; the vaginal route dilated slightly faster and caused less diarrhoea.", "31689673"),
+  ("Cochrane 2020 (HMB): compared with endometrial ablation, the LNG-IUS gave uncertain differences in amenorrhoea and similar satisfaction at 12 months, but probably more adverse events and possibly more treatment failure at one year.", "32529637"),
  ]),
 ])
 
@@ -266,6 +278,11 @@ chap("fp", "家庭計畫 Family Planning", "LARC · US MEC · emergency contrace
  ]),
  ("Telemedicine medical abortion", [
   ("England national cohort: a telemedicine-hybrid model with no-test assessment and no routine ultrasound shortened waiting time, with treatment success (98.8% vs 98.2%), serious adverse events and ectopic pregnancy (0.2% vs 0.2%) not different from traditional care; 96% were satisfied with telemedicine.", "33605016"),
+ ]),
+ ("Hormonal contraception: risks and postpartum IUD", [
+  ("Danish cohort (1.8 million women): current or recent hormonal contraception was associated with breast cancer RR 1.20, rising from 1.09 with <1 year to 1.38 with >10 years of use.", "29211679"),
+  ("Danish cohort (>1 million women): hormonal contraception was associated with first antidepressant use (combined pill RR 1.23, progestogen-only pill 1.34, patch 2.0, ring 1.6, LNG-IUS 1.4), with the highest relative risks in adolescents.", "27680324"),
+  ("Cochrane 2015: immediate postplacental IUD insertion carries a higher expulsion risk, but the benefit of effective contraception immediately after delivery may outweigh this; adequately powered trials are needed.", "26115018"),
  ]),
 ])
 
@@ -288,6 +305,12 @@ chap("menopause", "更年期醫學 Menopause Medicine", "WHI · hormone therapy 
  ("Hot flashes after breast cancer", [
   ("CEPO review: SNRIs, SSRIs, clonidine and anticonvulsants reduce hot flashes in breast cancer patients; with tamoxifen, venlafaxine, citalopram, clonidine, gabapentin and pregabalin can be used, while paroxetine and fluoxetine should be avoided because they may reduce tamoxifen efficacy. Sertraline, phytoestrogens, black cohosh and St John's wort are not recommended.", "23435567"),
   ("Head-to-head RCT review: venlafaxine 75 mg daily improved hot flashes, citalopram 10–30 mg gave comparable results, gabapentin 900 mg was better than 300 mg, and acupuncture had efficacy similar to venlafaxine and gabapentin with possibly longer durability.", "27015968"),
+ ]),
+ ("Timing, breast cancer and other therapies", [
+  ("ELITE: oral estradiol slowed carotid intima-media thickness progression in women <6 years past menopause but not in those ≥10 years past menopause, consistent with the timing hypothesis; coronary CT measures did not differ.", "27028912"),
+  ("Collaborative Group IPD meta-analysis (108 647 breast cancers): every MHT type except vaginal estrogen increased breast cancer risk, rising with duration and greater for estrogen-progestagen than estrogen-only; excess risk was present even in years 1–4 of current use (RR 1.60 and 1.17).", "31474332"),
+  ("Testosterone for women (36 RCTs, 8480 participants): improved sexual desire, arousal, orgasm, pleasure and satisfactory sexual event frequency in postmenopausal women with distressing low desire; non-oral routes are preferred for a neutral lipid profile.", "31353194"),
+  ("Fractional CO2 laser vs sham for genitourinary syndrome of menopause (RCT, 85 women): no difference in symptom severity, quality of life, vaginal health index or histology at 12 months.", "34636862"),
  ]),
 ])
 
@@ -354,6 +377,9 @@ chap("fpmrs", "女性骨盆醫學與重建手術 Female Pelvic Medicine and Reco
  ("Genitourinary fistula", [
   ("Simple female genital fistula repair (RCT, 524 women): 7-day bladder catheterisation was non-inferior to 14 days, with repair breakdown in 4% vs 3% and no evidence of more urinary retention or residual incontinence up to 3 months.", "25911172"),
  ]),
+ ("Uterine-preserving prolapse surgery", [
+  ("SAVE U (5-year follow-up): sacrospinous hysteropexy had fewer apical failures with bothersome bulge or repeat surgery than vaginal hysterectomy with uterosacral ligament suspension (1% vs 7.8%) and higher composite success (87% vs 76%).", "31506252"),
+ ]),
 ])
 
 chap("genetics", "生殖遺傳學 Reproductive Genetics", "cfDNA · CMA · prenatal exome · carrier screening", [
@@ -374,6 +400,10 @@ chap("genetics", "生殖遺傳學 Reproductive Genetics", "cfDNA · CMA · prena
  ("22q11.2 deletion screening", [
   ("Prospective cohort (20 887 women): cfDNA screening for 22q11.2 deletion (prevalence 1 in 1524) had sensitivity 75.0%, specificity 99.84% and PPV 23.7%; an updated algorithm detected 83.3% with a lower false-positive rate.", "35033576"),
   ("Targeted cfDNA test in a prospective evaluation: sensitivity 69.6% and specificity 100%, detecting common and smaller nested 22q11.2 deletions.", "34090308"),
+ ]),
+ ("Fetal surgery and incidental cfDNA findings", [
+  ("MOMS trial: prenatal repair of myelomeningocele reduced shunt placement (40% vs 82%) and improved motor outcomes at 30 months vs postnatal repair, but increased preterm delivery and uterine dehiscence at delivery.", "21306277"),
+  ("IDENTIFY: among pregnant people with unusual or nonreportable clinical cfDNA results, 48.6% had occult cancer; whole-body MRI detected cancer with 98.0% sensitivity, and gains and losses across ≥3 chromosomes predicted cancer in 95.9%.", "39774314"),
  ]),
 ])
 

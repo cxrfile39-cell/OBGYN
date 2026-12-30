@@ -734,6 +734,20 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "35264408": {
+  "t": "Alternative to prophylactic antibiotics for the treatment of recurrent urinary tract infections in women: multicentre, open label, randomised, non-inferiority trial.",
+  "s": "Harding et al. BMJ 2022;376:e068229",
+  "doi": "10.1136/bmj-2021-0068229",
+  "pmc": "PMC8905684",
+  "lv": "摘要"
+ },
+ "20171677": {
+  "t": "Randomized trial of percutaneous tibial nerve stimulation versus Sham efficacy in the treatment of overactive bladder syndrome: results from the SUmiT trial.",
+  "s": "Peters et al. J Urol 2010;183:1438-43",
+  "doi": "10.1016/j.juro.2009.12.036",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "30325565": {
   "t": "Hysterectomy by transvaginal natural orifice transluminal endoscopic surgery versus laparoscopy as a day-care procedure: a randomised controlled trial.",
   "s": "Baekelandt et al. BJOG 2019;126:105-113",
@@ -776,6 +790,13 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "37856058": {
+  "t": "Robotic-assisted benign hysterectomy compared with laparoscopic, vaginal, and open surgery: a systematic review and meta-analysis.",
+  "s": "Lenfant et al. J Robot Surg 2023;17:2647-2662",
+  "doi": "10.1007/s11701-023-01724-6",
+  "pmc": "PMC10678826",
+  "lv": "摘要"
+ },
  "27132052": {
   "t": "Hysteroscopy before in-vitro fertilisation (inSIGHT): a multicentre, randomised controlled trial.",
   "s": "Smit et al. Lancet 2016;387:2622-2629",
@@ -816,6 +837,27 @@
   "s": "Vitale et al. Am J Obstet Gynecol 2022;226:487-498.e8",
   "doi": "10.1016/j.ajog.2021.09.015",
   "pmc": "",
+  "lv": "摘要"
+ },
+ "20567183": {
+  "t": "Endometrial thickness measurement for detecting endometrial cancer in women with postmenopausal bleeding: a systematic review and meta-analysis.",
+  "s": "Timmermans et al. Obstet Gynecol 2010;116:160-167",
+  "doi": "10.1097/AOG.0b013e3181e3e7e8",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "31689673": {
+  "t": "Efficacy and safety of oral vs vaginal misoprostol for cervical priming before hysteroscopy: A systematic review and meta-analysis.",
+  "s": "Abdelhakim et al. Eur J Obstet Gynecol Reprod Biol 2019;243:111-119",
+  "doi": "10.1016/j.ejogrb.2019.10.023",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "32529637": {
+  "t": "Progestogen-releasing intrauterine systems for heavy menstrual bleeding.",
+  "s": "Bofill Rodriguez et al. Cochrane Database Syst Rev 2020;6:CD002126",
+  "doi": "10.1002/14651858.CD002126.pub4",
+  "pmc": "PMC7388184",
   "lv": "摘要"
  },
  "22621627": {
@@ -865,6 +907,27 @@
   "s": "Aiken et al. BJOG 2021;128:1464-1474",
   "doi": "10.1111/1471-0528.16668",
   "pmc": "PMC8360126",
+  "lv": "摘要"
+ },
+ "29211679": {
+  "t": "Contemporary Hormonal Contraception and the Risk of Breast Cancer.",
+  "s": "Mørch et al. N Engl J Med 2017;377:2228-2239",
+  "doi": "10.1056/NEJMoa1700732",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "27680324": {
+  "t": "Association of Hormonal Contraception With Depression.",
+  "s": "Skovlund et al. JAMA Psychiatry 2016;73:1154-1162",
+  "doi": "10.1001/jamapsychiatry.2016.2387",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "26115018": {
+  "t": "Immediate postpartum insertion of intrauterine device for contraception.",
+  "s": "Lopez et al. Cochrane Database Syst Rev 2015;2015:CD003036",
+  "doi": "10.1002/14651858.CD003036.pub3",
+  "pmc": "PMC10777269",
   "lv": "摘要"
  },
  "12117397": {
@@ -942,6 +1005,34 @@
   "s": "Johns et al. Breast Cancer Res Treat 2016;156:415-426",
   "doi": "10.1007/s10549-016-3765-4",
   "pmc": "PMC4838539",
+  "lv": "摘要"
+ },
+ "27028912": {
+  "t": "Vascular Effects of Early versus Late Postmenopausal Treatment with Estradiol.",
+  "s": "Hodis et al. N Engl J Med 2016;374:1221-31",
+  "doi": "10.1056/NEJMoa1505241",
+  "pmc": "PMC4921205",
+  "lv": "摘要"
+ },
+ "31474332": {
+  "t": "Type and timing of menopausal hormone therapy and breast cancer risk: individual participant meta-analysis of the worldwide epidemiological evidence.",
+  "s": "Collaborative Group on Hormonal Factors in Breast Cancer Lancet 2019;394:1159-1168",
+  "doi": "10.1016/S0140-6736(19)31709-X",
+  "pmc": "PMC6891893",
+  "lv": "摘要"
+ },
+ "31353194": {
+  "t": "Safety and efficacy of testosterone for women: a systematic review and meta-analysis of randomised controlled trial data.",
+  "s": "Islam et al. Lancet Diabetes Endocrinol 2019;7:754-766",
+  "doi": "10.1016/S2213-8587(19)30189-5",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "34636862": {
+  "t": "Effect of Fractional Carbon Dioxide Laser vs Sham Treatment on Symptom Severity in Women With Postmenopausal Vaginal Symptoms: A Randomized Clinical Trial.",
+  "s": "Li et al. JAMA 2021;326:1381-1389",
+  "doi": "10.1001/jama.2021.14892",
+  "pmc": "PMC8511979",
   "lv": "摘要"
  },
  "26852255": {
@@ -1133,6 +1224,13 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "31506252": {
+  "t": "Sacrospinous hysteropexy versus vaginal hysterectomy with uterosacral ligament suspension in women with uterine prolapse stage 2 or higher: observational follow-up of a multicentre randomised trial.",
+  "s": "Schulten et al. BMJ 2019;366:l5149",
+  "doi": "10.1136/bmj.l5149",
+  "pmc": "PMC6734519",
+  "lv": "摘要"
+ },
  "25830321": {
   "t": "Cell-free DNA analysis for noninvasive examination of trisomy.",
   "s": "Norton et al. N Engl J Med 2015;372:1589-97",
@@ -1201,6 +1299,20 @@
   "s": "Bevilacqua et al. Ultrasound Obstet Gynecol 2021;58:597-602",
   "doi": "10.1002/uog.23699",
   "pmc": "PMC8518527",
+  "lv": "摘要"
+ },
+ "21306277": {
+  "t": "A randomized trial of prenatal versus postnatal repair of myelomeningocele.",
+  "s": "Adzick et al. N Engl J Med 2011;364:993-1004",
+  "doi": "10.1056/NEJMoa1014379",
+  "pmc": "PMC3770179",
+  "lv": "摘要"
+ },
+ "39774314": {
+  "t": "Prenatal cfDNA Sequencing and Incidental Detection of Maternal Cancer.",
+  "s": "Turriff et al. N Engl J Med 2024;391:2123-2132",
+  "doi": "10.1056/NEJMoa2401029",
+  "pmc": "PMC11711700",
   "lv": "摘要"
  },
  "28456509": {
