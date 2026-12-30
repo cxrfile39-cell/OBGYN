@@ -755,6 +755,13 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "34000253": {
+  "t": "Pentosan polysulfate maculopathy.",
+  "s": "Lindeke-Myers et al. Surv Ophthalmol 2022;67:83-96",
+  "doi": "10.1016/j.survophthal.2021.05.005",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "30325565": {
   "t": "Hysterectomy by transvaginal natural orifice transluminal endoscopic surgery versus laparoscopy as a day-care procedure: a randomised controlled trial.",
   "s": "Baekelandt et al. BJOG 2019;126:105-113",
@@ -1182,6 +1189,20 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "40069730": {
+  "t": "International evidence-based recommendations for polycystic ovary syndrome in adolescents.",
+  "s": "Peña et al. BMC Med 2025;23:151",
+  "doi": "10.1186/s12916-025-03901-w",
+  "pmc": "PMC11899933",
+  "lv": "摘要"
+ },
+ "32204714": {
+  "t": "Adolescent polycystic ovary syndrome according to the international evidence-based guideline.",
+  "s": "Peña et al. BMC Med 2020;18:72",
+  "doi": "10.1186/s12916-020-01516-x",
+  "pmc": "PMC7092491",
+  "lv": "摘要"
+ },
  "35363951": {
   "t": "Treatment for Mild Chronic Hypertension during Pregnancy.",
   "s": "Tita et al. N Engl J Med 2022;386:1781-1792",
@@ -1340,6 +1361,20 @@
   "t": "Surgery for posterior vaginal wall prolapse.",
   "s": "Karram et al. Int Urogynecol J 2013;24:1835-41",
   "doi": "10.1007/s00192-013-2174-z",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "39152989": {
+  "t": "Long-term Outcomes of Sacral Nerve Stimulation on the Treatment of Fecal Incontinence: A Systematic Review.",
+  "s": "Eggers et al. Neuromodulation 2025;28:715-726",
+  "doi": "10.1016/j.neurom.2024.06.504",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "24037562": {
+  "t": "Systematic review of the clinical effectiveness of neuromodulation in the treatment of faecal incontinence.",
+  "s": "Thin et al. Br J Surg 2013;100:1430-47",
+  "doi": "10.1002/bjs.9226",
   "pmc": "",
   "lv": "摘要"
  },

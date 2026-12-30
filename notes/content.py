@@ -219,6 +219,9 @@ chap("urogyn", "泌尿婦科與骨盆重建 Urogynecology and Pelvic Reconstruct
   ("ALTAR (RCT, women with recurrent UTI): methenamine hippurate was non-inferior to daily antibiotic prophylaxis over 12 months (0.89 vs 1.38 antibiotic-treated UTIs per person-year), offering a non-antibiotic option.", "35264408"),
   ("SUmiT: percutaneous tibial nerve stimulation vs sham for overactive bladder gave moderate or marked improvement in 54.5% vs 20.9% at 13 weeks, with improvements in frequency, nocturia, urgency and urge incontinence.", "20171677"),
  ]),
+ ("Bladder pain syndrome", [
+  ("Pentosan polysulfate, the only FDA-approved oral therapy for interstitial cystitis, has a strong dose-dependent association with a progressive pigmentary maculopathy that may worsen even after stopping the drug.", "34000253"),
+ ]),
 ])
 
 chap("migs", "微創婦科手術 Minimally Invasive Gynecologic Surgery", "Route of surgery · vNOTES · opportunistic salpingectomy", [
@@ -363,6 +366,10 @@ chap("pag", "兒童及青少年婦科 Pediatric and Adolescent Gynecology", "Pre
   ("IUDs, implants and DMPA are highly effective, estrogen-free options for adolescents; when barriers are removed, adolescents increasingly choose IUDs and implants and most continue with satisfaction.", "30466840"),
   ("Vulvitis and vulvovaginitis are the most common gynaecological complaint in prepubertal girls, who are anatomically, physiologically and behaviourally at risk; assessment needs careful, non-traumatising anogenital examination, with microscopy and microbiology guiding therapy.", "12369152"),
  ]),
+ ("Adolescent PCOS", [
+  ("2023 International Guideline (adolescents): diagnosis requires both irregular cycles defined by years post-menarche and clinical or biochemical hyperandrogenism after excluding mimics; ultrasound or AMH should not be used for diagnosis in adolescence, and girls with only one feature can be labelled 'at risk' with symptomatic treatment and follow-up.", "40069730"),
+  ("Irregular cycles in the first year after menarche are normal; thereafter cycles <21 or >45 days (1–3 years post-menarche) or <21 or >35 days (>3 years) are irregular, and pelvic ultrasound is not recommended within 8 years of menarche. Low-dose combined pills are indicated for irregular cycles and hyperandrogenism, metformin may be considered, and depression and metabolic screening are recommended.", "32204714|40069730"),
+ ]),
 ])
 
 chap("obmed", "產科內科學 Obstetric Medicine", "Chronic hypertension · PPCM · thyroid · epilepsy · autoimmune · VTE", [
@@ -417,6 +424,10 @@ chap("fpmrs", "女性骨盆醫學與重建手術 Female Pelvic Medicine and Reco
  ]),
  ("Posterior compartment repair", [
   ("Posterior vaginal wall prolapse: midline fascial plication without levatorplasty is the procedure of choice, the transvaginal approach is superior to transanal repair, levatorplasty raises dyspareunia, and no evidence supports mesh or biological grafts.", "24142058"),
+ ]),
+ ("Faecal incontinence", [
+  ("Sacral nerve stimulation for faecal incontinence: improvements in symptom scores and quality of life persisted at ≥36 months (36 studies, 3770 subjects), but revision rate was 35.2% and explantation 19.7%.", "39152989"),
+  ("Percutaneous tibial nerve stimulation had effectiveness comparable to sacral nerve stimulation at 12 months and may be tried before SNS, although longer-term evidence is lacking.", "24037562"),
  ]),
 ])
 
