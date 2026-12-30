@@ -24,6 +24,11 @@ chap("general", "一般婦產科 General Obstetrics and Gynecology", "AUB · cer
  ("Endometrial hyperplasia", [
   ("Non-atypical endometrial hyperplasia (Norwegian RCT of LNG-IUS vs two oral MPA 10 mg regimens for 6 months): after an initial complete response, 41% relapsed histologically within 24 months of stopping therapy, with similar rates in all three arms; relapse depended on menopausal status and estrogen level, so continued surveillance and longer progestogen therapy should be considered.", "26630538"),
  ]),
+ ("Adenomyosis and vaginitis", [
+  ("Revised MUSA consensus (2022): myometrial cysts, hyperechogenic islands and echogenic subendometrial lines and buds are direct ultrasound features of adenomyosis; globular uterus, asymmetrical myometrial thickening, fan-shaped shadowing, translesional vascularity and irregular or interrupted junctional zone are indirect features. 3D ultrasound is recommended to visualise the junctional zone.", "34587658"),
+  ("CDC 2021 STI guideline updates include revised treatment of gonorrhoea, chlamydia and trichomoniasis, metronidazole added to PID regimens, alternative bacterial vaginosis options and Mycoplasma genitalium management.", "34292926"),
+  ("Trichomoniasis in women (RCT, 623 women): 7-day metronidazole reduced test-of-cure positivity vs a single dose (11% vs 19%; RR 0.55), regardless of bacterial vaginosis status, and should be the preferred regimen.", "30297322"),
+ ]),
 ])
 
 chap("mfm", "母胎醫學 Maternal-Fetal Medicine", "Preeclampsia prevention · preterm birth · diabetes in pregnancy", [
@@ -84,6 +89,9 @@ chap("rei", "生殖內分泌與不孕症 Reproductive Endocrinology and Infertil
   ("ESHRE 2020 female fertility preservation guideline: 78 recommendations covering organisation of care, information and support, pre-FP assessment, FP interventions and after-treatment care, for patients facing gonadotoxic treatment, genetic POI risk, transgender men and age-related fertility loss.", "33225079"),
   ("EAU 2021: every infertile man should have a comprehensive urological assessment to treat modifiable risk factors; infertile men have higher risks of cardiovascular mortality and cancer and should be screened and counselled accordingly, while evidence for empirical treatments is low quality.", "34511305"),
  ]),
+ ("Hyperprolactinaemia and prolactinoma", [
+  ("Endocrine Society 2011 and Pituitary Society 2023 consensus: work-up should establish the cause of hyperprolactinaemia, including drug-induced cases, and guidance covers dopamine agonist efficacy, adverse effects and withdrawal, indications for surgery and radiotherapy, and prolactinoma management in pregnancy; treatment resistance is rare.", "21296991 37670148"),
+ ]),
 ])
 
 chap("gynonc", "婦科腫瘤 Gynecologic Oncology", "Ovarian · endometrial · cervical cancer · GTD", [
@@ -123,6 +131,9 @@ chap("gynonc", "婦科腫瘤 Gynecologic Oncology", "Ovarian · endometrial · c
  ("Uterine leiomyosarcoma", [
   ("Early-stage uterine leiomyosarcoma: 5-year disease-specific survival is 76% for FIGO stage I and 60% for stage II; adjuvant pelvic radiation did not improve outcomes in a randomised trial, and observation with surveillance is recommended after complete resection of non-morcellated, uterine-confined disease.", "29417238"),
   ("Stage I uterine leiomyosarcoma cohort: adjuvant gemcitabine-docetaxel was not associated with lower recurrence (adjusted HR 1.01) or better overall survival than no chemotherapy.", "28747255"),
+ ]),
+ ("Borderline ovarian tumours", [
+  ("Fertility-sparing surgery for borderline ovarian tumours (35 studies, 2921 patients): unilateral cystectomy and serous histology increased relapse risk, laparoscopy and laparotomy had similar relapse, and pregnancy rates were not affected by procedure, histology or approach.", "32748055"),
  ]),
 ])
 
@@ -256,6 +267,10 @@ chap("obmed", "產科內科學 Obstetric Medicine", "Chronic hypertension · PPC
  ("Antiphospholipid syndrome", [
   ("EULAR 2019: low-dose aspirin is recommended for high-risk aPL profiles in asymptomatic carriers, SLE without prior APS events, and non-pregnant women with obstetric APS only; first unprovoked venous thrombosis needs long-term VKA (INR 2–3), and rivaroxaban should not be used in triple-positive APS. In pregnancy after obstetric APS, low-dose aspirin plus prophylactic heparin is recommended; for recurrent complications, therapeutic heparin, hydroxychloroquine or low-dose prednisolone in the first trimester may be considered.", "31092409"),
  ]),
+ ("Asthma in pregnancy", [
+  ("Maternal asthma is associated with low birthweight (RR 1.46), SGA (RR 1.22), preterm delivery (RR 1.41) and pre-eclampsia (RR 1.54); with active asthma management the excess preterm risk was no longer significant.", "21749633"),
+  ("Asthma severity and exacerbations in pregnancy increase the odds of low birthweight and SGA babies; oral corticosteroid use was associated with low birthweight but not preterm delivery.", "34651419"),
+ ]),
 ])
 
 chap("fpmrs", "女性骨盆醫學與重建手術 Female Pelvic Medicine and Reconstructive Surgery", "Apical prolapse surgery · mesh · obstetric anal sphincter injury", [
@@ -311,5 +326,8 @@ chap("hro", "高危險妊娠 High-Risk Obstetrics", "Postpartum haemorrhage · p
   ("PPROMT (preterm pre-labour rupture of membranes close to term): immediate delivery did not reduce neonatal sepsis (2% vs 3%) but increased respiratory distress and caesarean delivery; without signs of infection or fetal compromise, expectant management with surveillance is recommended.", "26564381"),
   ("Trial of labour after caesarean (MFMU): symptomatic uterine rupture 0.7%, with hypoxic-ischaemic encephalopathy after rupture in 0.46 per 1000 term trials of labour; maternal hysterectomy and death did not differ from elective repeat caesarean. Perinatal risk is higher with trial of labour, although absolute risks are low.", "15598960"),
   ("Stillbirth occurs in about 1 in 160 US deliveries; evaluation should include fetal autopsy, gross and histological examination of placenta, cord and membranes, and genetic evaluation.", "32004519"),
+ ]),
+ ("Rhesus D prophylaxis", [
+  ("Cochrane 2015 (2 trials, >4500 women): routine antenatal anti-D at 28 and 34 weeks did not show a conclusive reduction in alloimmunisation (RR 0.42, 95% CI 0.15–1.17; low-quality evidence), although fewer women had a positive Kleihauer test and fewer may have antibodies in a later pregnancy.", "26334436"),
  ]),
 ])

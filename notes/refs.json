@@ -55,6 +55,20 @@
   "pmc": "PMC5215722",
   "lv": "摘要"
  },
+ "34587658": {
+  "t": "Consensus on revised definitions of Morphological Uterus Sonographic Assessment (MUSA) features of adenomyosis: results of modified Delphi procedure.",
+  "s": "Harmsen et al. Ultrasound Obstet Gynecol 2022;60:118-131",
+  "doi": "10.1002/uog.24786",
+  "pmc": "PMC9328356",
+  "lv": "摘要"
+ },
+ "30297322": {
+  "t": "Single-dose versus 7-day-dose metronidazole for the treatment of trichomoniasis in women: an open-label, randomised controlled trial.",
+  "s": "Kissinger et al. Lancet Infect Dis 2018;18:1251-1259",
+  "doi": "10.1016/S1473-3099(18)30423-7",
+  "pmc": "PMC6279510",
+  "lv": "摘要"
+ },
  "28657417": {
   "t": "Aspirin versus Placebo in Pregnancies at High Risk for Preterm Preeclampsia.",
   "s": "Rolnik et al. N Engl J Med 2017;377:613-622",
@@ -293,6 +307,20 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "21296991": {
+  "t": "Diagnosis and treatment of hyperprolactinemia: an Endocrine Society clinical practice guideline.",
+  "s": "Melmed et al. J Clin Endocrinol Metab 2011;96:273-88",
+  "doi": "10.1210/jc.2010-1692",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "37670148": {
+  "t": "Diagnosis and management of prolactin-secreting pituitary adenomas: a Pituitary Society international Consensus Statement.",
+  "s": "Petersenn et al. Nat Rev Endocrinol 2023;19:722-740",
+  "doi": "10.1038/s41574-023-00886-5",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "30345884": {
   "t": "Maintenance Olaparib in Patients with Newly Diagnosed Advanced Ovarian Cancer.",
   "s": "Moore et al. N Engl J Med 2018;379:2495-2505",
@@ -465,6 +493,13 @@
   "t": "Adjuvant gemcitabine-docetaxel chemotherapy for stage I uterine leiomyosarcoma: Trends and survival outcomes.",
   "s": "Littell et al. Gynecol Oncol 2017;147:11-17",
   "doi": "10.1016/j.ygyno.2017.07.122",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "32748055": {
+  "t": "Unilateral cystectomy and serous histology are associated with relapse in borderline ovarian tumor patients with fertility-sparing surgery: a systematic review and meta-analysis.",
+  "s": "Li et al. Arch Gynecol Obstet 2020;302:1063-1074",
+  "doi": "10.1007/s00404-020-05716-x",
   "pmc": "",
   "lv": "摘要"
  },
@@ -853,6 +888,20 @@
   "pmc": "PMC11034817",
   "lv": "摘要"
  },
+ "21749633": {
+  "t": "A meta-analysis of adverse perinatal outcomes in women with asthma.",
+  "s": "Murphy et al. BJOG 2011;118:1314-23",
+  "doi": "10.1111/j.1471-0528.2011.03055.x",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "34651419": {
+  "t": "Asthma severity and impact on perinatal outcomes: an updated systematic review and meta-analysis.",
+  "s": "Xu et al. BJOG 2022;129:367-377",
+  "doi": "10.1111/1471-0528.16968",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "24618964": {
   "t": "Comparison of 2 transvaginal surgical approaches and perioperative behavioral therapy for apical vaginal prolapse: the OPTIMAL randomized trial.",
   "s": "Barber et al. JAMA 2014;311:1023-34",
@@ -1033,6 +1082,13 @@
   "s": "American College of Obstetricians and Gynecologists Am J Obstet Gynecol 2020;222:B2-B20",
   "doi": "10.1016/j.ajog.2020.01.017",
   "pmc": "",
+  "lv": "摘要"
+ },
+ "26334436": {
+  "t": "Anti-D administration in pregnancy for preventing Rhesus alloimmunisation.",
+  "s": "McBain et al. Cochrane Database Syst Rev 2015;2015:CD000020",
+  "doi": "10.1002/14651858.CD000020.pub3",
+  "pmc": "PMC7061251",
   "lv": "摘要"
  }
 }
