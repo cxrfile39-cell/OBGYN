@@ -281,6 +281,9 @@ chap("endoscopy", "婦科內視鏡 Gynecologic Endoscopy", "Hysteroscopy indicat
  ("Analgesia for office procedures", [
   ("Network meta-analysis: lidocaine spray was the most effective analgesic for outpatient endometrial biopsy, and naproxen sodium the most effective for outpatient hysteroscopy with endometrial sampling.", "31056314"),
  ]),
+ ("Hysteroscopic myomectomy", [
+  ("Submucous fibroids are FIGO types 0, 1 and 2; hysteroscopic myomectomy improves heavy bleeding (reported success 70–99%, declining with follow-up) and fertility, and type 2 myomas >3 cm carry a higher risk of needing more than one procedure.", "29483854"),
+ ]),
 ])
 
 chap("fp", "家庭計畫 Family Planning", "LARC · US MEC · emergency contraception · early pregnancy loss", [
