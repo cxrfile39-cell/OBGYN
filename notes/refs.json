@@ -69,6 +69,20 @@
   "pmc": "PMC6279510",
   "lv": "摘要"
  },
+ "26070005": {
+  "t": "Long-term Management of Adult Vulvar Lichen Sclerosus: A Prospective Cohort Study of 507 Women.",
+  "s": "Lee et al. JAMA Dermatol 2015;151:1061-7",
+  "doi": "10.1001/jamadermatol.2015.0643",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "17603391": {
+  "t": "Vulvar lichen sclerosus: effect of maintenance treatment with a moisturizer on the course of the disease.",
+  "s": "Simonart et al. Menopause 2008;15:74-7",
+  "doi": "10.1097/gme.0b013e3180616689",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "28657417": {
   "t": "Aspirin versus Placebo in Pregnancies at High Risk for Preterm Preeclampsia.",
   "s": "Rolnik et al. N Engl J Med 2017;377:613-622",
@@ -202,6 +216,13 @@
   "pmc": "PMC5396280",
   "lv": "摘要"
  },
+ "31977795": {
+  "t": "Prevention of Group B Streptococcal Early-Onset Disease in Newborns: ACOG Committee Opinion, Number 797.",
+  "s": "Anonymous Obstet Gynecol 2020;135:e51-e72",
+  "doi": "10.1097/AOG.0000000000003668",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "37580037": {
   "t": "Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome†.",
   "s": "Teede et al. Hum Reprod 2023;38:1655-1679",
@@ -318,6 +339,20 @@
   "t": "Diagnosis and management of prolactin-secreting pituitary adenomas: a Pituitary Society international Consensus Statement.",
   "s": "Petersenn et al. Nat Rev Endocrinol 2023;19:722-740",
   "doi": "10.1038/s41574-023-00886-5",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "26168799": {
+  "t": "The impact of endometrioma on IVF/ICSI outcomes: a systematic review and meta-analysis.",
+  "s": "Hamdan et al. Hum Reprod Update 2015;21:809-25",
+  "doi": "10.1093/humupd/dmv035",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "38631927": {
+  "t": "Impact of surgery for endometriosis on the outcomes of in vitro fertilization.",
+  "s": "Ferrero et al. Best Pract Res Clin Obstet Gynaecol 2024;95:102496",
+  "doi": "10.1016/j.bpobgyn.2024.102496",
   "pmc": "",
   "lv": "摘要"
  },
@@ -503,6 +538,20 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "37737565": {
+  "t": "Fertility-sparing approach to malignant ovarian germ cell tumors - Oncologic and obstetric outocome: A retrospective study.",
+  "s": "Ayhan et al. Int J Gynaecol Obstet 2024;164:1074-1079",
+  "doi": "10.1002/ijgo.15141",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "21256579": {
+  "t": "Survival and reproductive outcomes in women treated for malignant ovarian germ cell tumors.",
+  "s": "Weinberg et al. Gynecol Oncol 2011;121:285-9",
+  "doi": "10.1016/j.ygyno.2011.01.003",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "20479459": {
   "t": "Retropubic versus transobturator midurethral slings for stress incontinence.",
   "s": "Richter et al. N Engl J Med 2010;362:2066-76",
@@ -606,6 +655,13 @@
   "s": "Cohen et al. Curr Opin Obstet Gynecol 2016;28:277-82",
   "doi": "10.1097/GCO.0000000000000280",
   "pmc": "",
+  "lv": "摘要"
+ },
+ "31743796": {
+  "t": "Vesicoureteral Injury during Benign Hysterectomy: Minimally Invasive Laparoscopic Surgery versus Laparotomy.",
+  "s": "Chang et al. J Minim Invasive Gynecol 2020;27:1354-1362",
+  "doi": "10.1016/j.jmig.2019.11.004",
+  "pmc": "PMC7526035",
   "lv": "摘要"
  },
  "33793794": {

@@ -29,6 +29,10 @@ chap("general", "一般婦產科 General Obstetrics and Gynecology", "AUB · cer
   ("CDC 2021 STI guideline updates include revised treatment of gonorrhoea, chlamydia and trichomoniasis, metronidazole added to PID regimens, alternative bacterial vaginosis options and Mycoplasma genitalium management.", "34292926"),
   ("Trichomoniasis in women (RCT, 623 women): 7-day metronidazole reduced test-of-cure positivity vs a single dose (11% vs 19%; RR 0.55), regardless of bacterial vaginosis status, and should be the preferred regimen.", "30297322"),
  ]),
+ ("Vulvar lichen sclerosus", [
+  ("Prospective cohort (507 women): remission induced with potent topical corticosteroid followed by long-term titrated maintenance; among compliant patients no biopsy-proven SCC or VIN developed vs 4.7% of partially compliant patients, and symptom suppression was 93.3% vs 58.0%.", "26070005"),
+  ("After symptom control with topical steroid, maintenance with a moisturising cream alone kept symptoms stable in 75% of women who had become symptom free, with no worsening of scarring.", "17603391"),
+ ]),
 ])
 
 chap("mfm", "母胎醫學 Maternal-Fetal Medicine", "Preeclampsia prevention · preterm birth · diabetes in pregnancy", [
@@ -63,6 +67,9 @@ chap("mfm", "母胎醫學 Maternal-Fetal Medicine", "Preeclampsia prevention · 
   ("Meta-analysis (11 studies, 3401 women with twins): vaginal progesterone in unselected twin gestations did not reduce preterm birth <34 weeks (RR 0.99) or improve perinatal outcomes, regardless of chorionicity or dose.", "37196896"),
   ("Twins with a sonographic short cervix (IPD meta-analysis, 303 women): vaginal progesterone reduced preterm birth <33 weeks (31.4% vs 43.1%; RR 0.69) and neonatal death (RR 0.53). The 2023 analysis concluded more evidence is needed before routine recommendation in this subgroup.", "28067007|37196896"),
  ]),
+ ("Group B streptococcus", [
+  ("ACOG 2020: universal GBS vaginal-rectal culture at 36 0/7–37 6/7 weeks, with intrapartum prophylaxis for all positives unless prelabour caesarean with intact membranes; without prophylaxis 1–2% of newborns of colonised women develop early-onset disease. Prophylaxis ≥4 hours is most effective, but obstetric interventions should not be delayed solely to reach 4 hours.", "31977795"),
+ ]),
 ])
 
 chap("rei", "生殖內分泌與不孕症 Reproductive Endocrinology and Infertility", "PCOS · IVF strategy · PGT-A · pregnancy loss · POI", [
@@ -91,6 +98,10 @@ chap("rei", "生殖內分泌與不孕症 Reproductive Endocrinology and Infertil
  ]),
  ("Hyperprolactinaemia and prolactinoma", [
   ("Endocrine Society 2011 and Pituitary Society 2023 consensus: work-up should establish the cause of hyperprolactinaemia, including drug-induced cases, and guidance covers dopamine agonist efficacy, adverse effects and withdrawal, indications for surgery and radiotherapy, and prolactinoma management in pregnancy; treatment resistance is rare.", "21296991 37670148"),
+ ]),
+ ("Endometrioma and IVF", [
+  ("Meta-analysis (33 studies): women with endometrioma had live birth rates similar to women without (OR 0.98) but fewer oocytes and more cycle cancellation; surgery before IVF/ICSI did not improve live birth (OR 0.90).", "26168799"),
+  ("Surgery for endometrioma does not enhance IVF outcomes and may reduce ovarian reserve, especially with bilateral endometriomas or repeat surgery.", "38631927"),
  ]),
 ])
 
@@ -135,6 +146,10 @@ chap("gynonc", "婦科腫瘤 Gynecologic Oncology", "Ovarian · endometrial · c
  ("Borderline ovarian tumours", [
   ("Fertility-sparing surgery for borderline ovarian tumours (35 studies, 2921 patients): unilateral cystectomy and serous histology increased relapse risk, laparoscopy and laparotomy had similar relapse, and pregnancy rates were not affected by procedure, histology or approach.", "32748055"),
  ]),
+ ("Malignant ovarian germ cell tumours", [
+  ("Fertility-sparing surgery for malignant ovarian germ cell tumours (70 patients, median follow-up 92 months): 5-year overall survival was 95.7% for immature teratoma and 100% for dysgerminoma, bilateral involvement was rare (1.4%), all patients resumed regular menses after adjuvant therapy, and 67.6% of those trying conceived.", "37737565"),
+  ("Most patients receiving postoperative chemotherapy were given BEP (bleomycin, etoposide, cisplatin); after fertility-sparing surgery 80% of those desiring pregnancy conceived spontaneously, and all had normal cycles within 1 year of chemotherapy.", "21256579"),
+ ]),
 ])
 
 chap("urogyn", "泌尿婦科與骨盆重建 Urogynecology and Pelvic Reconstructive Surgery", "Stress and urgency incontinence · POP-Q · mesh counselling", [
@@ -171,6 +186,9 @@ chap("migs", "微創婦科手術 Minimally Invasive Gynecologic Surgery", "Route
  ]),
  ("Tissue extraction and occult sarcoma", [
   ("Occult leiomyosarcoma at fibroid surgery is estimated at about 1 per 1960–8300 procedures; advancing age is a key risk factor, tissue fragmentation is associated with poorer outcomes, and contained morcellation is an evolving alternative.", "27253236"),
+ ]),
+ ("Urinary tract injury", [
+  ("US National Inpatient Sample (501 110 benign hysterectomies): vesicoureteral injury risk is low overall but varies by approach; total laparoscopic hysterectomy may carry a higher ureteral injury risk than total abdominal hysterectomy.", "31743796"),
  ]),
 ])
 
