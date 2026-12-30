@@ -3,7 +3,7 @@
 每週一清晨（台北時間）自動從 PubMed 擷取婦產科 14 個次專科的最新文獻，並發布到 GitHub Pages：
 https://cxrfile39-cell.github.io/OBGYN/
 
-製作者：**JH CHIU MD · Claude 5.5**
+製作者：**JHC · Claude 5.5**
 
 ## 功能
 - 搜尋區間可選 7 天（每週，可回看各週）／30 天／1 年／2 年
