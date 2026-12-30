@@ -40,6 +40,9 @@ chap("general", "一般婦產科 General Obstetrics and Gynecology", "AUB · cer
  ("CIN2 management", [
   ("Untreated CIN2 under active surveillance (36 studies, 3160 women): at 24 months 50% regressed, 32% persisted and 18% progressed; in women <30 years regression was 60% and progression 11%, so surveillance rather than immediate treatment is justified, especially in young women likely to adhere.", "29487049"),
  ]),
+ ("Chronic pelvic pain", [
+  ("GaPP2 (306 women with chronic pelvic pain and no obvious pelvic pathology): gabapentin did not lower worst or average pain scores vs placebo at 13–16 weeks and caused more side effects, so alternatives to off-label gabapentin should be considered.", "32979978"),
+ ]),
 ])
 
 chap("mfm", "母胎醫學 Maternal-Fetal Medicine", "Preeclampsia prevention · preterm birth · diabetes in pregnancy", [
@@ -84,6 +87,9 @@ chap("mfm", "母胎醫學 Maternal-Fetal Medicine", "Preeclampsia prevention · 
  ("Fetal heart rate monitoring", [
   ("Cochrane 2017 (4 trials, >13 000 low-risk women): admission CTG vs intermittent auscultation tended to increase caesarean section (RR 1.20, 95% CI 1.00–1.44) and increased continuous monitoring and fetal blood sampling, without a difference in perinatal mortality.", "28125772"),
  ]),
+ ("First-trimester fetal heart screening", [
+  ("Meta-analysis (63 studies, 328 262 fetuses): in non-high-risk pregnancies first-trimester ultrasound detected 55.80% of major cardiac anomalies with specificity 99.98%, and these early diagnoses made up 63.67% of all antenatally diagnosed major cardiac anomalies.", "34369613"),
+ ]),
 ])
 
 chap("rei", "生殖內分泌與不孕症 Reproductive Endocrinology and Infertility", "PCOS · IVF strategy · PGT-A · pregnancy loss · POI", [
@@ -122,6 +128,9 @@ chap("rei", "生殖內分泌與不孕症 Reproductive Endocrinology and Infertil
  ]),
  ("Endometrial receptivity testing", [
   ("Personalised embryo transfer guided by endometrial receptivity array vs standard frozen transfer (10 studies, one RCT): no difference in clinical pregnancy in unselected patients (RR 1.07), so ERA appears to have limited value pending high-quality RCTs.", "36626103"),
+ ]),
+ ("Endometrial scratching", [
+  ("PIP trial (1364 women before IVF): endometrial scratching gave the same live birth rate as no intervention (26.1% vs 26.1%; adjusted OR 1.00), with no differences in pregnancy, miscarriage or ectopic pregnancy.", "30673547"),
  ]),
 ])
 
@@ -175,6 +184,10 @@ chap("gynonc", "婦科腫瘤 Gynecologic Oncology", "Ovarian · endometrial · c
  ]),
  ("Recurrent ovarian cancer surgery", [
   ("DESKTOP III (platinum-sensitive first relapse, 407 patients): secondary cytoreductive surgery plus chemotherapy prolonged overall survival vs chemotherapy alone (53.7 vs 46.0 months; HR 0.75); complete resection was achieved in 75.5% and gave the best outcome (61.9 months), with no 30-day perioperative mortality.", "34874631"),
+ ]),
+ ("Sentinel nodes in early cervical cancer", [
+  ("SENTICOL I: combined radioisotope and blue dye mapping detected a sentinel node in 97.8%, with sensitivity 92.0% and NPV 98.2%; there were no false negatives when sentinel nodes were found bilaterally, so the technique is fully reliable only with bilateral detection.", "21444878"),
+  ("SENTICOL II (RCT, 206 patients, mostly stage IB1): sentinel node biopsy alone vs adding pelvic lymphadenectomy lowered lymphatic morbidity (31.4% vs 51.5%) and neurological symptoms, with similar 3-year recurrence-free survival (92.0% vs 94.4%).", "33773275"),
  ]),
 ])
 
@@ -357,6 +370,10 @@ chap("genetics", "生殖遺傳學 Reproductive Genetics", "cfDNA · CMA · prena
  ]),
  ("Preimplantation genetic testing for monogenic disease", [
   ("ESHRE PGT Consortium 2020 good practice papers cover the organisation of a PGT centre (patient selection, counselling, follow-up of PGT pregnancies and babies) and technical PGT-M strategies, including special cases such as de novo variants, consanguinity, HLA typing, exclusion testing and mitochondrial DNA disorders.", "32524036 32500103"),
+ ]),
+ ("22q11.2 deletion screening", [
+  ("Prospective cohort (20 887 women): cfDNA screening for 22q11.2 deletion (prevalence 1 in 1524) had sensitivity 75.0%, specificity 99.84% and PPV 23.7%; an updated algorithm detected 83.3% with a lower false-positive rate.", "35033576"),
+  ("Targeted cfDNA test in a prospective evaluation: sensitivity 69.6% and specificity 100%, detecting common and smaller nested 22q11.2 deletions.", "34090308"),
  ]),
 ])
 

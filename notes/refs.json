@@ -104,6 +104,13 @@
   "pmc": "PMC5826010",
   "lv": "摘要"
  },
+ "32979978": {
+  "t": "Gabapentin for chronic pelvic pain in women (GaPP2): a multicentre, randomised, double-blind, placebo-controlled trial.",
+  "s": "Horne et al. Lancet 2020;396:909-917",
+  "doi": "10.1016/S0140-6736(20)31693-7",
+  "pmc": "PMC7527829",
+  "lv": "摘要"
+ },
  "28657417": {
   "t": "Aspirin versus Placebo in Pregnancies at High Risk for Preterm Preeclampsia.",
   "s": "Rolnik et al. N Engl J Med 2017;377:613-622",
@@ -265,6 +272,13 @@
   "pmc": "PMC6464914",
   "lv": "摘要"
  },
+ "34369613": {
+  "t": "First-trimester ultrasound detection of fetal heart anomalies: systematic review and meta-analysis.",
+  "s": "Karim et al. Ultrasound Obstet Gynecol 2022;59:11-25",
+  "doi": "10.1002/uog.23740",
+  "pmc": "PMC9305869",
+  "lv": "摘要"
+ },
  "37580037": {
   "t": "Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome†.",
   "s": "Teede et al. Hum Reprod 2023;38:1655-1679",
@@ -410,6 +424,13 @@
   "s": "Luo et al. J Assist Reprod Genet 2023;40:719-734",
   "doi": "10.1007/s10815-022-02710-x",
   "pmc": "PMC10224903",
+  "lv": "摘要"
+ },
+ "30673547": {
+  "t": "A Randomized Trial of Endometrial Scratching before In Vitro Fertilization.",
+  "s": "Lensen et al. N Engl J Med 2019;380:325-334",
+  "doi": "10.1056/NEJMoa1808737",
+  "pmc": "",
   "lv": "摘要"
  },
  "30345884": {
@@ -619,6 +640,20 @@
   "t": "Randomized Trial of Cytoreductive Surgery for Relapsed Ovarian Cancer.",
   "s": "Harter et al. N Engl J Med 2021;385:2123-2131",
   "doi": "10.1056/NEJMoa2103294",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "21444878": {
+  "t": "Bilateral negative sentinel nodes accurately predict absence of lymph node metastasis in early cervical cancer: results of the SENTICOL study.",
+  "s": "Lécuru et al. J Clin Oncol 2011;29:1686-91",
+  "doi": "10.1200/JCO.2010.32.0432",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "33773275": {
+  "t": "Sentinel lymph node biopsy and morbidity outcomes in early cervical cancer: Results of a multicentre randomised trial (SENTICOL-2).",
+  "s": "Mathevet et al. Eur J Cancer 2021;148:307-315",
+  "doi": "10.1016/j.ejca.2021.02.009",
   "pmc": "",
   "lv": "摘要"
  },
@@ -1152,6 +1187,20 @@
   "s": "ESHRE PGT-M Working Group et al. Hum Reprod Open 2020;2020:hoaa018",
   "doi": "10.1093/hropen/hoaa018",
   "pmc": "PMC7257022",
+  "lv": "摘要"
+ },
+ "35033576": {
+  "t": "Cell-free DNA screening for prenatal detection of 22q11.2 deletion syndrome.",
+  "s": "Dar et al. Am J Obstet Gynecol 2022;227:79.e1-79.e11",
+  "doi": "10.1016/j.ajog.2022.01.002",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "34090308": {
+  "t": "Performance of a targeted cell-free DNA prenatal test for 22q11.2 deletion in a large clinical cohort.",
+  "s": "Bevilacqua et al. Ultrasound Obstet Gynecol 2021;58:597-602",
+  "doi": "10.1002/uog.23699",
+  "pmc": "PMC8518527",
   "lv": "摘要"
  },
  "28456509": {
