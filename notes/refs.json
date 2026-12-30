@@ -97,6 +97,13 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "29487049": {
+  "t": "Clinical course of untreated cervical intraepithelial neoplasia grade 2 under active surveillance: systematic review and meta-analysis.",
+  "s": "Tainio et al. BMJ 2018;360:k499",
+  "doi": "10.1136/bmj.k499",
+  "pmc": "PMC5826010",
+  "lv": "摘要"
+ },
  "28657417": {
   "t": "Aspirin versus Placebo in Pregnancies at High Risk for Preterm Preeclampsia.",
   "s": "Rolnik et al. N Engl J Med 2017;377:613-622",
@@ -251,6 +258,13 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "28125772": {
+  "t": "Cardiotocography versus intermittent auscultation of fetal heart on admission to labour ward for assessment of fetal wellbeing.",
+  "s": "Devane et al. Cochrane Database Syst Rev 2017;1:CD005122",
+  "doi": "10.1002/14651858.CD005122.pub5",
+  "pmc": "PMC6464914",
+  "lv": "摘要"
+ },
  "37580037": {
   "t": "Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome†.",
   "s": "Teede et al. Hum Reprod 2023;38:1655-1679",
@@ -389,6 +403,13 @@
   "s": "Rikken et al. Hum Reprod 2021;36:1260-1267",
   "doi": "10.1093/humrep/deab037",
   "pmc": "PMC8058590",
+  "lv": "摘要"
+ },
+ "36626103": {
+  "t": "Personalized versus standard frozen-thawed embryo transfer in IVF/ICSI cycles: a systematic review and meta-analysis.",
+  "s": "Luo et al. J Assist Reprod Genet 2023;40:719-734",
+  "doi": "10.1007/s10815-022-02710-x",
+  "pmc": "PMC10224903",
   "lv": "摘要"
  },
  "30345884": {
@@ -594,6 +615,13 @@
   "pmc": "PMC9442026",
   "lv": "摘要"
  },
+ "34874631": {
+  "t": "Randomized Trial of Cytoreductive Surgery for Relapsed Ovarian Cancer.",
+  "s": "Harter et al. N Engl J Med 2021;385:2123-2131",
+  "doi": "10.1056/NEJMoa2103294",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "20479459": {
   "t": "Retropubic versus transobturator midurethral slings for stress incontinence.",
   "s": "Richter et al. N Engl J Med 2010;362:2066-76",
@@ -739,6 +767,20 @@
   "s": "Cooper et al. BMJ 2015;350:h1398",
   "doi": "10.1136/bmj.h1398",
   "pmc": "PMC4370502",
+  "lv": "摘要"
+ },
+ "40914965": {
+  "t": "The epidemiology, clinical burden, and prevention of intrauterine adhesions (IUAs) related to surgically induced endometrial trauma: a systematic literature review and selective meta-analyses.",
+  "s": "Munro et al. Hum Reprod Update 2025;31:588-625",
+  "doi": "10.1093/humupd/dmaf019",
+  "pmc": "PMC12584913",
+  "lv": "摘要"
+ },
+ "34555319": {
+  "t": "Postsurgical barrier strategies to avoid the recurrence of intrauterine adhesion formation after hysteroscopic adhesiolysis: a network meta-analysis of randomized controlled trials.",
+  "s": "Vitale et al. Am J Obstet Gynecol 2022;226:487-498.e8",
+  "doi": "10.1016/j.ajog.2021.09.015",
+  "pmc": "",
   "lv": "摘要"
  },
  "22621627": {
@@ -998,6 +1040,13 @@
   "s": "Xu et al. BJOG 2022;129:367-377",
   "doi": "10.1111/1471-0528.16968",
   "pmc": "",
+  "lv": "摘要"
+ },
+ "27387594": {
+  "t": "Effect of caesarean section on maternal and foetal outcomes in acute fatty liver of pregnancy: a systematic review and meta-analysis.",
+  "s": "Wang et al. Sci Rep 2016;6:28826",
+  "doi": "10.1038/srep28826",
+  "pmc": "PMC4937371",
   "lv": "摘要"
  },
  "24618964": {

@@ -37,6 +37,9 @@ chap("general", "一般婦產科 General Obstetrics and Gynecology", "AUB · cer
   ("Recurrent VVC (≥3 episodes in 12 months), VIOLET trials: after fluconazole induction, oral oteseconazole maintenance reduced recurrence through week 48 to 6.7% and 3.9% vs 42.8% and 39.4% with placebo, with no drug-related serious adverse events.", "38319878"),
   ("Oteseconazole was non-inferior to fluconazole for the acute episode (resolution 93.2% vs 95.8%) and superior to placebo as maintenance through 50 weeks (5.1% vs 42.2% with a recurrence).", "35863457"),
  ]),
+ ("CIN2 management", [
+  ("Untreated CIN2 under active surveillance (36 studies, 3160 women): at 24 months 50% regressed, 32% persisted and 18% progressed; in women <30 years regression was 60% and progression 11%, so surveillance rather than immediate treatment is justified, especially in young women likely to adhere.", "29487049"),
+ ]),
 ])
 
 chap("mfm", "母胎醫學 Maternal-Fetal Medicine", "Preeclampsia prevention · preterm birth · diabetes in pregnancy", [
@@ -78,6 +81,9 @@ chap("mfm", "母胎醫學 Maternal-Fetal Medicine", "Preeclampsia prevention · 
   ("Primary maternal CMV infection in the first trimester or periconception (RCT): valaciclovir reduced fetal infection on amniocentesis (11% vs 30%; OR 0.29), and the effect was clearest for first-trimester infection (11% vs 48%).", "32919517"),
   ("Revised protocol cohort (178 women): positive amniocentesis fell to 7.9% with valaciclovir, and efficacy improved with earlier treatment.", "37157938"),
  ]),
+ ("Fetal heart rate monitoring", [
+  ("Cochrane 2017 (4 trials, >13 000 low-risk women): admission CTG vs intermittent auscultation tended to increase caesarean section (RR 1.20, 95% CI 1.00–1.44) and increased continuous monitoring and fetal blood sampling, without a difference in perinatal mortality.", "28125772"),
+ ]),
 ])
 
 chap("rei", "生殖內分泌與不孕症 Reproductive Endocrinology and Infertility", "PCOS · IVF strategy · PGT-A · pregnancy loss · POI", [
@@ -113,6 +119,9 @@ chap("rei", "生殖內分泌與不孕症 Reproductive Endocrinology and Infertil
  ]),
  ("Septate uterus", [
   ("International RCT (80 women with a septate uterus): hysteroscopic septum resection did not improve live birth vs expectant management (31% vs 35%; RR 0.88), and one uterine perforation occurred.", "33793794"),
+ ]),
+ ("Endometrial receptivity testing", [
+  ("Personalised embryo transfer guided by endometrial receptivity array vs standard frozen transfer (10 studies, one RCT): no difference in clinical pregnancy in unselected patients (RR 1.07), so ERA appears to have limited value pending high-quality RCTs.", "36626103"),
  ]),
 ])
 
@@ -163,6 +172,9 @@ chap("gynonc", "婦科腫瘤 Gynecologic Oncology", "Ovarian · endometrial · c
  ]),
  ("Granulosa cell tumour", [
   ("Adult-type granulosa cell tumour accounts for 2–4% of ovarian cancers, is usually diagnosed early with a better prognosis than other ovarian cancers, and about 97% carry a somatic FOXL2 missense mutation; surgery is central at diagnosis and relapse, while adjuvant therapy remains exploratory.", "36119817"),
+ ]),
+ ("Recurrent ovarian cancer surgery", [
+  ("DESKTOP III (platinum-sensitive first relapse, 407 patients): secondary cytoreductive surgery plus chemotherapy prolonged overall survival vs chemotherapy alone (53.7 vs 46.0 months; HR 0.75); complete resection was achieved in 75.5% and gave the best outcome (61.9 months), with no 30-day perioperative mortality.", "34874631"),
  ]),
 ])
 
@@ -219,6 +231,10 @@ chap("endoscopy", "婦科內視鏡 Gynecologic Endoscopy", "Hysteroscopy indicat
  ]),
  ("Hysteroscopic polypectomy", [
   ("OPT trial (507 women with AUB and polyps): outpatient polypectomy was non-inferior to inpatient polypectomy for treatment success at 6 months (73% vs 80%), but failure to remove the polyp was higher (19% vs 7%) and acceptability lower; all 4 uterine perforations occurred in the inpatient group.", "25801579"),
+ ]),
+ ("Intrauterine adhesions", [
+  ("Systematic review (249 publications): new adhesions follow evacuation for early pregnancy loss in 17%, hysteroscopic myomectomy in 16% and septum resection in 28%; intrauterine gel barriers lowered this risk (RR 0.29–0.45), and recurrence after adhesiolysis was about 35% without adjuvants.", "40914965"),
+  ("Network meta-analysis (11 studies, 1596 women): after adhesiolysis, copper IUD with balloon or with cross-linked hyaluronic acid gel ranked best for preventing recurrence, and hyaluronic acid gel ranked highest for pregnancy rate.", "34555319"),
  ]),
 ])
 
@@ -305,6 +321,9 @@ chap("obmed", "產科內科學 Obstetric Medicine", "Chronic hypertension · PPC
  ("Asthma in pregnancy", [
   ("Maternal asthma is associated with low birthweight (RR 1.46), SGA (RR 1.22), preterm delivery (RR 1.41) and pre-eclampsia (RR 1.54); with active asthma management the excess preterm risk was no longer significant.", "21749633"),
   ("Asthma severity and exacerbations in pregnancy increase the odds of low birthweight and SGA babies; oral corticosteroid use was associated with low birthweight but not preterm delivery.", "34651419"),
+ ]),
+ ("Acute fatty liver of pregnancy", [
+  ("Meta-analysis of observational studies: caesarean delivery in AFLP was associated with lower maternal mortality (RR 0.56) and perinatal mortality (RR 0.52) than vaginal delivery.", "27387594"),
  ]),
 ])
 
