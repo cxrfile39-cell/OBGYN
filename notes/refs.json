@@ -160,6 +160,20 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "29157866": {
+  "t": "Vaginal progesterone for preventing preterm birth and adverse perinatal outcomes in singleton gestations with a short cervix: a meta-analysis of individual patient data.",
+  "s": "Romero et al. Am J Obstet Gynecol 2018;218:161-180",
+  "doi": "10.1016/j.ajog.2017.11.576",
+  "pmc": "PMC5987201",
+  "lv": "摘要"
+ },
+ "29630885": {
+  "t": "Vaginal progesterone is as effective as cervical cerclage to prevent preterm birth in women with a singleton gestation, previous spontaneous preterm birth, and a short cervix: updated indirect comparison meta-analysis.",
+  "s": "Conde-Agudelo et al. Am J Obstet Gynecol 2018;219:10-25",
+  "doi": "10.1016/j.ajog.2018.03.028",
+  "pmc": "PMC6449041",
+  "lv": "摘要"
+ },
  "37580037": {
   "t": "Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome†.",
   "s": "Teede et al. Hum Reprod 2023;38:1655-1679",
@@ -454,6 +468,27 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "35980443": {
+  "t": "International urogynecology consultation chapter 3 committee 2; conservative treatment of patient with pelvic organ prolapse: Pelvic floor muscle training.",
+  "s": "Bø et al. Int Urogynecol J 2022;33:2633-2667",
+  "doi": "10.1007/s00192-022-05324-0",
+  "pmc": "PMC9477909",
+  "lv": "摘要"
+ },
+ "34055111": {
+  "t": "Vaginal Pessaries for Pelvic Organ Prolapse or Stress Urinary Incontinence: A Health Technology Assessment.",
+  "s": "Ontario Health (Quality) Ont Health Technol Assess Ser 2021;21:1-155",
+  "doi": "",
+  "pmc": "PMC8129636",
+  "lv": "摘要"
+ },
+ "37431855": {
+  "t": "Oestrogen therapy for treating pelvic organ prolapse in postmenopausal women.",
+  "s": "Taithongchai et al. Cochrane Database Syst Rev 2023;7:CD014592",
+  "doi": "10.1002/14651858.CD014592.pub2",
+  "pmc": "PMC10335326",
+  "lv": "摘要"
+ },
  "30325565": {
   "t": "Hysterectomy by transvaginal natural orifice transluminal endoscopic surgery versus laparoscopy as a day-care procedure: a randomised controlled trial.",
   "s": "Baekelandt et al. BJOG 2019;126:105-113",
@@ -622,6 +657,20 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "23435567": {
+  "t": "Pharmacological and non-hormonal treatment of hot flashes in breast cancer survivors: CEPO review and recommendations.",
+  "s": "L'Espérance et al. Support Care Cancer 2013;21:1461-74",
+  "doi": "10.1007/s00520-013-1732-8",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "27015968": {
+  "t": "Informing hot flash treatment decisions for breast cancer survivors: a systematic review of randomized trials comparing active interventions.",
+  "s": "Johns et al. Breast Cancer Res Treat 2016;156:415-426",
+  "doi": "10.1007/s10549-016-3765-4",
+  "pmc": "PMC4838539",
+  "lv": "摘要"
+ },
  "26852255": {
   "t": "Causes, diagnosis, and treatment of central precocious puberty.",
   "s": "Latronico et al. Lancet Diabetes Endocrinol 2016;4:265-274",
@@ -762,6 +811,13 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "25911172": {
+  "t": "Breakdown of simple female genital fistula repair after 7 day versus 14 day postoperative bladder catheterisation: a randomised, controlled, open-label, non-inferiority trial.",
+  "s": "Barone et al. Lancet 2015;386:56-62",
+  "doi": "10.1016/S0140-6736(14)62337-0",
+  "pmc": "",
+  "lv": "摘要"
+ },
  "25830321": {
   "t": "Cell-free DNA analysis for noninvasive examination of trisomy.",
   "s": "Norton et al. N Engl J Med 2015;372:1589-97",
@@ -802,6 +858,20 @@
   "s": "Gregg et al. Genet Med 2021;23:1793-1806",
   "doi": "10.1038/s41436-021-01203-z",
   "pmc": "PMC8488021",
+  "lv": "摘要"
+ },
+ "32524036": {
+  "t": "ESHRE PGT Consortium good practice recommendations for the organisation of PGT.",
+  "s": "ESHRE PGT Consortium Steering Committee Hum Reprod Open 2020;2020:hoaa021",
+  "doi": "10.1093/hropen/hoaa021",
+  "pmc": "PMC7257038",
+  "lv": "摘要"
+ },
+ "32500103": {
+  "t": "ESHRE PGT Consortium good practice recommendations for the detection of monogenic disorders.",
+  "s": "ESHRE PGT-M Working Group et al. Hum Reprod Open 2020;2020:hoaa018",
+  "doi": "10.1093/hropen/hoaa018",
+  "pmc": "PMC7257022",
   "lv": "摘要"
  },
  "28456509": {

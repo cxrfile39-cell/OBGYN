@@ -16,4 +16,4 @@
 
 醫學內容以英文書寫並沿用原文獻術語。章節代號與網站的次專科分類相同（general、mfm、rei、gynonc、urogyn、migs、endoscopy、fp、menopause、pag、obmed、fpmrs、genetics、hro）。
 
-更新紀錄：2026-12-30 第一批，14 章各收錄核心主題。2026-12-30 第二批：子癲前症預測（sFlt-1/PlGF）、子宮頸環紮、PPROM（ORACLE、PPROMT）、FGR（DIGITAT、TRUFFLE）、VBAC、carbetocin、ICP（PITCHES）、卵巢癌前導化療、HIPEC、bevacizumab、篩檢（UKCTOCS）、外陰癌前哨淋巴結、WHI 長期追蹤、ECHO、抗膽鹼藥與失智、Cochrane 子宮切除途徑與頂端脫垂手術（2023 版）。2026-12-30 第三批：子宮內膜增生復發、GnRH agonist trigger 預防 OHSS、IUI vs IVF、前哨淋巴結（FIRES）、PORTEC-3、隱匿肉瘤與旋切、遠距藥物流產、停經後骨質疏鬆、Turner 症候群 2024 指引、EULAR APS。
+更新紀錄：2026-12-30 第一批，14 章各收錄核心主題。2026-12-30 第二批：子癲前症預測（sFlt-1/PlGF）、子宮頸環紮、PPROM（ORACLE、PPROMT）、FGR（DIGITAT、TRUFFLE）、VBAC、carbetocin、ICP（PITCHES）、卵巢癌前導化療、HIPEC、bevacizumab、篩檢（UKCTOCS）、外陰癌前哨淋巴結、WHI 長期追蹤、ECHO、抗膽鹼藥與失智、Cochrane 子宮切除途徑與頂端脫垂手術（2023 版）。2026-12-30 第三批：子宮內膜增生復發、GnRH agonist trigger 預防 OHSS、IUI vs IVF、前哨淋巴結（FIRES）、PORTEC-3、隱匿肉瘤與旋切、遠距藥物流產、停經後骨質疏鬆、Turner 症候群 2024 指引、EULAR APS。2026-12-30 第四批：短子宮頸陰道黃體素（IPD）與環紮比較、PFMT 與子宮托、停經後脫垂局部雌激素、瘻管修補後導尿 7 vs 14 天、乳癌病人熱潮紅非荷爾蒙治療、ESHRE PGT-M。

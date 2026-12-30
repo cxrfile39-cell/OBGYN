@@ -50,6 +50,10 @@ chap("mfm", "母胎醫學 Maternal-Fetal Medicine", "Preeclampsia prevention · 
   ("DIGITAT: for suspected growth restriction at term, induction vs expectant monitoring gave no important difference in the composite adverse neonatal outcome (5.3% vs 6.1%) or caesarean rate (14.0% vs 13.7%); induced babies were born about 10 days earlier and 130 g lighter.", "21177352"),
   ("TRUFFLE (early FGR, 26–32 weeks): survival without neuroimpairment at 2 years did not differ significantly between CTG short-term variation and ductus venosus–based timing, but among survivors more were free of neuroimpairment when delivery was timed by late ductus venosus changes (95% vs 85%).", "25747582"),
  ]),
+ ("Short cervix: vaginal progesterone and cerclage", [
+  ("IPD meta-analysis (5 trials, 974 women, singleton with cervical length ≤25 mm): vaginal progesterone reduced preterm birth <33 weeks (RR 0.62) and also reduced respiratory distress syndrome, composite neonatal morbidity and mortality, and NICU admission, while maternal adverse events, congenital anomalies and neurodevelopmental outcomes at 2 years did not differ.", "29157866"),
+  ("Singleton with previous spontaneous preterm birth and a midtrimester short cervix: indirect comparison found vaginal progesterone and cerclage equally effective for preventing preterm birth and improving perinatal outcomes.", "29630885"),
+ ]),
 ])
 
 chap("rei", "生殖內分泌與不孕症 Reproductive Endocrinology and Infertility", "PCOS · IVF strategy · PGT-A · pregnancy loss · POI", [
@@ -123,6 +127,11 @@ chap("urogyn", "泌尿婦科與骨盆重建 Urogynecology and Pelvic Reconstruct
   ("POP-Q is the objective, site-specific system for describing, quantifying and staging pelvic organ support, approved by ICS, AUGS and SGS.", "8694033"),
   ("Before synthetic mesh for prolapse, counsel about benefits, risks and native tissue alternatives; risks include de novo stress incontinence, visceral injury, dyspareunia, pelvic pain, mesh contraction and exposure requiring reoperation.", "21857223"),
  ]),
+ ("Conservative management of prolapse", [
+  ("International Urogynecology Consultation 2022: evidence from 11 RCTs supports supervised PFMT as first-line treatment for POP-Q stage I–III prolapse, but adding PFMT before and after prolapse surgery gave no additional benefit in 9 of 10 RCTs.", "35980443"),
+  ("Ontario HTA 2021: for prolapse, pessaries improved prolapse distress scores and sexual function vs PFMT-based care at 12 and 24 months (low certainty); reported pessary continuation at 12 months was 60%.", "34055111"),
+  ("Cochrane 2023: evidence is insufficient for estrogen therapy alone for prolapse symptoms; topical estrogen with a pessary was associated with fewer adverse vaginal events than a pessary alone.", "37431855"),
+ ]),
 ])
 
 chap("migs", "微創婦科手術 Minimally Invasive Gynecologic Surgery", "Route of surgery · vNOTES · opportunistic salpingectomy", [
@@ -183,6 +192,10 @@ chap("menopause", "更年期醫學 Menopause Medicine", "WHI · hormone therapy 
  ("Postmenopausal osteoporosis", [
   ("Endocrine Society 2019: assess future fracture risk with country-specific tools, incorporate patient preferences, combine all drug regimens with nutrition, lifestyle measures and fall prevention, and recognise that multiple pharmacologic therapies reduce fracture rates with acceptable risk-benefit profiles.", "30907953"),
  ]),
+ ("Hot flashes after breast cancer", [
+  ("CEPO review: SNRIs, SSRIs, clonidine and anticonvulsants reduce hot flashes in breast cancer patients; with tamoxifen, venlafaxine, citalopram, clonidine, gabapentin and pregabalin can be used, while paroxetine and fluoxetine should be avoided because they may reduce tamoxifen efficacy. Sertraline, phytoestrogens, black cohosh and St John's wort are not recommended.", "23435567"),
+  ("Head-to-head RCT review: venlafaxine 75 mg daily improved hot flashes, citalopram 10–30 mg gave comparable results, gabapentin 900 mg was better than 300 mg, and acupuncture had efficacy similar to venlafaxine and gabapentin with possibly longer durability.", "27015968"),
+ ]),
 ])
 
 chap("pag", "兒童及青少年婦科 Pediatric and Adolescent Gynecology", "Precocious puberty · adolescent HMB · torsion · Müllerian agenesis", [
@@ -234,6 +247,9 @@ chap("fpmrs", "女性骨盆醫學與重建手術 Female Pelvic Medicine and Reco
   ("The degree of sphincter tear measured intrapartum was the most important factor for anal incontinence after primary repair, and better pelvic floor muscle strength was associated with fewer symptoms.", "27613623"),
   ("After primary repair, 45% reported some faecal incontinence and forceps delivery doubled the risk; residual sphincter damage did not correlate directly with incontinence severity.", "30387531"),
  ]),
+ ("Genitourinary fistula", [
+  ("Simple female genital fistula repair (RCT, 524 women): 7-day bladder catheterisation was non-inferior to 14 days, with repair breakdown in 4% vs 3% and no evidence of more urinary retention or residual incontinence up to 3 months.", "25911172"),
+ ]),
 ])
 
 chap("genetics", "生殖遺傳學 Reproductive Genetics", "cfDNA · CMA · prenatal exome · carrier screening", [
@@ -247,6 +263,9 @@ chap("genetics", "生殖遺傳學 Reproductive Genetics", "cfDNA · CMA · prena
  ]),
  ("Carrier screening", [
   ("ACMG 2021: carrier screening moved from ethnicity-based conditions to panethnic screening (cystic fibrosis, then spinal muscular atrophy); next-generation sequencing enables a defined, equitable approach to screening for autosomal recessive and X-linked conditions.", "34285390"),
+ ]),
+ ("Preimplantation genetic testing for monogenic disease", [
+  ("ESHRE PGT Consortium 2020 good practice papers cover the organisation of a PGT centre (patient selection, counselling, follow-up of PGT pregnancies and babies) and technical PGT-M strategies, including special cases such as de novo variants, consanguinity, HLA typing, exclusion testing and mitochondrial DNA disorders.", "32524036 32500103"),
  ]),
 ])
 
