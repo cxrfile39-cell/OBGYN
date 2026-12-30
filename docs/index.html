@@ -272,7 +272,8 @@
   .navtabs a.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
   .navtabs a.nt-notes{background:var(--accent2);border-color:var(--accent2);color:var(--on-accent2);box-shadow:0 2px 8px rgba(0,0,0,.12)}
   .navtabs a.nt-notes small{font-weight:500;opacity:.9;font-size:.78rem}
-  @media (max-width:560px){.navtabs a{flex:1 1 0;justify-content:center;padding:11px 8px}.navtabs a.nt-notes small{display:none}}
+  .navtabs a{white-space:nowrap}
+  @media (max-width:560px){.navtabs{flex-wrap:nowrap}.navtabs a{flex:1 1 0;min-width:0;justify-content:center;padding:11px 6px;font-size:.95rem}.navtabs a.nt-notes small,.navtabs .nt-long{display:none}}
   .toolbar .tbnotes{background:var(--accent2);border-color:var(--accent2);color:var(--on-accent2)}
   .toolbar .tb.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
   .toolbar .tb:disabled{opacity:.5;cursor:wait}
@@ -383,7 +384,7 @@
     <div class="upd" id="updBox"><span>🕒 上次更新：<b id="updTime">讀取中…</b></span><span class="sep">｜</span><span>⏭ 下次更新：<b id="nextTime">—</b></span></div>
     <nav class="navtabs" aria-label="頁面">
       <a class="on" href="./" aria-current="page">📰 每週文獻</a>
-      <a class="nt-notes" href="notes/">📖 次專科重點筆記 <small>14 科・每句附文獻</small></a>
+      <a class="nt-notes" href="notes/">📖 <span class="nt-long">次專科</span>重點筆記 <small>14 科・每句附文獻</small></a>
     </nav>
   </div>
 </header>
